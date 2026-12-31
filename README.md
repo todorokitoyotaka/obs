@@ -12,6 +12,20 @@
 
 **[丸め監査](LFUNCTION.md#平均差がゼロのときの丸め監査)** では、総額と税額のどちらを偶数丸めするかで、合計が同じでも 20 価格中 2 件が異なることを確認した。`python3 -B lfun/rounding_audit.py` で再現できる。
 
+**式の AST と L 関数（2027-01-01）**　以下の 5 本は、Python の式から始めて Lean の標準ライブラリ全体へ広げ、最後に級数の分解と底の選び方を調べた一続きの研究である。値を係数にする $L_f$ は式の値だけで決まり、AST の形には依存しない。AST から得られるのは、有限の判定に必要な周期・次数の上限と、式がどこに現れたかという出典である。Lean 4.37.1 が必要で、Mathlib は使わない。
+
+**[頻出する AST の同値性](AST.md)** では、Obs 内の 101 種類の整数式を 90 関数に分類した。$L_f$ は式の形ではなく関数で決まる。特殊値で一致を判定できる条件と、同じ関数を表す二つの異なる正規形（24 と 384）を調べた。
+
+**[Lean の AST と数論の L 関数](LEAN_AST.md)** では、Lean 標準ライブラリの式と Python の式を比較し、法 16 の実指標 4 個を符号付き偶奇判定として列挙した。二次式の旧 Obs に $\zeta(2s)/\zeta(s)$ を掛けると指標が得られるのは、判別式が基本判別式のときに限ることを証明した。実行は `python3 -B leanast/experiment.py` と `python3 -B leanast/discriminant.py`。
+
+**[Lean のライブラリをまたいだ同値性](LEAN_LIBRARY.md)** では、Init・Std・Lean の部分式 2,366 組から正整数上で一致する 25 組を見つけ、Lean で証明した。ビット数の増分と奇数判定の級数を掛けるとゼータ関数になる。実行は `python3 -B leanast/library.py`。
+
+**[剰余式から指標を取り出す条件](SEPARATION.md)** では、Lean に現れる `n % 8` の入力を変えて差を取ると二つの二次指標が得られることと、一般の法で成立する条件を Lean で証明した。49 関数について、底を指定して級数を積の和に分けるときの最小項数も計算した。実行は `python3 -B leanast/separation.py`。
+
+**[底の自動選択](OPTIMAL.md)** では、積の項数を最小にする底の探索範囲を証明した。Lean の 49 関数には共通の最適な底 6400 がある。Python も含めた 119 関数では、底 19201 と 2 を使い分けると全関数で最小になる。個別の式は `python3 -B leanast/optimal.py --expr "(11*n+5)//10"` で調べられる。
+
+最初から作り直す順序は `aststudy/experiment.py`、`leanast/experiment.py`、`leanast/library.py`、`leanast/separation.py`、`leanast/optimal.py`。`separation.py` は保存済みの `leanast/library.json` を、`optimal.py` は `leanast/separation.json` と `aststudy/results.json` を読むので、Lean からの抽出をやり直さずに実行できる。
+
 **ダッシュボード**　`python3 -B publish.py /private/tmp/obs-preview` で、保存済みの実験結果を使って静的ページを生成する。出力先の `index.html` で丸めの差、Sturm 境界、中心付近のグラフ、指標の表を確認できる。引数を省くと既存の LAN ダッシュボードの `/obs/` を更新する。
 
 以下は、出力が各整数で割り切れる頻度をディリクレ級数にまとめた以前の研究である。計算結果は再現するが、二つの言語を結ぶという元の問いには届いていない。理由は [BRIDGE.md §1](BRIDGE.md) に書いた。算術版では法 $n$ に対して $A_n=n\Pr(n\mid\mathrm{output})$ を記録する。既存定理との関係は [先行研究の調査](PRIOR_ART.md)、合成の条件は [判定条件](OBS_CRITERION.md) にある。

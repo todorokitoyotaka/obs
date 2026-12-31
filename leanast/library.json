@@ -1,0 +1,1586 @@
+{
+ "scanned": {
+  "Init.def": 11833,
+  "Init.theorem": 30293,
+  "Lean.def": 38182,
+  "Lean.theorem": 7670,
+  "Std.def": 10193,
+  "Std.theorem": 24461
+ },
+ "occurrences": 11476,
+ "forms": 137,
+ "analyzed": 85,
+ "classes": 49,
+ "counts": {
+  "pairs": 2366,
+  "first_three": 195,
+  "residues": 43,
+  "with_L0": 25,
+  "with_L0_Lminus1": 25,
+  "positive": 25,
+  "all_naturals": 24,
+  "both_definitions": 7
+ },
+ "direct_tests": {
+  "prefix": {
+   "1": 453,
+   "2": 218,
+   "4": 167,
+   "8": 135,
+   "16": 44,
+   "32": 43,
+   "64": 41,
+   "100": 25
+  },
+  "greedy": [
+   {
+    "input": 155,
+    "remaining": 47
+   },
+   {
+    "input": 2,
+    "remaining": 25
+   }
+  ],
+  "unresolved": []
+ },
+ "matches": [
+  {
+   "left": "(((n+1)-1)+1)",
+   "right": "((0+1)+n)",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.List.Lemmas",
+     "List.getElem_cons"
+    ],
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Udiv",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastUdiv.blastShiftConcat"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(((n+1)-1)+1)",
+   "right": "(1+n)",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.List.Lemmas",
+     "List.getElem_cons"
+    ],
+    [
+     "Lean",
+     "def",
+     "Lean.Meta.DiscrTree.Main",
+     "Lean.Meta.DiscrTree.Key.arity"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(((n+1)-1)+1)",
+   "right": "(n+1)",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.List.Lemmas",
+     "List.getElem_cons"
+    ],
+    [
+     "Lean",
+     "def",
+     "Lean.Compiler.IR.NormIds",
+     "Lean.IR.NormalizeIds.withJP"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "((0+1)+n)",
+   "right": "(1+n)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Udiv",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastUdiv.blastShiftConcat"
+    ],
+    [
+     "Init",
+     "def",
+     "Init.Data.BitVec.Basic",
+     "BitVec.cons"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "((0+1)+n)",
+   "right": "(n+1)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Udiv",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastUdiv.blastShiftConcat"
+    ],
+    [
+     "Init",
+     "def",
+     "Init.Data.Array.Basic",
+     "Array.anyM.loop"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "((2*n)+1)",
+   "right": "((n*2)+1)",
+   "examples": [
+    [
+     "Init",
+     "def",
+     "Init.Data.Hashable",
+     "instHashableInt"
+    ],
+    [
+     "Lean",
+     "def",
+     "Lean.Elab.Tactic.Rewrite",
+     "Lean.Elab.Tactic.foldRWRulesSeq"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "((n*2)-2)",
+   "right": "(2*(n-1))",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.BitVec.Lemmas",
+     "BitVec.le_toInt_mul_toInt"
+    ],
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer.go"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "((n+1)+1)",
+   "right": "(n+2)",
+   "examples": [
+    [
+     "Init",
+     "def",
+     "Init.Data.BitVec.Bitblast",
+     "BitVec.resRec.match_1"
+    ],
+    [
+     "Lean",
+     "def",
+     "Lean.Data.Markdown.Parser.RefDef",
+     "Lean.Markdown.parseLinkLabel?"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "((n+2)+1)",
+   "right": "(n+3)",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Fin.Lemmas",
+     "Fin.castSucc_one"
+    ],
+    [
+     "Std",
+     "def",
+     "Std.Http.Data.URI.Encoding",
+     "Std.Http.URI.EncodedQueryString.decode"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "((n-1)-0)",
+   "right": "(n-1)",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.BitVec.Bitblast",
+     "BitVec.msb_sub"
+    ],
+    [
+     "Lean",
+     "def",
+     "Lean.Compiler.LCNF.PhaseExt",
+     "Lean.Compiler.LCNF.getImpureDeclIndices"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(0&n)",
+   "right": "(0*n)",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Bitwise.Lemmas",
+     "Nat.zero_and"
+    ],
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(0*n)",
+   "right": "(0-n)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Basic",
+     "Nat.zero_sub"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(0*n)",
+   "right": "(1-n)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Lemmas",
+     "Nat.one_sub"
+    ]
+   ],
+   "same_at_zero": false
+  },
+  {
+   "left": "(0*n)",
+   "right": "(n%1)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Div.Basic",
+     "Nat.mod_one"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(0*n)",
+   "right": "(n&0)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Bitwise.Lemmas",
+     "Nat.and_zero"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(0*n)",
+   "right": "(n*0)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.BitVec.Lemmas",
+     "BitVec.replicate.eq_1"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(0*n)",
+   "right": "(n-n)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer"
+    ],
+    [
+     "Init",
+     "def",
+     "Init.Data.Nat.Fold",
+     "Nat.dfold"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(0*n)",
+   "right": "(n//0)",
+   "examples": [
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpopLayer"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Div.Basic",
+     "Nat.div_zero"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(1&n)",
+   "right": "(n%2)",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Bitwise.Lemmas",
+     "Nat.one_and_eq_mod_two"
+    ],
+    [
+     "Lean",
+     "def",
+     "Lean.Elab.DocString.Builtin",
+     "Lean.Doc.given"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(1+n)",
+   "right": "(n+1)",
+   "examples": [
+    [
+     "Init",
+     "def",
+     "Init.Data.BitVec.Basic",
+     "BitVec.cons"
+    ],
+    [
+     "Lean",
+     "def",
+     "Lean.Compiler.IR.NormIds",
+     "Lean.IR.NormalizeIds.withJP"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(2*n)",
+   "right": "(n*2)",
+   "examples": [
+    [
+     "Init",
+     "def",
+     "Init.Data.Float.Model.Unpacked.Operations.Div",
+     "Float.Model.UnpackedFloat.accuracyOfFraction"
+    ],
+    [
+     "Lean",
+     "def",
+     "Lean.Elab.Tactic.Rewrite",
+     "Lean.Elab.Tactic.foldRWRulesSeq"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(2*n)",
+   "right": "(n+n)",
+   "examples": [
+    [
+     "Lean",
+     "def",
+     "Lean.Data.Lsp.Internal",
+     "Lean.Lsp.instFromJsonModuleRefs"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Fin.Lemmas",
+     "Fin.natAdd_eq_addNat"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(n%2)",
+   "right": "(n&1)",
+   "examples": [
+    [
+     "Lean",
+     "def",
+     "Lean.Elab.DocString.Builtin",
+     "Lean.Doc.given"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Bitwise.Lemmas",
+     "Nat.and_one_is_mod"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(n**2)",
+   "right": "(n*n)",
+   "examples": [
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Nat.Lemmas",
+     "Nat.pow_two"
+    ],
+    [
+     "Std",
+     "def",
+     "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Cpop",
+     "Std.Tactic.BVDecide.BVExpr.bitblast.blastCpop"
+    ]
+   ],
+   "same_at_zero": true
+  },
+  {
+   "left": "(n*2)",
+   "right": "(n+n)",
+   "examples": [
+    [
+     "Lean",
+     "def",
+     "Lean.Elab.Tactic.Rewrite",
+     "Lean.Elab.Tactic.foldRWRulesSeq"
+    ],
+    [
+     "Init",
+     "theorem",
+     "Init.Data.Fin.Lemmas",
+     "Fin.natAdd_eq_addNat"
+    ]
+   ],
+   "same_at_zero": true
+  }
+ ],
+ "false_special_matches": [],
+ "records": {
+  "(((n+1)-1)+1)": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1",
+    "2": "1"
+   },
+   "at_zero": "-7/12",
+   "at_minus_one": "-1/12"
+  },
+  "((0+1)+n)": {
+   "sources": {
+    "Std.def": 1
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1",
+    "2": "1"
+   },
+   "at_zero": "-7/12",
+   "at_minus_one": "-1/12"
+  },
+  "((1+n)-1)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "((2*n)+1)": {
+   "sources": {
+    "Init.def": 1,
+    "Init.theorem": 8,
+    "Lean.def": 4,
+    "Std.theorem": 22
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1",
+    "2": "2"
+   },
+   "at_zero": "-2/3",
+   "at_minus_one": "-1/12"
+  },
+  "((2*n)-1)": {
+   "sources": {
+    "Init.theorem": 3
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-1",
+    "2": "2"
+   },
+   "at_zero": "1/3",
+   "at_minus_one": "1/12"
+  },
+  "((4*n)+1)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1",
+    "2": "4"
+   },
+   "at_zero": "-5/6",
+   "at_minus_one": "-1/12"
+  },
+  "((5*n)+1)": {
+   "sources": {
+    "Lean.def": 2
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1",
+    "2": "5"
+   },
+   "at_zero": "-11/12",
+   "at_minus_one": "-1/12"
+  },
+  "((n*11)//10)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-9/20",
+    "2": "11/10"
+   },
+   "at_zero": "61/120",
+   "at_minus_one": "-3/8"
+  },
+  "((n*2)+1)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1",
+    "2": "2"
+   },
+   "at_zero": "-2/3",
+   "at_minus_one": "-1/12"
+  },
+  "((n*2)-2)": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-2",
+    "2": "2"
+   },
+   "at_zero": "5/6",
+   "at_minus_one": "1/6"
+  },
+  "((n+1)+1)": {
+   "sources": {
+    "Init.def": 6,
+    "Init.theorem": 60,
+    "Lean.def": 1
+   },
+   "origin": 2,
+   "residues": {
+    "1": "2",
+    "2": "1"
+   },
+   "at_zero": "-13/12",
+   "at_minus_one": "-1/6"
+  },
+  "((n+1)-1)": {
+   "sources": {
+    "Init.theorem": 14
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "((n+1)//2)": {
+   "sources": {
+    "Init.def": 8,
+    "Init.theorem": 41,
+    "Std.def": 12,
+    "Std.theorem": 19
+   },
+   "origin": 0,
+   "residues": {
+    "1": "1/4",
+    "2": "1/2"
+   },
+   "at_zero": "-1/24",
+   "at_minus_one": "1/24"
+  },
+  "((n+2)+1)": {
+   "sources": {
+    "Init.theorem": 6
+   },
+   "origin": 3,
+   "residues": {
+    "1": "3",
+    "2": "1"
+   },
+   "at_zero": "-19/12",
+   "at_minus_one": "-1/4"
+  },
+  "((n+3)//4)": {
+   "sources": {
+    "Init.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "3/8",
+    "2": "1/4"
+   },
+   "at_zero": "5/48",
+   "at_minus_one": "1/8"
+  },
+  "((n-1)+1)": {
+   "sources": {
+    "Init.theorem": 12
+   },
+   "origin": 1,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "((n-1)+n)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-1",
+    "2": "2"
+   },
+   "at_zero": "1/3",
+   "at_minus_one": "1/12"
+  },
+  "((n-1)-0)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-1",
+    "2": "1"
+   },
+   "at_zero": "5/12",
+   "at_minus_one": "1/12"
+  },
+  "(0&n)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(0*n)": {
+   "sources": {
+    "Init.def": 2,
+    "Init.theorem": 4,
+    "Std.def": 4,
+    "Std.theorem": 1
+   },
+   "origin": 0,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(0+n)": {
+   "sources": {
+    "Init.def": 2,
+    "Init.theorem": 27
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(0-n)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(1&n)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "1/2"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/12"
+  },
+  "(1*n)": {
+   "sources": {
+    "Init.theorem": 5
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(1+(n-1))": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 1,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(1+n)": {
+   "sources": {
+    "Init.def": 2,
+    "Init.theorem": 29,
+    "Lean.def": 1,
+    "Std.def": 81,
+    "Std.theorem": 103
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1",
+    "2": "1"
+   },
+   "at_zero": "-7/12",
+   "at_minus_one": "-1/12"
+  },
+  "(1-n)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 1,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(100-n)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 100,
+   "residues": {},
+   "at_zero": "4950",
+   "at_minus_one": "166650"
+  },
+  "(16*n)": {
+   "sources": {
+    "Init.def": 2
+   },
+   "origin": 0,
+   "residues": {
+    "2": "16"
+   },
+   "at_zero": "-4/3",
+   "at_minus_one": "0"
+  },
+  "(2*(n-1))": {
+   "sources": {
+    "Init.def": 3,
+    "Init.theorem": 5,
+    "Std.def": 5,
+    "Std.theorem": 4
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-2",
+    "2": "2"
+   },
+   "at_zero": "5/6",
+   "at_minus_one": "1/6"
+  },
+  "(2*n)": {
+   "sources": {
+    "Init.def": 3,
+    "Init.theorem": 28,
+    "Lean.def": 9,
+    "Std.theorem": 52
+   },
+   "origin": 0,
+   "residues": {
+    "2": "2"
+   },
+   "at_zero": "-1/6",
+   "at_minus_one": "0"
+  },
+  "(2097152*n)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "2097152"
+   },
+   "at_zero": "-524288/3",
+   "at_minus_one": "0"
+  },
+  "(4*n)": {
+   "sources": {
+    "Lean.def": 3
+   },
+   "origin": 0,
+   "residues": {
+    "2": "4"
+   },
+   "at_zero": "-1/3",
+   "at_minus_one": "0"
+  },
+  "(48+n)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 48,
+   "residues": {
+    "1": "48",
+    "2": "1"
+   },
+   "at_zero": "-289/12",
+   "at_minus_one": "-4"
+  },
+  "(5*n)": {
+   "sources": {
+    "Lean.def": 2
+   },
+   "origin": 0,
+   "residues": {
+    "2": "5"
+   },
+   "at_zero": "-5/12",
+   "at_minus_one": "0"
+  },
+  "(64-(4*n))": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 64,
+   "residues": {},
+   "at_zero": "480",
+   "at_minus_one": "2720"
+  },
+  "(n%0)": {
+   "sources": {
+    "Init.def": 7,
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(n%1)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(n%10)": {
+   "sources": {
+    "Init.theorem": 2,
+    "Lean.def": 6,
+    "Std.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "9/2"
+   },
+   "at_zero": "-6",
+   "at_minus_one": "15/4"
+  },
+  "(n%100)": {
+   "sources": {
+    "Lean.def": 8
+   },
+   "origin": 0,
+   "residues": {
+    "1": "99/2"
+   },
+   "at_zero": "-1617/2",
+   "at_minus_one": "825/2"
+  },
+  "(n%16)": {
+   "sources": {
+    "Init.theorem": 2,
+    "Std.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "15/2"
+   },
+   "at_zero": "-35/2",
+   "at_minus_one": "10"
+  },
+  "(n%2)": {
+   "sources": {
+    "Init.def": 3,
+    "Init.theorem": 53,
+    "Lean.def": 14
+   },
+   "origin": 0,
+   "residues": {
+    "1": "1/2"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/12"
+  },
+  "(n%256)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "255/2"
+   },
+   "at_zero": "-10795/2",
+   "at_minus_one": "2720"
+  },
+  "(n%32)": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 0,
+   "residues": {
+    "1": "31/2"
+   },
+   "at_zero": "-155/2",
+   "at_minus_one": "124/3"
+  },
+  "(n%64)": {
+   "sources": {
+    "Init.def": 3,
+    "Init.theorem": 11
+   },
+   "origin": 0,
+   "residues": {
+    "1": "63/2"
+   },
+   "at_zero": "-651/2",
+   "at_minus_one": "168"
+  },
+  "(n%8)": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 0,
+   "residues": {
+    "1": "7/2"
+   },
+   "at_zero": "-7/2",
+   "at_minus_one": "7/3"
+  },
+  "(n&0)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(n&1)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "1/2"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/12"
+  },
+  "(n*(n-1))": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "-1",
+    "3": "1"
+   },
+   "at_zero": "1/12",
+   "at_minus_one": "1/120"
+  },
+  "(n**0)": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1"
+   },
+   "at_zero": "-1/2",
+   "at_minus_one": "-1/12"
+  },
+  "(n**1)": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(n**2)": {
+   "sources": {
+    "Init.theorem": 3
+   },
+   "origin": 0,
+   "residues": {
+    "3": "1"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/120"
+  },
+  "(n*0)": {
+   "sources": {
+    "Init.theorem": 4
+   },
+   "origin": 0,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(n*1)": {
+   "sources": {
+    "Init.theorem": 8
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(n*10)": {
+   "sources": {
+    "Init.def": 3
+   },
+   "origin": 0,
+   "residues": {
+    "2": "10"
+   },
+   "at_zero": "-5/6",
+   "at_minus_one": "0"
+  },
+  "(n*1000)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1000"
+   },
+   "at_zero": "-250/3",
+   "at_minus_one": "0"
+  },
+  "(n*11)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "11"
+   },
+   "at_zero": "-11/12",
+   "at_minus_one": "0"
+  },
+  "(n*2)": {
+   "sources": {
+    "Init.theorem": 69,
+    "Lean.def": 2,
+    "Std.def": 1,
+    "Std.theorem": 5
+   },
+   "origin": 0,
+   "residues": {
+    "2": "2"
+   },
+   "at_zero": "-1/6",
+   "at_minus_one": "0"
+  },
+  "(n*n)": {
+   "sources": {
+    "Init.def": 2,
+    "Init.theorem": 24,
+    "Std.def": 19,
+    "Std.theorem": 12
+   },
+   "origin": 0,
+   "residues": {
+    "3": "1"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/120"
+  },
+  "(n+(n%2))": {
+   "sources": {
+    "Init.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "1/2",
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "1/12"
+  },
+  "(n+(n-1))": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-1",
+    "2": "2"
+   },
+   "at_zero": "1/3",
+   "at_minus_one": "1/12"
+  },
+  "(n+0)": {
+   "sources": {
+    "Init.theorem": 13
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(n+1)": {
+   "sources": {
+    "Init.def": 574,
+    "Init.theorem": 3200,
+    "Lean.def": 450,
+    "Std.def": 117,
+    "Std.theorem": 233
+   },
+   "origin": 1,
+   "residues": {
+    "1": "1",
+    "2": "1"
+   },
+   "at_zero": "-7/12",
+   "at_minus_one": "-1/12"
+  },
+  "(n+2)": {
+   "sources": {
+    "Init.def": 19,
+    "Init.theorem": 122,
+    "Lean.def": 7,
+    "Std.def": 14
+   },
+   "origin": 2,
+   "residues": {
+    "1": "2",
+    "2": "1"
+   },
+   "at_zero": "-13/12",
+   "at_minus_one": "-1/6"
+  },
+  "(n+3)": {
+   "sources": {
+    "Init.def": 13,
+    "Init.theorem": 24,
+    "Std.def": 4
+   },
+   "origin": 3,
+   "residues": {
+    "1": "3",
+    "2": "1"
+   },
+   "at_zero": "-19/12",
+   "at_minus_one": "-1/4"
+  },
+  "(n+4)": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 4,
+   "residues": {
+    "1": "4",
+    "2": "1"
+   },
+   "at_zero": "-25/12",
+   "at_minus_one": "-1/3"
+  },
+  "(n+n)": {
+   "sources": {
+    "Init.theorem": 4
+   },
+   "origin": 0,
+   "residues": {
+    "2": "2"
+   },
+   "at_zero": "-1/6",
+   "at_minus_one": "0"
+  },
+  "(n-0)": {
+   "sources": {
+    "Init.theorem": 3
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(n-1)": {
+   "sources": {
+    "Init.def": 40,
+    "Init.theorem": 447,
+    "Lean.def": 55,
+    "Std.def": 13,
+    "Std.theorem": 46
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-1",
+    "2": "1"
+   },
+   "at_zero": "5/12",
+   "at_minus_one": "1/12"
+  },
+  "(n-10)": {
+   "sources": {
+    "Std.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-10",
+    "2": "1"
+   },
+   "at_zero": "599/12",
+   "at_minus_one": "995/6"
+  },
+  "(n-2)": {
+   "sources": {
+    "Init.theorem": 3,
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-2",
+    "2": "1"
+   },
+   "at_zero": "23/12",
+   "at_minus_one": "7/6"
+  },
+  "(n-3)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-3",
+    "2": "1"
+   },
+   "at_zero": "53/12",
+   "at_minus_one": "17/4"
+  },
+  "(n-4)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-4",
+    "2": "1"
+   },
+   "at_zero": "95/12",
+   "at_minus_one": "31/3"
+  },
+  "(n-64)": {
+   "sources": {
+    "Init.theorem": 2
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-64",
+    "2": "1"
+   },
+   "at_zero": "24575/12",
+   "at_minus_one": "131056/3"
+  },
+  "(n-n)": {
+   "sources": {
+    "Init.def": 2,
+    "Init.theorem": 2
+   },
+   "origin": 0,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(n//0)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  "(n//1)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(n//10)": {
+   "sources": {
+    "Init.theorem": 2,
+    "Lean.def": 1,
+    "Std.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-9/20",
+    "2": "1/10"
+   },
+   "at_zero": "71/120",
+   "at_minus_one": "-3/8"
+  },
+  "(n//16)": {
+   "sources": {
+    "Std.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-15/32",
+    "2": "1/16"
+   },
+   "at_zero": "209/192",
+   "at_minus_one": "-5/8"
+  },
+  "(n//2)": {
+   "sources": {
+    "Init.def": 11,
+    "Init.theorem": 55,
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-1/4",
+    "2": "1/2"
+   },
+   "at_zero": "-1/24",
+   "at_minus_one": "-1/24"
+  },
+  "(n//4)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-3/8",
+    "2": "1/4"
+   },
+   "at_zero": "5/48",
+   "at_minus_one": "-1/8"
+  },
+  "(n//5)": {
+   "sources": {
+    "Lean.def": 1
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-2/5",
+    "2": "1/5"
+   },
+   "at_zero": "11/60",
+   "at_minus_one": "-1/6"
+  },
+  "(n//64)": {
+   "sources": {
+    "Init.def": 3,
+    "Init.theorem": 9
+   },
+   "origin": 0,
+   "residues": {
+    "1": "-63/128",
+    "2": "1/64"
+   },
+   "at_zero": "3905/768",
+   "at_minus_one": "-21/8"
+  },
+  "(n<<0)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  "(n>>0)": {
+   "sources": {
+    "Init.theorem": 1
+   },
+   "origin": 0,
+   "residues": {
+    "2": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  }
+ },
+ "skipped": {
+  "(((2**n)-1)%2)": "variable exponent, mask, shift or divisor",
+  "((2**(n-1))%(2**n))": "variable exponent, mask, shift or divisor",
+  "((2**(n-1))*2)": "variable exponent, mask, shift or divisor",
+  "((2**(n-1))+(2**(n-1)))": "variable exponent, mask, shift or divisor",
+  "((2**(n-1))-1)": "variable exponent, mask, shift or divisor",
+  "((2**n)%2)": "variable exponent, mask, shift or divisor",
+  "((2**n)+(2**n))": "variable exponent, mask, shift or divisor",
+  "((2**n)-(2**(n-1)))": "variable exponent, mask, shift or divisor",
+  "((2**n)-1)": "variable exponent, mask, shift or divisor",
+  "((n//262144)%8)": "period, degree or prefix cap",
+  "((n//4096)%16)": "period, degree or prefix cap",
+  "((n//4096)%64)": "period, degree or prefix cap",
+  "((n//64)%32)": "period, degree or prefix cap",
+  "((n//64)%64)": "period, degree or prefix cap",
+  "(0%n)": "variable exponent, mask, shift or divisor",
+  "(0**n)": "variable exponent, mask, shift or divisor",
+  "(0//n)": "variable exponent, mask, shift or divisor",
+  "(0<<n)": "variable exponent, mask, shift or divisor",
+  "(0>>n)": "variable exponent, mask, shift or divisor",
+  "(1%(2**n))": "variable exponent, mask, shift or divisor",
+  "(1%(n+2))": "variable exponent, mask, shift or divisor",
+  "(1%n)": "variable exponent, mask, shift or divisor",
+  "(1**n)": "variable exponent, mask, shift or divisor",
+  "(10**n)": "variable exponent, mask, shift or divisor",
+  "(1<<n)": "variable exponent, mask, shift or divisor",
+  "(2**(n*2))": "variable exponent, mask, shift or divisor",
+  "(2**(n+1))": "variable exponent, mask, shift or divisor",
+  "(2**(n-1))": "variable exponent, mask, shift or divisor",
+  "(2**n)": "variable exponent, mask, shift or divisor",
+  "(n%(2**16))": "unsupported exponent, mask or shift",
+  "(n%(2**32))": "unsupported exponent, mask or shift",
+  "(n%(2**64))": "unsupported exponent, mask or shift",
+  "(n%(2**8))": "unsupported exponent, mask or shift",
+  "(n%(2**n))": "variable exponent, mask, shift or divisor",
+  "(n%(n+1))": "variable exponent, mask, shift or divisor",
+  "(n%18446744073709551616)": "period, degree or prefix cap",
+  "(n%2147483398)": "period, degree or prefix cap",
+  "(n%2147483562)": "period, degree or prefix cap",
+  "(n%4294967296)": "period, degree or prefix cap",
+  "(n%65536)": "period, degree or prefix cap",
+  "(n%n)": "variable exponent, mask, shift or divisor",
+  "(n&(n-1))": "variable exponent, mask, shift or divisor",
+  "(n&n)": "variable exponent, mask, shift or divisor",
+  "(n**n)": "variable exponent, mask, shift or divisor",
+  "(n//(2**64))": "unsupported exponent, mask or shift",
+  "(n//1000)": "period, degree or prefix cap",
+  "(n//2147483562)": "period, degree or prefix cap",
+  "(n//262144)": "period, degree or prefix cap",
+  "(n//4096)": "period, degree or prefix cap",
+  "(n//52774)": "period, degree or prefix cap",
+  "(n//53668)": "period, degree or prefix cap",
+  "(n//n)": "variable exponent, mask, shift or divisor"
+ }
+}

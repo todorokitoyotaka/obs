@@ -1,0 +1,2247 @@
+{
+ "summary": {
+  "revision": "fee4fb5cb4636625b5bfbc5fa0fb18089f91c622",
+  "files": 33,
+  "operator_nodes": 1595,
+  "candidates": 546,
+  "distinct": 134,
+  "covered": 428,
+  "formulas": 101,
+  "classes": 90,
+  "shared_classes": 10
+ },
+ "groups": [
+  {
+   "expressions": [
+    "n + 1",
+    "1 + n"
+   ],
+   "occurrences": 118,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "1",
+    "2": "1"
+   },
+   "at_zero": "-7/12",
+   "at_minus_one": "-1/12",
+   "polynomials": [
+    {
+     "0": "1",
+     "1": "1"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "n - 1"
+   ],
+   "occurrences": 42,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "-1",
+    "2": "1"
+   },
+   "at_zero": "5/12",
+   "at_minus_one": "1/12"
+  },
+  {
+   "expressions": [
+    "2 * n",
+    "n * 2"
+   ],
+   "occurrences": 39,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "2"
+   },
+   "at_zero": "-1/6",
+   "at_minus_one": "0",
+   "polynomials": [
+    {
+     "1": "2"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "n * n",
+    "n ** 2"
+   ],
+   "occurrences": 31,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "3": "1"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/120",
+   "polynomials": [
+    {
+     "2": "1"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "-n"
+   ],
+   "occurrences": 26,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "-1"
+   },
+   "at_zero": "1/12",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "n % 2",
+    "n & 1"
+   ],
+   "occurrences": 13,
+   "period": 2,
+   "degree": 0,
+   "residues": {
+    "1": "1/2"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/12",
+   "polynomials": [
+    {
+     "0": "1"
+    },
+    {}
+   ]
+  },
+  {
+   "expressions": [
+    "n // 2"
+   ],
+   "occurrences": 12,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "-1/4",
+    "2": "1/2"
+   },
+   "at_zero": "-1/24",
+   "at_minus_one": "-1/24"
+  },
+  {
+   "expressions": [
+    "n + 2"
+   ],
+   "occurrences": 9,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "2",
+    "2": "1"
+   },
+   "at_zero": "-13/12",
+   "at_minus_one": "-1/6"
+  },
+  {
+   "expressions": [
+    "4 * n",
+    "n * 4"
+   ],
+   "occurrences": 9,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "4"
+   },
+   "at_zero": "-1/3",
+   "at_minus_one": "0",
+   "polynomials": [
+    {
+     "1": "4"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "3 * n"
+   ],
+   "occurrences": 7,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "3"
+   },
+   "at_zero": "-1/4",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "1 - n"
+   ],
+   "occurrences": 6,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "1",
+    "2": "-1"
+   },
+   "at_zero": "-5/12",
+   "at_minus_one": "-1/12"
+  },
+  {
+   "expressions": [
+    "n ** 3"
+   ],
+   "occurrences": 6,
+   "period": 1,
+   "degree": 3,
+   "residues": {
+    "4": "1"
+   },
+   "at_zero": "1/120",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "2 * n + 1"
+   ],
+   "occurrences": 5,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "1",
+    "2": "2"
+   },
+   "at_zero": "-2/3",
+   "at_minus_one": "-1/12"
+  },
+  {
+   "expressions": [
+    "11 * n"
+   ],
+   "occurrences": 3,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "11"
+   },
+   "at_zero": "-11/12",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "5 * n"
+   ],
+   "occurrences": 3,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "5"
+   },
+   "at_zero": "-5/12",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "9 * n"
+   ],
+   "occurrences": 3,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "9"
+   },
+   "at_zero": "-3/4",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "n % 4"
+   ],
+   "occurrences": 3,
+   "period": 4,
+   "degree": 0,
+   "residues": {
+    "1": "3/2"
+   },
+   "at_zero": "-1/2",
+   "at_minus_one": "1/2"
+  },
+  {
+   "expressions": [
+    "n * n - n"
+   ],
+   "occurrences": 3,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "2": "-1",
+    "3": "1"
+   },
+   "at_zero": "1/12",
+   "at_minus_one": "1/120"
+  },
+  {
+   "expressions": [
+    "(11 * n + 5) // 10",
+    "(110 * n + 50) // 100",
+    "n + (n + 5) // 10"
+   ],
+   "occurrences": 4,
+   "period": 10,
+   "degree": 1,
+   "residues": {
+    "1": "1/20",
+    "2": "11/10"
+   },
+   "at_zero": "-59/120",
+   "at_minus_one": "5/24",
+   "polynomials": [
+    {
+     "0": "-1/10",
+     "1": "11/10"
+    },
+    {
+     "0": "-1/5",
+     "1": "11/10"
+    },
+    {
+     "0": "-3/10",
+     "1": "11/10"
+    },
+    {
+     "0": "-2/5",
+     "1": "11/10"
+    },
+    {
+     "0": "1/2",
+     "1": "11/10"
+    },
+    {
+     "0": "2/5",
+     "1": "11/10"
+    },
+    {
+     "0": "3/10",
+     "1": "11/10"
+    },
+    {
+     "0": "1/5",
+     "1": "11/10"
+    },
+    {
+     "0": "1/10",
+     "1": "11/10"
+    },
+    {
+     "1": "11/10"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "1 - n * n"
+   ],
+   "occurrences": 2,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "1": "1",
+    "3": "-1"
+   },
+   "at_zero": "-1/2",
+   "at_minus_one": "-11/120"
+  },
+  {
+   "expressions": [
+    "11 * n + 5"
+   ],
+   "occurrences": 2,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "5",
+    "2": "11"
+   },
+   "at_zero": "-41/12",
+   "at_minus_one": "-5/12"
+  },
+  {
+   "expressions": [
+    "3 * (n // 2)"
+   ],
+   "occurrences": 2,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "-3/4",
+    "2": "3/2"
+   },
+   "at_zero": "-1/8",
+   "at_minus_one": "-1/8"
+  },
+  {
+   "expressions": [
+    "3 * (n // 2) + n % 2"
+   ],
+   "occurrences": 2,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "-1/4",
+    "2": "3/2"
+   },
+   "at_zero": "-1/8",
+   "at_minus_one": "-1/24"
+  },
+  {
+   "expressions": [
+    "3 * (n // 2) + n % 2 + 1"
+   ],
+   "occurrences": 2,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "3/4",
+    "2": "3/2"
+   },
+   "at_zero": "-5/8",
+   "at_minus_one": "-1/8"
+  },
+  {
+   "expressions": [
+    "n % 3"
+   ],
+   "occurrences": 2,
+   "period": 3,
+   "degree": 0,
+   "residues": {
+    "1": "1"
+   },
+   "at_zero": "-1/6",
+   "at_minus_one": "1/4"
+  },
+  {
+   "expressions": [
+    "n % 5"
+   ],
+   "occurrences": 2,
+   "period": 5,
+   "degree": 0,
+   "residues": {
+    "1": "2"
+   },
+   "at_zero": "-1",
+   "at_minus_one": "5/6"
+  },
+  {
+   "expressions": [
+    "n * n + 1"
+   ],
+   "occurrences": 2,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "1": "1",
+    "3": "1"
+   },
+   "at_zero": "-1/2",
+   "at_minus_one": "-3/40"
+  },
+  {
+   "expressions": [
+    "n + 37"
+   ],
+   "occurrences": 2,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "37",
+    "2": "1"
+   },
+   "at_zero": "-223/12",
+   "at_minus_one": "-37/12"
+  },
+  {
+   "expressions": [
+    "n - 3"
+   ],
+   "occurrences": 2,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "-3",
+    "2": "1"
+   },
+   "at_zero": "17/12",
+   "at_minus_one": "1/4"
+  },
+  {
+   "expressions": [
+    "n // 5"
+   ],
+   "occurrences": 2,
+   "period": 5,
+   "degree": 1,
+   "residues": {
+    "1": "-2/5",
+    "2": "1/5"
+   },
+   "at_zero": "11/60",
+   "at_minus_one": "-1/6"
+  },
+  {
+   "expressions": [
+    "((n - 7) // 3 + (n + 2) % 4) // 2"
+   ],
+   "occurrences": 1,
+   "period": 12,
+   "degree": 1,
+   "residues": {
+    "1": "-11/12",
+    "2": "1/6"
+   },
+   "at_zero": "49/72",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "(1 - n % 2) * (n // 2)"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "2": "1/4"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "(3 * n * n + 5 * n) // 2"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "2": "5/2",
+    "3": "3/2"
+   },
+   "at_zero": "-5/24",
+   "at_minus_one": "1/80"
+  },
+  {
+   "expressions": [
+    "(3 * n + 1) // 2"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "1/4",
+    "2": "3/2"
+   },
+   "at_zero": "-1/8",
+   "at_minus_one": "1/24"
+  },
+  {
+   "expressions": [
+    "(n * n + 1) // 2"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 2,
+   "residues": {
+    "1": "1/4",
+    "3": "1/2"
+   },
+   "at_zero": "0",
+   "at_minus_one": "11/240"
+  },
+  {
+   "expressions": [
+    "(n * n - n) * (n * n - n)"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 4,
+   "residues": {
+    "3": "1",
+    "4": "-2",
+    "5": "1"
+   },
+   "at_zero": "-1/60",
+   "at_minus_one": "11/2520"
+  },
+  {
+   "expressions": [
+    "(n + 1) * 10"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "10",
+    "2": "10"
+   },
+   "at_zero": "-35/6",
+   "at_minus_one": "-5/6"
+  },
+  {
+   "expressions": [
+    "(n + 2) % 4"
+   ],
+   "occurrences": 1,
+   "period": 4,
+   "degree": 0,
+   "residues": {
+    "1": "3/2"
+   },
+   "at_zero": "-1/2",
+   "at_minus_one": "-1/2"
+  },
+  {
+   "expressions": [
+    "(n + 5) // 10"
+   ],
+   "occurrences": 1,
+   "period": 10,
+   "degree": 1,
+   "residues": {
+    "1": "1/20",
+    "2": "1/10"
+   },
+   "at_zero": "-49/120",
+   "at_minus_one": "5/24"
+  },
+  {
+   "expressions": [
+    "(n - 7) // 3"
+   ],
+   "occurrences": 1,
+   "period": 3,
+   "degree": 1,
+   "residues": {
+    "1": "-8/3",
+    "2": "1/3"
+   },
+   "at_zero": "55/36",
+   "at_minus_one": "1/3"
+  },
+  {
+   "expressions": [
+    "(n - 7) // 3 + (n + 2) % 4"
+   ],
+   "occurrences": 1,
+   "period": 12,
+   "degree": 1,
+   "residues": {
+    "1": "-7/6",
+    "2": "1/3"
+   },
+   "at_zero": "37/36",
+   "at_minus_one": "-1/6"
+  },
+  {
+   "expressions": [
+    "-n * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "3": "-1"
+   },
+   "at_zero": "0",
+   "at_minus_one": "-1/120"
+  },
+  {
+   "expressions": [
+    "-n - 1"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "-1",
+    "2": "-1"
+   },
+   "at_zero": "7/12",
+   "at_minus_one": "1/12"
+  },
+  {
+   "expressions": [
+    "1 + 4 * n",
+    "4 * n + 1"
+   ],
+   "occurrences": 2,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "1",
+    "2": "4"
+   },
+   "at_zero": "-5/6",
+   "at_minus_one": "-1/12",
+   "polynomials": [
+    {
+     "0": "1",
+     "1": "4"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "1 - n % 2"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 0,
+   "residues": {
+    "1": "1/2"
+   },
+   "at_zero": "-1/2",
+   "at_minus_one": "-1/6"
+  },
+  {
+   "expressions": [
+    "10 * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "10"
+   },
+   "at_zero": "-5/6",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "110 * n",
+    "n * 110"
+   ],
+   "occurrences": 2,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "110"
+   },
+   "at_zero": "-55/6",
+   "at_minus_one": "0",
+   "polynomials": [
+    {
+     "1": "110"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "110 * n + 50"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "50",
+    "2": "110"
+   },
+   "at_zero": "-205/6",
+   "at_minus_one": "-25/6"
+  },
+  {
+   "expressions": [
+    "2 * (n % 2)"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 0,
+   "residues": {
+    "1": "1"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/6"
+  },
+  {
+   "expressions": [
+    "2 * n % 1"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": null,
+   "residues": {},
+   "at_zero": "0",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "24 * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "24"
+   },
+   "at_zero": "-2",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "27 * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "27"
+   },
+   "at_zero": "-9/4",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "27 * n * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "3": "27"
+   },
+   "at_zero": "0",
+   "at_minus_one": "9/40"
+  },
+  {
+   "expressions": [
+    "3 * n * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "3": "3"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/40"
+  },
+  {
+   "expressions": [
+    "3 * n * n + 5 * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "2": "5",
+    "3": "3"
+   },
+   "at_zero": "-5/12",
+   "at_minus_one": "1/40"
+  },
+  {
+   "expressions": [
+    "3 * n + 1"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "1",
+    "2": "3"
+   },
+   "at_zero": "-3/4",
+   "at_minus_one": "-1/12"
+  },
+  {
+   "expressions": [
+    "3 * n + 2"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "2",
+    "2": "3"
+   },
+   "at_zero": "-5/4",
+   "at_minus_one": "-1/6"
+  },
+  {
+   "expressions": [
+    "34 * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "34"
+   },
+   "at_zero": "-17/6",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "4 * n * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "3": "4"
+   },
+   "at_zero": "0",
+   "at_minus_one": "1/30"
+  },
+  {
+   "expressions": [
+    "4 * n * n + n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "2": "1",
+    "3": "4"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "1/30"
+  },
+  {
+   "expressions": [
+    "4 * n * n + n + 1"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "1": "1",
+    "2": "1",
+    "3": "4"
+   },
+   "at_zero": "-7/12",
+   "at_minus_one": "-1/20"
+  },
+  {
+   "expressions": [
+    "6 * (n // 2)"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "-3/2",
+    "2": "3"
+   },
+   "at_zero": "-1/4",
+   "at_minus_one": "-1/4"
+  },
+  {
+   "expressions": [
+    "6 * (n // 2) + 2 * (n % 2)"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "-1/2",
+    "2": "3"
+   },
+   "at_zero": "-1/4",
+   "at_minus_one": "-1/12"
+  },
+  {
+   "expressions": [
+    "6 * (n // 2) + 2 * (n % 2) + 1"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "1/2",
+    "2": "3"
+   },
+   "at_zero": "-3/4",
+   "at_minus_one": "-1/6"
+  },
+  {
+   "expressions": [
+    "6 * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "6"
+   },
+   "at_zero": "-1/2",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "7 * n"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "2": "7"
+   },
+   "at_zero": "-7/12",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "7 * n + 9"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "9",
+    "2": "7"
+   },
+   "at_zero": "-61/12",
+   "at_minus_one": "-3/4"
+  },
+  {
+   "expressions": [
+    "8 * n ** 3"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 3,
+   "residues": {
+    "4": "8"
+   },
+   "at_zero": "1/15",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "9 * n + 1"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "1",
+    "2": "9"
+   },
+   "at_zero": "-5/4",
+   "at_minus_one": "-1/12"
+  },
+  {
+   "expressions": [
+    "n % 2 * (n + 1)"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "1/2",
+    "2": "1/2"
+   },
+   "at_zero": "1/12",
+   "at_minus_one": "1/12"
+  },
+  {
+   "expressions": [
+    "n * (n + 1)"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "2": "1",
+    "3": "1"
+   },
+   "at_zero": "-1/12",
+   "at_minus_one": "1/120"
+  },
+  {
+   "expressions": [
+    "n * (n + 1) // 2"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 2,
+   "residues": {
+    "2": "1/2",
+    "3": "1/2"
+   },
+   "at_zero": "-1/24",
+   "at_minus_one": "1/240"
+  },
+  {
+   "expressions": [
+    "n * n // 2"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 2,
+   "residues": {
+    "1": "-1/4",
+    "3": "1/2"
+   },
+   "at_zero": "0",
+   "at_minus_one": "-3/80"
+  },
+  {
+   "expressions": [
+    "n + (1 - n % 2) * (n // 2)"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "2": "5/4"
+   },
+   "at_zero": "-1/6",
+   "at_minus_one": "0"
+  },
+  {
+   "expressions": [
+    "n + 1 + 3",
+    "n + 4"
+   ],
+   "occurrences": 2,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "4",
+    "2": "1"
+   },
+   "at_zero": "-25/12",
+   "at_minus_one": "-1/3",
+   "polynomials": [
+    {
+     "0": "4",
+     "1": "1"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "n + 3"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "3",
+    "2": "1"
+   },
+   "at_zero": "-19/12",
+   "at_minus_one": "-1/4"
+  },
+  {
+   "expressions": [
+    "n + 5"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "5",
+    "2": "1"
+   },
+   "at_zero": "-31/12",
+   "at_minus_one": "-5/12"
+  },
+  {
+   "expressions": [
+    "n + 8000"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "8000",
+    "2": "1"
+   },
+   "at_zero": "-48001/12",
+   "at_minus_one": "-2000/3"
+  },
+  {
+   "expressions": [
+    "n - 2"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "-2",
+    "2": "1"
+   },
+   "at_zero": "11/12",
+   "at_minus_one": "1/6"
+  },
+  {
+   "expressions": [
+    "n - 20000"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "-20000",
+    "2": "1"
+   },
+   "at_zero": "119999/12",
+   "at_minus_one": "5000/3"
+  },
+  {
+   "expressions": [
+    "n - 7"
+   ],
+   "occurrences": 1,
+   "period": 1,
+   "degree": 1,
+   "residues": {
+    "1": "-7",
+    "2": "1"
+   },
+   "at_zero": "41/12",
+   "at_minus_one": "7/12"
+  },
+  {
+   "expressions": [
+    "n - n // 3"
+   ],
+   "occurrences": 1,
+   "period": 3,
+   "degree": 1,
+   "residues": {
+    "1": "1/3",
+    "2": "2/3"
+   },
+   "at_zero": "-1/9",
+   "at_minus_one": "1/12"
+  },
+  {
+   "expressions": [
+    "n // 10"
+   ],
+   "occurrences": 1,
+   "period": 10,
+   "degree": 1,
+   "residues": {
+    "1": "-9/20",
+    "2": "1/10"
+   },
+   "at_zero": "71/120",
+   "at_minus_one": "-3/8"
+  },
+  {
+   "expressions": [
+    "n // 2 + n % 2 * (n + 1)"
+   ],
+   "occurrences": 1,
+   "period": 2,
+   "degree": 1,
+   "residues": {
+    "1": "1/4",
+    "2": "1"
+   },
+   "at_zero": "1/24",
+   "at_minus_one": "1/24"
+  },
+  {
+   "expressions": [
+    "n // 256"
+   ],
+   "occurrences": 1,
+   "period": 256,
+   "degree": 1,
+   "residues": {
+    "1": "-255/512",
+    "2": "1/256"
+   },
+   "at_zero": "64769/3072",
+   "at_minus_one": "-85/8"
+  },
+  {
+   "expressions": [
+    "n // 256 * 3 ** 8"
+   ],
+   "occurrences": 1,
+   "period": 256,
+   "degree": 1,
+   "residues": {
+    "1": "-1673055/512",
+    "2": "6561/256"
+   },
+   "at_zero": "141649803/1024",
+   "at_minus_one": "-557685/8"
+  },
+  {
+   "expressions": [
+    "n // 3"
+   ],
+   "occurrences": 1,
+   "period": 3,
+   "degree": 1,
+   "residues": {
+    "1": "-1/3",
+    "2": "1/3"
+   },
+   "at_zero": "1/36",
+   "at_minus_one": "-1/12"
+  },
+  {
+   "expressions": [
+    "n // 4",
+    "n >> 2"
+   ],
+   "occurrences": 2,
+   "period": 4,
+   "degree": 1,
+   "residues": {
+    "1": "-3/8",
+    "2": "1/4"
+   },
+   "at_zero": "5/48",
+   "at_minus_one": "-1/8",
+   "polynomials": [
+    {
+     "0": "-1/4",
+     "1": "1/4"
+    },
+    {
+     "0": "-1/2",
+     "1": "1/4"
+    },
+    {
+     "0": "-3/4",
+     "1": "1/4"
+    },
+    {
+     "1": "1/4"
+    }
+   ]
+  },
+  {
+   "expressions": [
+    "n // 5 % 4"
+   ],
+   "occurrences": 1,
+   "period": 20,
+   "degree": 0,
+   "residues": {
+    "1": "3/2"
+   },
+   "at_zero": "-11/2",
+   "at_minus_one": "3"
+  },
+  {
+   "expressions": [
+    "n // 6"
+   ],
+   "occurrences": 1,
+   "period": 6,
+   "degree": 1,
+   "residues": {
+    "1": "-5/12",
+    "2": "1/6"
+   },
+   "at_zero": "19/72",
+   "at_minus_one": "-5/24"
+  }
+ ],
+ "outside_grammar": [
+  "2 ** n",
+  "3 ** n",
+  "not n",
+  "2 ** (n + 1)",
+  "5 ** n",
+  "35 * 2 ** n",
+  "5 ** (n - 1)",
+  "10 ** n",
+  "3 ** (n + 1)",
+  "n & -n",
+  "1 % n",
+  "1 << n",
+  "15 ** n",
+  "2 ** n + 1",
+  "4 * 5 ** (n - 1)",
+  "n / 10",
+  "(-1) ** n",
+  "(2 ** n + 1) * 2 ** 8",
+  "(2 ** n + 1) * 256",
+  "(n + 1) / 10",
+  "(n + 1) / 10 - 1",
+  "1 - 2 ** (-n)",
+  "1 / n",
+  "10 ** (n + 1)",
+  "2 * 10 ** n",
+  "2 ** (-n)",
+  "5 ** (-n)",
+  "5 ** (2 * n)",
+  "6 ** n",
+  "9 ** n",
+  "n * 110 / 100",
+  "n / 10 - 1",
+  "n / 2"
+ ],
+ "pairs": {
+  "equal": 12,
+  "different": 5038,
+  "first_witness_histogram": {
+   "1": 4530,
+   "2": 412,
+   "3": 44,
+   "4": 21,
+   "5": 18,
+   "6": 4,
+   "10": 5,
+   "20": 1,
+   "256": 3
+  },
+  "same_residues_and_at_zero": [
+   {
+    "left": "n % 4",
+    "right": "(n + 2) % 4",
+    "n": 1,
+    "values": [
+     1,
+     3
+    ],
+    "at_minus_one": [
+     "1/2",
+     "-1/2"
+    ]
+   }
+  ]
+ },
+ "parity": {
+  "values": [
+   0,
+   1
+  ],
+  "repeats": true,
+  "period_proved": true,
+  "period_steps": 160,
+  "other_shifts_accepted": []
+ },
+ "locations": {
+  "((n - 7) // 3 + (n + 2) % 4) // 2": [
+   "residue_experiment.py:38:12"
+  ],
+  "(-1) ** n": [
+   "elliptic/ec.py:116:107"
+  ],
+  "(1 - n % 2) * (n // 2)": [
+   "fractran_experiment.py:14:16"
+  ],
+  "(11 * n + 5) // 10": [
+   "lfun/rounding_audit.py:58:18",
+   "residue_experiment.py:42:12"
+  ],
+  "(110 * n + 50) // 100": [
+   "lfun/experiment.py:88:17"
+  ],
+  "(2 ** n + 1) * 2 ** 8": [
+   "timed_experiment.py:109:30"
+  ],
+  "(2 ** n + 1) * 256": [
+   "peak_experiment.py:138:30"
+  ],
+  "(3 * n * n + 5 * n) // 2": [
+   "boundary_obs.py:89:20"
+  ],
+  "(3 * n + 1) // 2": [
+   "residue_experiment.py:145:48"
+  ],
+  "(n * n + 1) // 2": [
+   "residue_experiment.py:30:12"
+  ],
+  "(n * n - n) * (n * n - n)": [
+   "compose_experiment.py:41:44"
+  ],
+  "(n + 1) * 10": [
+   "elliptic/experiment.py:114:26"
+  ],
+  "(n + 1) / 10": [
+   "elliptic/experiment.py:116:59"
+  ],
+  "(n + 1) / 10 - 1": [
+   "elliptic/experiment.py:116:59"
+  ],
+  "(n + 2) % 4": [
+   "residue_experiment.py:38:28"
+  ],
+  "(n + 5) // 10": [
+   "lfun/rounding_audit.py:62:42"
+  ],
+  "(n - 7) // 3": [
+   "residue_experiment.py:38:13"
+  ],
+  "(n - 7) // 3 + (n + 2) % 4": [
+   "residue_experiment.py:38:13"
+  ],
+  "-n": [
+   "bridge/audit.py:78:33",
+   "bridge/bridge.py:59:17",
+   "bridge/experiment.py:17:12",
+   "bridge/shape.py:230:16",
+   "bridge/shape.py:306:30",
+   "bridge/shape.py:279:24",
+   "bridge/shape.py:279:40",
+   "bridge/shape.py:226:36",
+   "elliptic/ec.py:92:21",
+   "elliptic/ec.py:92:83",
+   "elliptic/ec.py:41:16",
+   "elliptic/experiment.py:63:35",
+   "elliptic/test_ec.py:38:39",
+   "fractran.py:48:18",
+   "lfun/experiment.py:87:31",
+   "lfun/experiment.py:87:43",
+   "lfun/lfun.py:42:74",
+   "lfun/lfun.py:43:20",
+   "lfun/lfun.py:57:60",
+   "lfun/lfun.py:42:28",
+   "lfun/lfun.py:77:42",
+   "residue_experiment.py:72:60",
+   "unit/experiment.py:69:22",
+   "unit/unit.py:25:14",
+   "unit/unit.py:38:14",
+   "unit/unit.py:41:18"
+  ],
+  "-n * n": [
+   "elliptic/ec.py:41:16"
+  ],
+  "-n - 1": [
+   "lfun/lfun.py:43:20"
+  ],
+  "1 % n": [
+   "lfun/lfun.py:217:17",
+   "lfun/lfun.py:230:106"
+  ],
+  "1 + 4 * n": [
+   "timed_experiment.py:99:59"
+  ],
+  "1 + n": [
+   "timed_experiment.py:99:39"
+  ],
+  "1 - 2 ** (-n)": [
+   "lfun/experiment.py:87:38"
+  ],
+  "1 - n": [
+   "basis_experiment.py:29:13",
+   "bridge/shape.py:302:58",
+   "elliptic/ec.py:105:73",
+   "lfun/experiment.py:57:32",
+   "lfun/lfun.py:42:56",
+   "lfun/lfun.py:54:58"
+  ],
+  "1 - n % 2": [
+   "fractran_experiment.py:14:17"
+  ],
+  "1 - n * n": [
+   "elliptic/experiment.py:116:32",
+   "elliptic/experiment.py:117:32"
+  ],
+  "1 / n": [
+   "elliptic/ec.py:105:82"
+  ],
+  "1 << n": [
+   "timed_obs.py:84:25",
+   "timed_obs.py:142:28"
+  ],
+  "10 * n": [
+   "basis_experiment.py:122:51"
+  ],
+  "10 ** (n + 1)": [
+   "tagged_obs.py:23:16"
+  ],
+  "10 ** n": [
+   "bridge/experiment.py:80:46",
+   "bridge/experiment.py:81:50",
+   "tagged_obs.py:21:20",
+   "tagged_obs.py:22:24"
+  ],
+  "11 * n": [
+   "lfun/rounding_audit.py:58:19",
+   "lfun/rounding_audit.py:59:41",
+   "residue_experiment.py:42:13"
+  ],
+  "11 * n + 5": [
+   "lfun/rounding_audit.py:58:19",
+   "residue_experiment.py:42:13"
+  ],
+  "110 * n": [
+   "lfun/experiment.py:88:18"
+  ],
+  "110 * n + 50": [
+   "lfun/experiment.py:88:18"
+  ],
+  "15 ** n": [
+   "peak_experiment.py:79:60",
+   "timed_experiment.py:93:61"
+  ],
+  "2 * (n % 2)": [
+   "basis_experiment.py:120:54"
+  ],
+  "2 * 10 ** n": [
+   "tagged_obs.py:22:20"
+  ],
+  "2 * n": [
+   "basis_experiment.py:122:56",
+   "basis_experiment.py:122:43",
+   "boundary_experiment.py:109:45",
+   "boundary_obs.py:95:20",
+   "boundary_obs.py:83:19",
+   "boundary_obs.py:80:21",
+   "bridge/experiment.py:48:35",
+   "bridge/shape.py:294:21",
+   "bridge/shape.py:295:17",
+   "bridge/shape.py:299:37",
+   "compose_experiment.py:25:12",
+   "compose_experiment.py:41:17",
+   "compose_experiment.py:41:33",
+   "elliptic/ec.py:146:32",
+   "elliptic/ec.py:158:13",
+   "elliptic/ec.py:165:35",
+   "elliptic/ec.py:177:34",
+   "elliptic/ec.py:34:30",
+   "elliptic/experiment.py:118:24",
+   "fractran_experiment.py:24:19",
+   "lfun/experiment.py:75:24",
+   "lfun/lfun.py:45:57",
+   "lfun/lfun.py:46:38",
+   "lfun/lfun.py:45:34",
+   "lfun/lfun.py:46:22",
+   "lfun/lfun.py:189:57",
+   "lfun/lfun.py:243:28",
+   "peak_obs.py:65:71",
+   "residue_experiment.py:22:12",
+   "residue_experiment.py:70:33",
+   "tagged_obs.py:59:18",
+   "tagged_obs.py:14:64",
+   "tagged_obs.py:110:39",
+   "tagged_obs.py:131:64",
+   "unit/unit.py:19:13"
+  ],
+  "2 * n % 1": [
+   "lfun/lfun.py:243:28"
+  ],
+  "2 * n + 1": [
+   "lfun/lfun.py:189:57",
+   "tagged_obs.py:14:64",
+   "tagged_obs.py:110:39",
+   "tagged_obs.py:131:64",
+   "unit/unit.py:19:13"
+  ],
+  "2 ** (-n)": [
+   "lfun/experiment.py:87:40"
+  ],
+  "2 ** (n + 1)": [
+   "peak_experiment.py:79:68",
+   "peak_obs.py:148:69",
+   "tagged_obs.py:23:41",
+   "tagged_obs.py:52:39",
+   "tagged_obs.py:22:46",
+   "timed_experiment.py:93:69",
+   "timed_obs.py:144:34"
+  ],
+  "2 ** n": [
+   "basis_experiment.py:116:25",
+   "basis_experiment.py:169:68",
+   "boundary_experiment.py:101:13",
+   "boundary_experiment.py:84:26",
+   "boundary_experiment.py:108:20",
+   "boundary_experiment.py:69:46",
+   "boundary_experiment.py:54:42",
+   "fractran_experiment.py:22:34",
+   "fractran_experiment.py:24:40",
+   "peak_experiment.py:34:13",
+   "peak_experiment.py:105:22",
+   "peak_experiment.py:138:31",
+   "peak_experiment.py:114:30",
+   "peak_obs.py:94:13",
+   "peak_obs.py:148:34",
+   "residue_experiment.py:150:33",
+   "residue_experiment.py:143:34",
+   "tagged_experiment.py:47:18",
+   "tagged_obs.py:21:41",
+   "timed_experiment.py:37:40",
+   "timed_experiment.py:109:31",
+   "timed_experiment.py:44:61",
+   "unit/experiment.py:97:26",
+   "unit/experiment.py:81:34",
+   "unit/experiment.py:105:32"
+  ],
+  "2 ** n + 1": [
+   "peak_experiment.py:138:31",
+   "timed_experiment.py:109:31"
+  ],
+  "24 * n": [
+   "fractran_experiment.py:78:46"
+  ],
+  "27 * n": [
+   "elliptic/ec.py:41:38"
+  ],
+  "27 * n * n": [
+   "elliptic/ec.py:41:38"
+  ],
+  "3 * (n // 2)": [
+   "basis_experiment.py:121:53",
+   "tagged_experiment.py:118:17"
+  ],
+  "3 * (n // 2) + n % 2": [
+   "basis_experiment.py:121:53",
+   "tagged_experiment.py:118:17"
+  ],
+  "3 * (n // 2) + n % 2 + 1": [
+   "basis_experiment.py:121:53",
+   "tagged_experiment.py:118:17"
+  ],
+  "3 * n": [
+   "boundary_obs.py:76:21",
+   "boundary_obs.py:89:21",
+   "lfun/lfun.py:176:71",
+   "peak_experiment.py:125:40",
+   "peak_experiment.py:126:53",
+   "peak_experiment.py:131:37",
+   "residue_experiment.py:145:49"
+  ],
+  "3 * n * n": [
+   "boundary_obs.py:89:21"
+  ],
+  "3 * n * n + 5 * n": [
+   "boundary_obs.py:89:21"
+  ],
+  "3 * n + 1": [
+   "residue_experiment.py:145:49"
+  ],
+  "3 * n + 2": [
+   "boundary_obs.py:76:21"
+  ],
+  "3 ** (n + 1)": [
+   "boundary_experiment.py:84:15",
+   "boundary_experiment.py:69:53",
+   "peak_obs.py:149:67",
+   "timed_obs.py:143:41"
+  ],
+  "3 ** n": [
+   "basis_experiment.py:116:32",
+   "boundary_experiment.py:88:19",
+   "boundary_experiment.py:116:64",
+   "boundary_experiment.py:54:49",
+   "fractran_experiment.py:20:13",
+   "peak_experiment.py:105:29",
+   "peak_experiment.py:129:25",
+   "peak_experiment.py:114:37",
+   "peak_obs.py:94:20",
+   "peak_obs.py:149:34",
+   "tagged_experiment.py:47:25",
+   "timed_experiment.py:37:47",
+   "timed_experiment.py:44:68",
+   "timed_obs.py:143:77",
+   "unit/experiment.py:97:33",
+   "unit/experiment.py:81:41",
+   "unit/experiment.py:105:39"
+  ],
+  "34 * n": [
+   "boundary_experiment.py:110:42"
+  ],
+  "35 * 2 ** n": [
+   "peak_experiment.py:105:17",
+   "peak_experiment.py:114:25",
+   "tagged_experiment.py:47:13",
+   "timed_experiment.py:37:35",
+   "timed_experiment.py:44:56"
+  ],
+  "4 * 5 ** (n - 1)": [
+   "tagged_obs.py:119:26",
+   "timed_obs.py:152:41"
+  ],
+  "4 * n": [
+   "basis_experiment.py:169:36",
+   "basis_experiment.py:119:41",
+   "compose_experiment.py:45:12",
+   "elliptic/ec.py:34:24",
+   "elliptic/ec.py:34:52",
+   "elliptic/ec.py:57:35",
+   "elliptic/ec.py:40:25",
+   "timed_experiment.py:99:61"
+  ],
+  "4 * n * n": [
+   "compose_experiment.py:45:12"
+  ],
+  "4 * n * n + n": [
+   "compose_experiment.py:45:12"
+  ],
+  "4 * n * n + n + 1": [
+   "compose_experiment.py:45:12"
+  ],
+  "4 * n + 1": [
+   "basis_experiment.py:119:41"
+  ],
+  "5 * n": [
+   "boundary_experiment.py:106:28",
+   "boundary_obs.py:89:29",
+   "peak_experiment.py:146:18"
+  ],
+  "5 ** (-n)": [
+   "lfun/experiment.py:87:28"
+  ],
+  "5 ** (2 * n)": [
+   "boundary_experiment.py:109:41"
+  ],
+  "5 ** (n - 1)": [
+   "tagged_obs.py:48:53",
+   "tagged_obs.py:49:46",
+   "tagged_obs.py:119:30",
+   "timed_obs.py:152:29",
+   "timed_obs.py:152:45"
+  ],
+  "5 ** n": [
+   "boundary_experiment.py:103:17",
+   "boundary_experiment.py:109:25",
+   "tagged_obs.py:32:16",
+   "tagged_obs.py:48:30",
+   "tagged_obs.py:120:24",
+   "timed_obs.py:75:18",
+   "timed_obs.py:152:17"
+  ],
+  "6 * (n // 2)": [
+   "basis_experiment.py:120:45"
+  ],
+  "6 * (n // 2) + 2 * (n % 2)": [
+   "basis_experiment.py:120:45"
+  ],
+  "6 * (n // 2) + 2 * (n % 2) + 1": [
+   "basis_experiment.py:120:45"
+  ],
+  "6 * n": [
+   "boundary_experiment.py:110:53"
+  ],
+  "6 ** n": [
+   "basis_experiment.py:136:17"
+  ],
+  "7 * n": [
+   "boundary_experiment.py:106:18"
+  ],
+  "7 * n + 9": [
+   "boundary_experiment.py:106:18"
+  ],
+  "8 * n ** 3": [
+   "elliptic/ec.py:41:28"
+  ],
+  "9 * n": [
+   "boundary_experiment.py:110:36",
+   "bridge/experiment.py:79:90",
+   "elliptic/ec.py:41:49"
+  ],
+  "9 * n + 1": [
+   "bridge/experiment.py:79:90"
+  ],
+  "9 ** n": [
+   "boundary_experiment.py:109:33"
+  ],
+  "n % 2": [
+   "basis_experiment.py:121:62",
+   "basis_experiment.py:120:57",
+   "bridge/audit.py:114:34",
+   "fractran_experiment.py:14:21",
+   "lfun/rounding_audit.py:19:16",
+   "peak_experiment.py:77:16",
+   "residue_experiment.py:46:22",
+   "residue_experiment.py:87:12",
+   "residue_experiment.py:85:26",
+   "residue_experiment.py:145:32",
+   "tagged_experiment.py:118:28",
+   "timed_experiment.py:91:16"
+  ],
+  "n % 2 * (n + 1)": [
+   "residue_experiment.py:46:21"
+  ],
+  "n % 3": [
+   "residue_experiment.py:96:23",
+   "residue_experiment.py:150:42"
+  ],
+  "n % 4": [
+   "residue_experiment.py:94:59",
+   "unit/experiment.py:70:26",
+   "unit/unit.py:45:12"
+  ],
+  "n % 5": [
+   "lfun/rounding_audit.py:67:28",
+   "timed_obs.py:45:11"
+  ],
+  "n & -n": [
+   "unit/experiment.py:69:18",
+   "unit/unit.py:25:10",
+   "unit/unit.py:38:10",
+   "unit/unit.py:41:14"
+  ],
+  "n & 1": [
+   "local_obs.py:57:16"
+  ],
+  "n * (n + 1)": [
+   "residue_experiment.py:26:12"
+  ],
+  "n * (n + 1) // 2": [
+   "residue_experiment.py:26:12"
+  ],
+  "n * 110": [
+   "lfun/experiment.py:88:41"
+  ],
+  "n * 110 / 100": [
+   "lfun/experiment.py:88:41"
+  ],
+  "n * 2": [
+   "bridge/experiment.py:38:127",
+   "elliptic/ec.py:177:12",
+   "lfun/lfun.py:188:46",
+   "tagged_obs.py:112:35"
+  ],
+  "n * 4": [
+   "tagged_obs.py:49:38"
+  ],
+  "n * n": [
+   "compose_experiment.py:29:12",
+   "compose_experiment.py:33:12",
+   "compose_experiment.py:37:12",
+   "compose_experiment.py:41:45",
+   "compose_experiment.py:41:57",
+   "elliptic/ec.py:40:57",
+   "elliptic/ec.py:34:16",
+   "elliptic/ec.py:34:44",
+   "elliptic/ec.py:21:15",
+   "elliptic/ec.py:54:16",
+   "elliptic/ec.py:21:41",
+   "elliptic/ec.py:40:14",
+   "elliptic/ec.py:157:35",
+   "elliptic/ec.py:50:31",
+   "elliptic/experiment.py:42:12",
+   "elliptic/experiment.py:116:34",
+   "elliptic/experiment.py:117:34",
+   "elliptic/test_ec.py:45:13",
+   "lfun/experiment.py:79:24",
+   "lfun/experiment.py:79:32",
+   "lfun/experiment.py:80:37",
+   "local_obs.py:92:11",
+   "residue.py:16:11",
+   "residue_experiment.py:34:12",
+   "residue_experiment.py:30:13",
+   "residue_experiment.py:93:19",
+   "residue_experiment.py:91:20"
+  ],
+  "n * n + 1": [
+   "compose_experiment.py:33:12",
+   "residue_experiment.py:30:13"
+  ],
+  "n * n - n": [
+   "compose_experiment.py:37:12",
+   "compose_experiment.py:41:45",
+   "compose_experiment.py:41:57"
+  ],
+  "n * n // 2": [
+   "residue_experiment.py:34:12"
+  ],
+  "n ** 2": [
+   "boundary_experiment.py:93:54",
+   "compose_experiment.py:126:41",
+   "experiment.py:106:52",
+   "lfun/lfun.py:46:45"
+  ],
+  "n ** 3": [
+   "elliptic/ec.py:41:30",
+   "elliptic/ec.py:56:17",
+   "elliptic/ec.py:185:20",
+   "elliptic/ec.py:50:53",
+   "elliptic/experiment.py:42:35",
+   "elliptic/test_ec.py:45:35"
+  ],
+  "n + (1 - n % 2) * (n // 2)": [
+   "fractran_experiment.py:14:12"
+  ],
+  "n + (n + 5) // 10": [
+   "lfun/rounding_audit.py:62:40"
+  ],
+  "n + 1": [
+   "basis_experiment.py:118:42",
+   "basis_experiment.py:125:45",
+   "boundary_experiment.py:24:23",
+   "boundary_experiment.py:65:32",
+   "boundary_experiment.py:66:20",
+   "boundary_experiment.py:84:19",
+   "boundary_experiment.py:54:59",
+   "boundary_experiment.py:69:57",
+   "boundary_experiment.py:75:44",
+   "boundary_obs.py:64:12",
+   "boundary_obs.py:20:24",
+   "boundary_obs.py:20:54",
+   "boundary_obs.py:26:39",
+   "boundary_obs.py:26:31",
+   "boundary_obs.py:29:38",
+   "boundary_obs.py:29:30",
+   "bridge/bridge.py:25:12",
+   "bridge/bridge.py:25:50",
+   "bridge/bridge.py:43:34",
+   "bridge/bridge.py:68:60",
+   "bridge/experiment.py:86:47",
+   "bridge/shape.py:295:43",
+   "compose_experiment.py:21:12",
+   "elliptic/ec.py:17:27",
+   "elliptic/ec.py:192:14",
+   "elliptic/ec.py:194:23",
+   "elliptic/ec.py:63:27",
+   "elliptic/ec.py:73:27",
+   "elliptic/ec.py:22:30",
+   "elliptic/ec.py:117:32",
+   "elliptic/ec.py:75:46",
+   "elliptic/experiment.py:51:39",
+   "elliptic/experiment.py:36:22",
+   "elliptic/experiment.py:86:39",
+   "elliptic/experiment.py:114:27",
+   "elliptic/experiment.py:116:60",
+   "experiment.py:39:23",
+   "experiment.py:48:17",
+   "experiment.py:69:67",
+   "fractran.py:35:24",
+   "fractran_experiment.py:19:20",
+   "fractran_experiment.py:32:24",
+   "lfun/experiment.py:35:89",
+   "lfun/experiment.py:39:34",
+   "lfun/experiment.py:39:73",
+   "lfun/lfun.py:31:67",
+   "lfun/lfun.py:236:23",
+   "lfun/lfun.py:88:90",
+   "lfun/lfun.py:221:34",
+   "lfun/lfun.py:35:68",
+   "lfun/lfun.py:120:39",
+   "lfun/lfun.py:230:36",
+   "lfun/lfun.py:88:61",
+   "lfun/lfun.py:256:53",
+   "lfun/lfun.py:256:76",
+   "lfun/lfun.py:31:22",
+   "lfun/rounding_audit.py:22:55",
+   "local_obs.py:113:71",
+   "peak_experiment.py:102:23",
+   "peak_experiment.py:103:30",
+   "peak_experiment.py:76:40",
+   "peak_experiment.py:20:29",
+   "peak_experiment.py:103:24",
+   "peak_experiment.py:20:36",
+   "peak_experiment.py:79:72",
+   "peak_experiment.py:64:53",
+   "peak_experiment.py:85:70",
+   "peak_obs.py:25:26",
+   "peak_obs.py:136:33",
+   "peak_obs.py:140:24",
+   "peak_obs.py:141:28",
+   "peak_obs.py:41:71",
+   "peak_obs.py:41:50",
+   "peak_obs.py:148:73",
+   "peak_obs.py:149:71",
+   "residue.py:94:27",
+   "residue_experiment.py:26:17",
+   "residue_experiment.py:46:32",
+   "residue_experiment.py:113:27",
+   "residue_experiment.py:114:28",
+   "residue_experiment.py:111:37",
+   "residue_experiment.py:89:38",
+   "residue_experiment.py:127:35",
+   "ski.py:20:24",
+   "ski.py:57:24",
+   "tagged_experiment.py:118:45",
+   "tagged_obs.py:20:20",
+   "tagged_obs.py:51:20",
+   "tagged_obs.py:23:45",
+   "tagged_obs.py:40:30",
+   "tagged_obs.py:23:21",
+   "tagged_obs.py:52:43",
+   "tagged_obs.py:103:28",
+   "tagged_obs.py:22:50",
+   "tagged_obs.py:52:31",
+   "tagged_obs.py:93:78",
+   "tagged_obs.py:107:40",
+   "tagged_obs.py:134:86",
+   "tagged_obs.py:93:57",
+   "tagged_obs.py:134:65",
+   "timed_experiment.py:35:30",
+   "timed_experiment.py:35:20",
+   "timed_experiment.py:90:41",
+   "timed_experiment.py:93:73",
+   "timed_obs.py:17:19",
+   "timed_obs.py:21:23",
+   "timed_obs.py:47:30",
+   "timed_obs.py:46:18",
+   "timed_obs.py:111:24",
+   "timed_obs.py:113:28",
+   "timed_obs.py:64:65",
+   "timed_obs.py:144:38",
+   "timed_obs.py:64:44",
+   "timed_obs.py:143:45",
+   "unit/unit.py:39:14",
+   "unit/unit.py:42:18",
+   "unit/unit.py:26:36"
+  ],
+  "n + 1 + 3": [
+   "boundary_obs.py:64:12"
+  ],
+  "n + 2": [
+   "boundary_obs.py:95:12",
+   "boundary_obs.py:63:16",
+   "residue_experiment.py:38:29",
+   "tagged_obs.py:47:23",
+   "tagged_obs.py:32:40",
+   "tagged_obs.py:117:31",
+   "tagged_obs.py:101:60",
+   "timed_obs.py:150:27",
+   "timed_obs.py:75:38"
+  ],
+  "n + 3": [
+   "boundary_obs.py:89:12"
+  ],
+  "n + 37": [
+   "peak_experiment.py:103:35",
+   "timed_experiment.py:35:39"
+  ],
+  "n + 4": [
+   "lfun/experiment.py:32:12"
+  ],
+  "n + 5": [
+   "lfun/rounding_audit.py:62:43"
+  ],
+  "n + 8000": [
+   "elliptic/experiment.py:94:32"
+  ],
+  "n - 1": [
+   "arithmetic.py:133:60",
+   "basis_experiment.py:38:26",
+   "basis_experiment.py:47:17",
+   "basis_experiment.py:37:55",
+   "basis_experiment.py:38:37",
+   "basis_experiment.py:53:19",
+   "basis_experiment.py:39:49",
+   "basis_experiment.py:52:34",
+   "basis_experiment.py:67:30",
+   "basis_experiment.py:52:26",
+   "bridge/audit.py:21:38",
+   "bridge/audit.py:53:43",
+   "bridge/bridge.py:52:31",
+   "bridge/bridge.py:44:42",
+   "bridge/shape.py:303:60",
+   "elliptic/ec.py:62:29",
+   "elliptic/ec.py:104:67",
+   "fractran_experiment.py:81:44",
+   "lfun/experiment.py:81:52",
+   "lfun/lfun.py:42:64",
+   "lfun/lfun.py:92:14",
+   "lfun/lfun.py:214:29",
+   "lfun/lfun.py:212:64",
+   "lfun/lfun.py:255:65",
+   "lfun/lfun.py:255:77",
+   "lfun/lfun.py:112:33",
+   "lfun/lfun.py:245:33",
+   "lfun/rounding_audit.py:63:28",
+   "peak_experiment.py:78:33",
+   "residue_experiment.py:117:35",
+   "residue_experiment.py:117:49",
+   "residue_experiment.py:126:24",
+   "tagged_obs.py:40:21",
+   "tagged_obs.py:118:32",
+   "tagged_obs.py:48:57",
+   "tagged_obs.py:49:50",
+   "tagged_obs.py:119:34",
+   "timed_experiment.py:92:33",
+   "timed_obs.py:20:27",
+   "timed_obs.py:151:28",
+   "timed_obs.py:152:33",
+   "timed_obs.py:152:49"
+  ],
+  "n - 2": [
+   "lfun/experiment.py:73:24"
+  ],
+  "n - 20000": [
+   "bridge/experiment.py:86:33"
+  ],
+  "n - 3": [
+   "bridge/audit.py:64:30",
+   "bridge/audit.py:64:22"
+  ],
+  "n - 7": [
+   "residue_experiment.py:38:14"
+  ],
+  "n - n // 3": [
+   "fractran_experiment.py:21:15"
+  ],
+  "n / 10": [
+   "elliptic/experiment.py:52:16",
+   "elliptic/experiment.py:117:59"
+  ],
+  "n / 10 - 1": [
+   "elliptic/experiment.py:117:59"
+  ],
+  "n / 2": [
+   "lfun/lfun.py:261:36"
+  ],
+  "n // 10": [
+   "bridge/experiment.py:81:40"
+  ],
+  "n // 2": [
+   "basis_experiment.py:85:19",
+   "basis_experiment.py:120:36",
+   "basis_experiment.py:120:48",
+   "basis_experiment.py:121:46",
+   "basis_experiment.py:121:56",
+   "bridge/audit.py:114:26",
+   "fractran_experiment.py:14:31",
+   "residue_experiment.py:18:12",
+   "residue_experiment.py:46:12",
+   "residue_experiment.py:145:24",
+   "tagged_experiment.py:117:22",
+   "tagged_experiment.py:118:20"
+  ],
+  "n // 2 + n % 2 * (n + 1)": [
+   "residue_experiment.py:46:12"
+  ],
+  "n // 256": [
+   "timed_experiment.py:126:36"
+  ],
+  "n // 256 * 3 ** 8": [
+   "timed_experiment.py:126:35"
+  ],
+  "n // 3": [
+   "fractran_experiment.py:21:19"
+  ],
+  "n // 4": [
+   "lfun/lfun.py:212:77"
+  ],
+  "n // 5": [
+   "lfun/rounding_audit.py:67:14",
+   "timed_obs.py:46:27"
+  ],
+  "n // 5 % 4": [
+   "lfun/rounding_audit.py:67:13"
+  ],
+  "n // 6": [
+   "elliptic/experiment.py:37:12"
+  ],
+  "n >> 2": [
+   "unit/unit.py:46:36"
+  ],
+  "not n": [
+   "boundary_obs.py:62:8",
+   "bridge/shape.py:120:12",
+   "bridge/shape.py:283:12",
+   "bridge/shape.py:96:16",
+   "elliptic/experiment.py:109:56",
+   "fractran.py:91:20",
+   "lfun/rounding_audit.py:21:39",
+   "lfun/rounding_audit.py:25:54",
+   "lfun/rounding_audit.py:26:55",
+   "residue.py:116:8",
+   "timed_obs.py:32:12"
+  ]
+ }
+}

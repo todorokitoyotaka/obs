@@ -1,0 +1,1684 @@
+{
+ "lean": "4.37.1",
+ "census": {
+  "summary": {
+   "init": {
+    "theorems": 2190,
+    "occurrences": 916,
+    "forms": 50,
+    "covered": 26,
+    "classes": 11,
+    "python_matches": 8
+   },
+   "ported": {
+    "theorems": 1,
+    "occurrences": 33,
+    "forms": 26,
+    "covered": 26,
+    "classes": 15,
+    "python_matches": 15
+   },
+   "unit": {
+    "theorems": 129,
+    "occurrences": 53,
+    "forms": 9,
+    "covered": 6,
+    "classes": 6,
+    "python_matches": 4
+   }
+  },
+  "sections": {
+   "init": {
+    "classes": [
+     {
+      "lean": [
+       {
+        "expression": "n + 1 + 1",
+        "occurrences": 3,
+        "examples": [
+         "Nat.add_one_add_one_ne_one",
+         "Nat.one_lt_succ_succ",
+         "Nat.succ_succ_ne_one"
+        ]
+       },
+       {
+        "expression": "n + 2",
+        "occurrences": 9,
+        "examples": [
+         "Nat.one_lt_pow'",
+         "Nat.one_mod",
+         "Nat.pow_dvd_pow_iff_le_right'"
+        ]
+       }
+      ],
+      "python": [
+       "n + 2"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "2",
+        "1": "1"
+       }
+      ],
+      "old_obs": {
+       "kind": "translate",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "0 * n",
+        "occurrences": 1,
+        "examples": [
+         "Nat.zero_mul"
+        ]
+       },
+       {
+        "expression": "n % 1",
+        "occurrences": 1,
+        "examples": [
+         "Nat.mod_one"
+        ]
+       },
+       {
+        "expression": "n & 0",
+        "occurrences": 1,
+        "examples": [
+         "Nat.and_zero"
+        ]
+       },
+       {
+        "expression": "n * 0",
+        "occurrences": 1,
+        "examples": [
+         "Nat.mul_zero"
+        ]
+       }
+      ],
+      "python": [
+       "2 * n % 1"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {}
+      ],
+      "old_obs": {
+       "kind": "zero",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "0 + n",
+        "occurrences": 1,
+        "examples": [
+         "Nat.zero_add"
+        ]
+       },
+       {
+        "expression": "1 * n",
+        "occurrences": 1,
+        "examples": [
+         "Nat.one_mul"
+        ]
+       },
+       {
+        "expression": "n ** 1",
+        "occurrences": 1,
+        "examples": [
+         "Nat.pow_one"
+        ]
+       },
+       {
+        "expression": "n * 1",
+        "occurrences": 1,
+        "examples": [
+         "Nat.mul_one"
+        ]
+       },
+       {
+        "expression": "n + 0",
+        "occurrences": 1,
+        "examples": [
+         "Nat.add_zero"
+        ]
+       },
+       {
+        "expression": "n // 1",
+        "occurrences": 1,
+        "examples": [
+         "Nat.div_one"
+        ]
+       },
+       {
+        "expression": "n >> 0",
+        "occurrences": 1,
+        "examples": [
+         "Nat.shiftRight_zero"
+        ]
+       }
+      ],
+      "python": [],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "1": "1"
+       }
+      ],
+      "old_obs": {
+       "kind": "translate",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "1 + n",
+        "occurrences": 6,
+        "examples": [
+         "Nat.lt_one_add_iff",
+         "Nat.one_add",
+         "Nat.one_add_le_iff"
+        ]
+       },
+       {
+        "expression": "n + 1",
+        "occurrences": 627,
+        "examples": [
+         "Nat.Internal.Linear.Poly.cancelAux.eq_2",
+         "Nat.Internal.Linear.Poly.cancelAux.eq_3",
+         "Nat.Internal.Linear.Poly.cancelAux.eq_4"
+        ]
+       }
+      ],
+      "python": [
+       "n + 1",
+       "1 + n"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "1",
+        "1": "1"
+       }
+      ],
+      "old_obs": {
+       "kind": "translate",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "2 * n",
+        "occurrences": 11,
+        "examples": [
+         "Nat.eq_of_dvd_of_lt_two_mul",
+         "Nat.eq_zero_of_two_mul_le",
+         "Nat.log2_two_mul"
+        ]
+       },
+       {
+        "expression": "n * 2",
+        "occurrences": 3,
+        "examples": [
+         "Nat.isPowerOfTwo_mul_two_of_isPowerOfTwo",
+         "Nat.mul_two",
+         "Nat.nextPowerOfTwo_dec"
+        ]
+       },
+       {
+        "expression": "n + n",
+        "occurrences": 3,
+        "examples": [
+         "Nat.add_self_ne_one",
+         "Nat.mul_two",
+         "Nat.two_mul"
+        ]
+       }
+      ],
+      "python": [
+       "2 * n",
+       "n * 2"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "1": "2"
+       }
+      ],
+      "old_obs": {
+       "kind": "double",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "2",
+        "1",
+        "2",
+        "1",
+        "2"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "48 + n",
+        "occurrences": 1,
+        "examples": [
+         "Nat.toNat_digitChar_of_lt_ten"
+        ]
+       }
+      ],
+      "python": [],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "48",
+        "1": "1"
+       }
+      ],
+      "old_obs": {
+       "kind": "translate",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "n % 10",
+        "occurrences": 2,
+        "examples": [
+         "Nat.repr_eq_repr_append_repr",
+         "Nat.repr_of_ge"
+        ]
+       }
+      ],
+      "python": [],
+      "period": 10,
+      "value_polynomials": [
+       {
+        "0": "1"
+       },
+       {
+        "0": "2"
+       },
+       {
+        "0": "3"
+       },
+       {
+        "0": "4"
+       },
+       {
+        "0": "5"
+       },
+       {
+        "0": "6"
+       },
+       {
+        "0": "7"
+       },
+       {
+        "0": "8"
+       },
+       {
+        "0": "9"
+       },
+       {}
+      ],
+      "old_obs": {
+       "kind": "remainder",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "1",
+        "6/5",
+        "6/5",
+        "1",
+        "6/5"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "n % 2",
+        "occurrences": 43,
+        "examples": [
+         "Nat.and_mod_two_eq_one",
+         "Nat.and_one_is_mod",
+         "Nat.mod_two_bne_one"
+        ]
+       },
+       {
+        "expression": "n & 1",
+        "occurrences": 1,
+        "examples": [
+         "Nat.and_one_is_mod"
+        ]
+       }
+      ],
+      "python": [
+       "n % 2",
+       "n & 1"
+      ],
+      "period": 2,
+      "value_polynomials": [
+       {
+        "0": "1"
+       },
+       {}
+      ],
+      "old_obs": {
+       "kind": "remainder",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "1",
+        "3/2",
+        "2",
+        "5/2",
+        "3"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "n ** 2",
+        "occurrences": 3,
+        "examples": [
+         "Nat.pow_two",
+         "Nat.pow_two_sub_pow_two"
+        ]
+       },
+       {
+        "expression": "n * n",
+        "occurrences": 22,
+        "examples": [
+         "Nat.le_mul_self",
+         "Nat.lt_mul_self_iff",
+         "Nat.mul_self_inj"
+        ]
+       }
+      ],
+      "python": [
+       "n * n",
+       "n ** 2"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "2": "1"
+       }
+      ],
+      "old_obs": {
+       "kind": "square",
+       "checked_to": 64,
+       "coefficients": [
+        "1",
+        "1",
+        "1",
+        "2",
+        "1",
+        "1"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "n // 10",
+        "occurrences": 2,
+        "examples": [
+         "Nat.repr_eq_repr_append_repr",
+         "Nat.repr_of_ge"
+        ]
+       }
+      ],
+      "python": [
+       "n // 10"
+      ],
+      "period": 10,
+      "value_polynomials": [
+       {
+        "0": "-1/10",
+        "1": "1/10"
+       },
+       {
+        "0": "-1/5",
+        "1": "1/10"
+       },
+       {
+        "0": "-3/10",
+        "1": "1/10"
+       },
+       {
+        "0": "-2/5",
+        "1": "1/10"
+       },
+       {
+        "0": "-1/2",
+        "1": "1/10"
+       },
+       {
+        "0": "-3/5",
+        "1": "1/10"
+       },
+       {
+        "0": "-7/10",
+        "1": "1/10"
+       },
+       {
+        "0": "-4/5",
+        "1": "1/10"
+       },
+       {
+        "0": "-9/10",
+        "1": "1/10"
+       },
+       {
+        "1": "1/10"
+       }
+      ],
+      "old_obs": {
+       "kind": "quotient",
+       "checked_to": 6,
+       "coefficients": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ]
+      }
+     },
+     {
+      "lean": [
+       {
+        "expression": "n // 2",
+        "occurrences": 26,
+        "examples": [
+         "Nat.and_div_two",
+         "Nat.bitwise_rec_lemma",
+         "Nat.div_two_le_of_sub_le_div_two"
+        ]
+       }
+      ],
+      "python": [
+       "n // 2"
+      ],
+      "period": 2,
+      "value_polynomials": [
+       {
+        "0": "-1/2",
+        "1": "1/2"
+       },
+       {
+        "1": "1/2"
+       }
+      ],
+      "old_obs": {
+       "kind": "quotient",
+       "checked_to": 32,
+       "coefficients": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ]
+      }
+     }
+    ],
+    "skipped": {
+     "((2**n)%2)": 2,
+     "((2**n)+(2**n))": 1,
+     "(0%n)": 1,
+     "(0&n)": 1,
+     "(0**n)": 2,
+     "(0//n)": 1,
+     "(0>>n)": 1,
+     "(1%(2**n))": 3,
+     "(1%(n+2))": 1,
+     "(1%n)": 6,
+     "(1&n)": 1,
+     "(1**n)": 1,
+     "(10**n)": 1,
+     "(2**(n+1))": 4,
+     "(2**n)": 105,
+     "(n%(2**n))": 1,
+     "(n%(n+1))": 1,
+     "(n%0)": 1,
+     "(n%n)": 1,
+     "(n&n)": 1,
+     "(n**0)": 2,
+     "(n**n)": 3,
+     "(n//0)": 1,
+     "(n//n)": 1
+    }
+   },
+   "ported": {
+    "classes": [
+     {
+      "lean": [
+       {
+        "expression": "(11 * n + 5) // 10",
+        "occurrences": 2,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "(110 * n + 50) // 100",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n + (n + 5) // 10",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "(11 * n + 5) // 10",
+       "(110 * n + 50) // 100",
+       "n + (n + 5) // 10"
+      ],
+      "period": 10,
+      "value_polynomials": [
+       {
+        "0": "-1/10",
+        "1": "11/10"
+       },
+       {
+        "0": "-1/5",
+        "1": "11/10"
+       },
+       {
+        "0": "-3/10",
+        "1": "11/10"
+       },
+       {
+        "0": "-2/5",
+        "1": "11/10"
+       },
+       {
+        "0": "1/2",
+        "1": "11/10"
+       },
+       {
+        "0": "2/5",
+        "1": "11/10"
+       },
+       {
+        "0": "3/10",
+        "1": "11/10"
+       },
+       {
+        "0": "1/5",
+        "1": "11/10"
+       },
+       {
+        "0": "1/10",
+        "1": "11/10"
+       },
+       {
+        "1": "11/10"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "11 * n + 5",
+        "occurrences": 2,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "11 * n + 5"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "5",
+        "1": "11"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "110 * n + 50",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "110 * n + 50"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "50",
+        "1": "110"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "4 * n + 1",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "1 + 4 * n",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "1 + 4 * n",
+       "4 * n + 1"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "1",
+        "1": "4"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "n + 1 + 3",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n + 4",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "n + 1 + 3",
+       "n + 4"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "4",
+        "1": "1"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "(n + 5) // 10",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "(n + 5) // 10"
+      ],
+      "period": 10,
+      "value_polynomials": [
+       {
+        "0": "-1/10",
+        "1": "1/10"
+       },
+       {
+        "0": "-1/5",
+        "1": "1/10"
+       },
+       {
+        "0": "-3/10",
+        "1": "1/10"
+       },
+       {
+        "0": "-2/5",
+        "1": "1/10"
+       },
+       {
+        "0": "1/2",
+        "1": "1/10"
+       },
+       {
+        "0": "2/5",
+        "1": "1/10"
+       },
+       {
+        "0": "3/10",
+        "1": "1/10"
+       },
+       {
+        "0": "1/5",
+        "1": "1/10"
+       },
+       {
+        "0": "1/10",
+        "1": "1/10"
+       },
+       {
+        "1": "1/10"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "1 + n",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n + 1",
+        "occurrences": 2,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "n + 1",
+       "1 + n"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "1",
+        "1": "1"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "11 * n",
+        "occurrences": 2,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "11 * n"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "1": "11"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "110 * n",
+        "occurrences": 2,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n * 110",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "110 * n",
+       "n * 110"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "1": "110"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "2 * n",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n * 2",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "2 * n",
+       "n * 2"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "1": "2"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "4 * n",
+        "occurrences": 3,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n * 4",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "4 * n",
+       "n * 4"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "1": "4"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "n % 2",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n & 1",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "n % 2",
+       "n & 1"
+      ],
+      "period": 2,
+      "value_polynomials": [
+       {
+        "0": "1"
+       },
+       {}
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "n ** 2",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n * n",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "n * n",
+       "n ** 2"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "2": "1"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "n + 5",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "n + 5"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "5",
+        "1": "1"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "n // 4",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       },
+       {
+        "expression": "n >> 2",
+        "occurrences": 1,
+        "examples": [
+         "Patterns.all_shared"
+        ]
+       }
+      ],
+      "python": [
+       "n // 4",
+       "n >> 2"
+      ],
+      "period": 4,
+      "value_polynomials": [
+       {
+        "0": "-1/4",
+        "1": "1/4"
+       },
+       {
+        "0": "-1/2",
+        "1": "1/4"
+       },
+       {
+        "0": "-3/4",
+        "1": "1/4"
+       },
+       {
+        "1": "1/4"
+       }
+      ]
+     }
+    ],
+    "skipped": {}
+   },
+   "unit": {
+    "classes": [
+     {
+      "lean": [
+       {
+        "expression": "2 * n + 1",
+        "occurrences": 5,
+        "examples": [
+         "Unit2.k_shape",
+         "Unit2.op.eq_1",
+         "Unit2.op_zero"
+        ]
+       }
+      ],
+      "python": [
+       "2 * n + 1"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "1",
+        "1": "2"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "4 * n + 2",
+        "occurrences": 1,
+        "examples": [
+         "Unit2.k_shape"
+        ]
+       }
+      ],
+      "python": [],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "2",
+        "1": "4"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "4 * n + 3",
+        "occurrences": 3,
+        "examples": [
+         "Unit2.s_shape",
+         "Unit2.stem_eq"
+        ]
+       }
+      ],
+      "python": [],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "3",
+        "1": "4"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "2 * n",
+        "occurrences": 5,
+        "examples": [
+         "Unit2.k_shape",
+         "Unit2.op.eq_1",
+         "Unit2.op_zero"
+        ]
+       }
+      ],
+      "python": [
+       "2 * n",
+       "n * 2"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "1": "2"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "4 * n",
+        "occurrences": 4,
+        "examples": [
+         "Unit2.k_shape",
+         "Unit2.s_shape",
+         "Unit2.stem_eq"
+        ]
+       }
+      ],
+      "python": [
+       "4 * n",
+       "n * 4"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "1": "4"
+       }
+      ]
+     },
+     {
+      "lean": [
+       {
+        "expression": "n + 1",
+        "occurrences": 32,
+        "examples": [
+         "Unit2.exec.eq_1",
+         "Unit2.exec.eq_2",
+         "Unit2.exec.eq_4"
+        ]
+       }
+      ],
+      "python": [
+       "n + 1",
+       "1 + n"
+      ],
+      "period": 1,
+      "value_polynomials": [
+       {
+        "0": "1",
+        "1": "1"
+       }
+      ]
+     }
+    ],
+    "skipped": {
+     "(2**((4*n)+2))": 1,
+     "(2**((4*n)+3))": 1,
+     "(2**n)": 1
+    }
+   }
+  },
+  "unit2_samples": {
+   "(11 * n + 5) // 10": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "(110 * n + 50) // 100": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "1 + 4 * n": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21,
+    25,
+    29
+   ],
+   "1 + n": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "110 * n": [
+    0,
+    110,
+    220,
+    330,
+    440,
+    550,
+    660,
+    770
+   ],
+   "2 * n": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+   ],
+   "4 * n": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+   ],
+   "4 * n + 1": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21,
+    25,
+    29
+   ],
+   "n % 2": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "n & 1": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "n * 110": [
+    0,
+    110,
+    220,
+    330,
+    440,
+    550,
+    660,
+    770
+   ],
+   "n * 2": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+   ],
+   "n * 4": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+   ],
+   "n * n": [
+    0,
+    1,
+    4,
+    9,
+    16,
+    25,
+    36,
+    49
+   ],
+   "n ** 2": [
+    0,
+    1,
+    4,
+    9,
+    16,
+    25,
+    36,
+    49
+   ],
+   "n + (n + 5) // 10": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "n + 1": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "n + 1 + 3": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n + 4": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n + n": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+   ],
+   "n // 4": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "n >> 2": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "signs": {
+  "hits": [
+   {
+    "mask": 0,
+    "name": "principal_mod_2",
+    "period": 2,
+    "values_from_zero": [
+     0,
+     1
+    ],
+    "at_zero": "0",
+    "unit2_steps": 160,
+    "residue": "1/2"
+   },
+   {
+    "mask": 102,
+    "name": "chi_8",
+    "period": 8,
+    "values_from_zero": [
+     0,
+     1,
+     0,
+     -1,
+     0,
+     -1,
+     0,
+     1
+    ],
+    "at_zero": "0",
+    "unit2_steps": 634,
+    "at_one": 0.62322524014
+   },
+   {
+    "mask": 170,
+    "name": "chi_-4",
+    "period": 4,
+    "values_from_zero": [
+     0,
+     1,
+     0,
+     -1
+    ],
+    "at_zero": "1/2",
+    "unit2_steps": 318,
+    "at_one": 0.785398163397
+   },
+   {
+    "mask": 204,
+    "name": "chi_-8",
+    "period": 8,
+    "values_from_zero": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     -1
+    ],
+    "at_zero": "1",
+    "unit2_steps": 634,
+    "at_one": 1.11072073454
+   }
+  ],
+  "controls": {
+   "NAT": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "INT": [
+    0,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    1,
+    0,
+    -1
+   ]
+  },
+  "quadratics": {
+   "-2": {
+    "matches": "chi_8",
+    "checked": 1199,
+    "roots": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    "recovered": [
+     1,
+     0,
+     -1,
+     0,
+     -1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    "raw_mismatches": 665
+   },
+   "1": {
+    "matches": "chi_-4",
+    "checked": 1199,
+    "roots": [
+     1,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "recovered": [
+     1,
+     0,
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     1,
+     0,
+     -1,
+     0
+    ],
+    "raw_mismatches": 675
+   },
+   "2": {
+    "matches": "chi_-8",
+    "checked": 1199,
+    "roots": [
+     1,
+     1,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "recovered": [
+     1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     -1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     -1,
+     0,
+     -1,
+     0
+    ],
+    "raw_mismatches": 696
+   }
+  }
+ }
+}

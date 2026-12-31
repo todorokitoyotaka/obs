@@ -1,0 +1,4368 @@
+{
+ "summary": {
+  "lean": {
+   "functions": 49,
+   "minima": {
+    "0": 1,
+    "1": 21,
+    "2": 22,
+    "3": 5
+   },
+   "sum_min": 80,
+   "totals": {
+    "2": 151,
+    "6400": 80,
+    "19201": 80
+   },
+   "improved_over_two": 19
+  },
+  "python": {
+   "functions": 90,
+   "minima": {
+    "0": 1,
+    "1": 32,
+    "2": 55,
+    "3": 2
+   },
+   "sum_min": 148,
+   "totals": {
+    "2": 192,
+    "6400": 157,
+    "19201": 149
+   },
+   "improved_over_two": 18
+  },
+  "union": {
+   "functions": 119,
+   "minima": {
+    "0": 1,
+    "1": 46,
+    "2": 65,
+    "3": 7
+   },
+   "sum_min": 197,
+   "totals": {
+    "2": 306,
+    "6400": 206,
+    "19201": 198
+   },
+   "improved_over_two": 34
+  }
+ },
+ "joint_base": 19201,
+ "candidates": {
+  "6400": {
+   "excess": 9,
+   "indices": {
+    "60": 1,
+    "66": 1,
+    "67": 1,
+    "73": 1,
+    "76": 1,
+    "79": 1,
+    "96": 1,
+    "106": 1,
+    "118": 1
+   }
+  },
+  "6401": {
+   "excess": 8,
+   "indices": {
+    "61": 1,
+    "66": 1,
+    "75": 1,
+    "76": 1,
+    "102": 1,
+    "112": 1,
+    "116": 1,
+    "118": 1
+   }
+  },
+  "12800": {
+   "excess": 16,
+   "indices": {
+    "60": 1,
+    "61": 1,
+    "66": 2,
+    "67": 1,
+    "73": 1,
+    "75": 1,
+    "76": 2,
+    "79": 1,
+    "96": 1,
+    "106": 1,
+    "112": 1,
+    "116": 1,
+    "118": 2
+   }
+  },
+  "12801": {
+   "excess": 5,
+   "indices": {
+    "66": 1,
+    "75": 1,
+    "76": 1,
+    "102": 1,
+    "118": 1
+   }
+  },
+  "19200": {
+   "excess": 9,
+   "indices": {
+    "60": 1,
+    "66": 1,
+    "67": 1,
+    "73": 1,
+    "75": 1,
+    "76": 1,
+    "79": 1,
+    "96": 1,
+    "106": 1
+   }
+  },
+  "19201": {
+   "excess": 1,
+   "indices": {
+    "102": 1
+   }
+  }
+ },
+ "cases": [
+  {
+   "names": {
+    "lean": [
+     "(((n+1)-1)+1)",
+     "((0+1)+n)",
+     "(1+n)",
+     "(n+1)"
+    ],
+    "python": [
+     "n + 1",
+     "1 + n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "7/2",
+     "-2"
+    ],
+    [
+     "-3/2",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((1+n)-1)",
+     "((n+1)-1)",
+     "((n-1)+1)",
+     "(0+n)",
+     "(1*n)",
+     "(1+(n-1))",
+     "(n%0)",
+     "(n**1)",
+     "(n*1)",
+     "(n+0)",
+     "(n-0)",
+     "(n//1)",
+     "(n<<0)",
+     "(n>>0)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((2*n)+1)",
+     "((n*2)+1)"
+    ],
+    "python": [
+     "2 * n + 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "13/4",
+     "-7/4"
+    ],
+    [
+     "-5/4",
+     "3/4"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((2*n)-1)",
+     "((n-1)+n)",
+     "(n+(n-1))"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "-11/4",
+     "5/4"
+    ],
+    [
+     "3/4",
+     "-1/4"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((4*n)+1)"
+    ],
+    "python": [
+     "1 + 4 * n",
+     "4 * n + 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "25/8",
+     "-13/8"
+    ],
+    [
+     "-9/8",
+     "5/8"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((5*n)+1)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "31/10",
+     "-8/5"
+    ],
+    [
+     "-11/10",
+     "3/5"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((n*11)//10)"
+    ]
+   },
+   "period": 10,
+   "start": 1,
+   "degree": 1,
+   "limit": 10,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 10,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    11
+   ],
+   "inverse": [
+    [
+     "-11",
+     "12/11"
+    ],
+    [
+     "1",
+     "-1/11"
+    ]
+   ],
+   "ranks": {
+    "2": 5,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((n*2)-2)",
+     "(2*(n-1))"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "1/4",
+     "0"
+    ],
+    [
+     "-5/4",
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((n+1)+1)",
+     "(n+2)"
+    ],
+    "python": [
+     "n + 2"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "2",
+     "-5/4"
+    ],
+    [
+     "-1",
+     "3/4"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((n+1)//2)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "3",
+     "-2"
+    ],
+    [
+     "-1",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((n+2)+1)",
+     "(n+3)"
+    ],
+    "python": [
+     "n + 3"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "3/2",
+     "-1"
+    ],
+    [
+     "-5/6",
+     "2/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((n+3)//4)"
+    ]
+   },
+   "period": 4,
+   "start": 1,
+   "degree": 1,
+   "limit": 4,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 4,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    2
+   ],
+   "inverse": [
+    [
+     "2",
+     "-1"
+    ],
+    [
+     "-1",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "((n-1)-0)",
+     "(n-1)"
+    ],
+    "python": [
+     "n - 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "1/2",
+     "0"
+    ],
+    [
+     "-5/2",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(0&n)",
+     "(0*n)",
+     "(0-n)",
+     "(1-n)",
+     "(n%1)",
+     "(n&0)",
+     "(n*0)",
+     "(n-n)",
+     "(n//0)"
+    ],
+    "python": [
+     "2 * n % 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 0,
+   "limit": 2,
+   "nondivisor_lower_bound": 0,
+   "smallest_base": 2,
+   "minimum": 0,
+   "exponents": [],
+   "cofactors": [],
+   "inverse": [],
+   "ranks": {
+    "2": 0,
+    "6400": 0,
+    "19201": 0
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(1&n)",
+     "(n%2)",
+     "(n&1)"
+    ],
+    "python": [
+     "n % 2",
+     "n & 1"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 0,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(100-n)"
+    ]
+   },
+   "period": 1,
+   "start": 100,
+   "degree": 0,
+   "limit": 100,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 100,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/99"
+    ]
+   ],
+   "ranks": {
+    "2": 7,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(16*n)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/16"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(2*n)",
+     "(n*2)",
+     "(n+n)"
+    ],
+    "python": [
+     "2 * n",
+     "n * 2"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(2097152*n)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/2097152"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(4*n)"
+    ],
+    "python": [
+     "4 * n",
+     "n * 4"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/4"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(48+n)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "9/16",
+     "-17/32"
+    ],
+    [
+     "-25/48",
+     "49/96"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(5*n)"
+    ],
+    "python": [
+     "5 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/5"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(64-(4*n))"
+    ]
+   },
+   "period": 1,
+   "start": 16,
+   "degree": 0,
+   "limit": 16,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 16,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/60"
+    ]
+   ],
+   "ranks": {
+    "2": 4,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n%10)"
+    ]
+   },
+   "period": 10,
+   "start": 1,
+   "degree": 0,
+   "limit": 10,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 10,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 4,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n%100)"
+    ]
+   },
+   "period": 100,
+   "start": 1,
+   "degree": 0,
+   "limit": 100,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 100,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 13,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n%16)"
+    ]
+   },
+   "period": 16,
+   "start": 1,
+   "degree": 0,
+   "limit": 16,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 16,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 4,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n%256)"
+    ]
+   },
+   "period": 256,
+   "start": 1,
+   "degree": 0,
+   "limit": 256,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 256,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 8,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n%32)"
+    ]
+   },
+   "period": 32,
+   "start": 1,
+   "degree": 0,
+   "limit": 32,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 32,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 5,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n%64)"
+    ]
+   },
+   "period": 64,
+   "start": 1,
+   "degree": 0,
+   "limit": 64,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 64,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 6,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n%8)"
+    ]
+   },
+   "period": 8,
+   "start": 1,
+   "degree": 0,
+   "limit": 8,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 8,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n*(n-1))"
+    ],
+    "python": [
+     "n * n - n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "1/6",
+     "0"
+    ],
+    [
+     "-5/2",
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n**0)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 0,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n**2)",
+     "(n*n)"
+    ],
+    "python": [
+     "n * n",
+     "n ** 2"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n*10)"
+    ],
+    "python": [
+     "10 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/10"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n*1000)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/1000"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n*11)"
+    ],
+    "python": [
+     "11 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/11"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n+(n%2))"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "3/2",
+     "-1"
+    ],
+    [
+     "-1/2",
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n+4)"
+    ],
+    "python": [
+     "n + 1 + 3",
+     "n + 4"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "5/4",
+     "-7/8"
+    ],
+    [
+     "-3/4",
+     "5/8"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n-10)"
+    ]
+   },
+   "period": 1,
+   "start": 10,
+   "degree": 1,
+   "limit": 10,
+   "nondivisor_lower_bound": 3,
+   "smallest_base": 10,
+   "minimum": 3,
+   "exponents": [
+    0,
+    1,
+    2
+   ],
+   "cofactors": [
+    11,
+    2,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "-10",
+     "1/10",
+     "0"
+    ],
+    [
+     "9",
+     "-19/90",
+     "1/90"
+    ]
+   ],
+   "ranks": {
+    "2": 5,
+    "6400": 3,
+    "19201": 3
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n-2)"
+    ]
+   },
+   "period": 1,
+   "start": 2,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 3,
+   "smallest_base": 2,
+   "minimum": 3,
+   "exponents": [
+    0,
+    1,
+    2
+   ],
+   "cofactors": [
+    3,
+    5,
+    1
+   ],
+   "inverse": [
+    [
+     "-2",
+     "3/4",
+     "0"
+    ],
+    [
+     "1",
+     "-1/4",
+     "0"
+    ],
+    [
+     "1",
+     "-3/2",
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 3,
+    "19201": 3
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n-3)"
+    ]
+   },
+   "period": 1,
+   "start": 3,
+   "degree": 1,
+   "limit": 3,
+   "nondivisor_lower_bound": 3,
+   "smallest_base": 2,
+   "minimum": 3,
+   "exponents": [
+    0,
+    1,
+    2
+   ],
+   "cofactors": [
+    5,
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "1/2",
+     "0",
+     "0"
+    ],
+    [
+     "-7/6",
+     "1/3",
+     "0"
+    ],
+    [
+     "2",
+     "-3",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 3,
+    "19201": 3
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n-4)"
+    ]
+   },
+   "period": 1,
+   "start": 4,
+   "degree": 1,
+   "limit": 4,
+   "nondivisor_lower_bound": 3,
+   "smallest_base": 4,
+   "minimum": 3,
+   "exponents": [
+    0,
+    1,
+    2
+   ],
+   "cofactors": [
+    5,
+    2,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "-4",
+     "1/4",
+     "0"
+    ],
+    [
+     "3",
+     "-7/12",
+     "1/12"
+    ]
+   ],
+   "ranks": {
+    "2": 4,
+    "6400": 3,
+    "19201": 3
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n-64)"
+    ]
+   },
+   "period": 1,
+   "start": 64,
+   "degree": 1,
+   "limit": 64,
+   "nondivisor_lower_bound": 3,
+   "smallest_base": 64,
+   "minimum": 3,
+   "exponents": [
+    0,
+    1,
+    2
+   ],
+   "cofactors": [
+    65,
+    2,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "-64",
+     "1/64",
+     "0"
+    ],
+    [
+     "63",
+     "-127/4032",
+     "1/4032"
+    ]
+   ],
+   "ranks": {
+    "2": 8,
+    "6400": 3,
+    "19201": 3
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n//10)"
+    ],
+    "python": [
+     "n // 10"
+    ]
+   },
+   "period": 10,
+   "start": 1,
+   "degree": 1,
+   "limit": 10,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 10,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    11,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-11",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 5,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n//16)"
+    ]
+   },
+   "period": 16,
+   "start": 1,
+   "degree": 1,
+   "limit": 16,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 16,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    17,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-17",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 5,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n//2)"
+    ],
+    "python": [
+     "n // 2"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-3",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n//4)"
+    ],
+    "python": [
+     "n // 4",
+     "n >> 2"
+    ]
+   },
+   "period": 4,
+   "start": 1,
+   "degree": 1,
+   "limit": 4,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 4,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    5,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-5",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n//5)"
+    ],
+    "python": [
+     "n // 5"
+    ]
+   },
+   "period": 5,
+   "start": 1,
+   "degree": 1,
+   "limit": 5,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 5,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    6,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-6",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 4,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "lean": [
+     "(n//64)"
+    ]
+   },
+   "period": 64,
+   "start": 1,
+   "degree": 1,
+   "limit": 64,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 64,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    65,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-65",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 7,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "-n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "-1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "3 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/3"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "1 - n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "-1/2",
+     "0"
+    ],
+    [
+     "5/2",
+     "-1"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n ** 3"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 3,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "9 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/9"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n % 4"
+    ]
+   },
+   "period": 4,
+   "start": 1,
+   "degree": 0,
+   "limit": 4,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 4,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(11 * n + 5) // 10",
+     "(110 * n + 50) // 100",
+     "n + (n + 5) // 10"
+    ]
+   },
+   "period": 10,
+   "start": 1,
+   "degree": 1,
+   "limit": 10,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 10,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    5
+   ],
+   "inverse": [
+    [
+     "-5",
+     "6/11"
+    ],
+    [
+     "1",
+     "-1/11"
+    ]
+   ],
+   "ranks": {
+    "2": 4,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "1 - n * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "-1/8",
+     "0"
+    ],
+    [
+     "35/24",
+     "-1/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "11 * n + 5"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "71/110",
+     "-19/55"
+    ],
+    [
+     "-27/110",
+     "8/55"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "3 * (n // 2)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "1/3",
+     "0"
+    ],
+    [
+     "-1",
+     "1/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "3 * (n // 2) + n % 2"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "-3",
+     "4/3"
+    ],
+    [
+     "1",
+     "-1/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "3 * (n // 2) + n % 2 + 1"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 3,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    2
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "19/3",
+     "-5/3"
+    ],
+    [
+     "-7/3",
+     "2/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 3,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n % 3"
+    ]
+   },
+   "period": 3,
+   "start": 1,
+   "degree": 0,
+   "limit": 3,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 3,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n % 5"
+    ]
+   },
+   "period": 5,
+   "start": 1,
+   "degree": 0,
+   "limit": 5,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 5,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n * n + 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "37/24",
+     "-5/12"
+    ],
+    [
+     "-5/24",
+     "1/12"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n + 37"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "43/74",
+     "-20/37"
+    ],
+    [
+     "-39/74",
+     "19/37"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n - 3"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "-1/2",
+     "0"
+    ],
+    [
+     "-1/6",
+     "1/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "((n - 7) // 3 + (n + 2) % 4) // 2"
+    ]
+   },
+   "period": 12,
+   "start": 1,
+   "degree": 1,
+   "limit": 13,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 13,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    2,
+    1
+   ],
+   "inverse": [
+    [
+     "-1",
+     "0"
+    ],
+    [
+     "3/2",
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 5,
+    "6400": 3,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(1 - n % 2) * (n // 2)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 3,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    1
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 2,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(3 * n * n + 5 * n) // 2"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "23/15",
+     "-7/15"
+    ],
+    [
+     "-11/45",
+     "4/45"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(3 * n + 1) // 2"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "3",
+     "-5/3"
+    ],
+    [
+     "-1",
+     "2/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(n * n + 1) // 2"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "9/4",
+     "-5/8"
+    ],
+    [
+     "-1/4",
+     "1/8"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(n * n - n) * (n * n - n)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 4,
+   "limit": 2,
+   "nondivisor_lower_bound": 3,
+   "smallest_base": 2,
+   "minimum": 3,
+   "exponents": [
+    0,
+    1,
+    2
+   ],
+   "cofactors": [
+    3,
+    1,
+    5
+   ],
+   "inverse": [
+    [
+     "-23/108",
+     "1/48",
+     "-1/1728"
+    ],
+    [
+     "97/24",
+     "-41/64",
+     "19/768"
+    ],
+    [
+     "13/600",
+     "-3/1600",
+     "1/19200"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 3,
+    "19201": 3
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(n + 1) * 10"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "7/20",
+     "-1/5"
+    ],
+    [
+     "-3/20",
+     "1/10"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(n + 2) % 4"
+    ]
+   },
+   "period": 4,
+   "start": 1,
+   "degree": 0,
+   "limit": 5,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 5,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(n + 5) // 10"
+    ]
+   },
+   "period": 10,
+   "start": 1,
+   "degree": 1,
+   "limit": 10,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 10,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    5,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-5",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 4,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(n - 7) // 3"
+    ]
+   },
+   "period": 3,
+   "start": 1,
+   "degree": 1,
+   "limit": 4,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 4,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    2
+   ],
+   "inverse": [
+    [
+     "0",
+     "-1"
+    ],
+    [
+     "-1/2",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "(n - 7) // 3 + (n + 2) % 4"
+    ]
+   },
+   "period": 12,
+   "start": 1,
+   "degree": 1,
+   "limit": 13,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 13,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    2
+   ],
+   "inverse": [
+    [
+     "3/8",
+     "1/8"
+    ],
+    [
+     "-5/16",
+     "1/16"
+    ]
+   ],
+   "ranks": {
+    "2": 5,
+    "6400": 3,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "-n * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "-1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "-n - 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "-7/2",
+     "2"
+    ],
+    [
+     "3/2",
+     "-1"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "1 - n % 2"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 0,
+   "limit": 3,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    1
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 2,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "110 * n",
+     "n * 110"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/110"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "110 * n + 50"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "71/1100",
+     "-19/550"
+    ],
+    [
+     "-27/1100",
+     "4/275"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "2 * (n % 2)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 0,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "24 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/24"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "27 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/27"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "27 * n * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/27"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "3 * n * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/3"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "3 * n * n + 5 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "23/30",
+     "-7/30"
+    ],
+    [
+     "-11/90",
+     "2/45"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "3 * n + 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "19/6",
+     "-5/3"
+    ],
+    [
+     "-7/6",
+     "2/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "3 * n + 2"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "5/3",
+     "-11/12"
+    ],
+    [
+     "-2/3",
+     "5/12"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "34 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/34"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "4 * n * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/4"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "4 * n * n + n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "25/8",
+     "-13/16"
+    ],
+    [
+     "-3/8",
+     "5/48"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "4 * n * n + n + 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 3,
+   "smallest_base": 2,
+   "minimum": 3,
+   "exponents": [
+    0,
+    1,
+    2
+   ],
+   "cofactors": [
+    1,
+    3,
+    5
+   ],
+   "inverse": [
+    [
+     "673/96",
+     "-401/64",
+     "217/192"
+    ],
+    [
+     "-305/48",
+     "201/32",
+     "-113/96"
+    ],
+    [
+     "193/96",
+     "-129/64",
+     "73/192"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 3,
+    "19201": 3
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "6 * (n // 2)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "1/6",
+     "0"
+    ],
+    [
+     "-1/2",
+     "1/6"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "6 * (n // 2) + 2 * (n % 2)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "-3/2",
+     "2/3"
+    ],
+    [
+     "1/2",
+     "-1/6"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "6 * (n // 2) + 2 * (n % 2) + 1"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 3,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "-19/6",
+     "3/2"
+    ],
+    [
+     "7/6",
+     "-1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 3,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "6 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/6"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "7 * n"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/7"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "7 * n + 9"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "17/42",
+     "-5/21"
+    ],
+    [
+     "-23/126",
+     "8/63"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "8 * n ** 3"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 3,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/8"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "9 * n + 1"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "55/18",
+     "-14/9"
+    ],
+    [
+     "-19/18",
+     "5/9"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n % 2 * (n + 1)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 1,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n * (n + 1)"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "7/2",
+     "-1"
+    ],
+    [
+     "-1/2",
+     "1/6"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n * (n + 1) // 2"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "7",
+     "-2"
+    ],
+    [
+     "-1",
+     "1/3"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n * n // 2"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 2,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    3,
+    1
+   ],
+   "inverse": [
+    [
+     "1/4",
+     "0"
+    ],
+    [
+     "-9/4",
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n + (1 - n % 2) * (n // 2)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 3,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 2,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    1
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 1,
+    "6400": 2,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n + 5"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "11/10",
+     "-4/5"
+    ],
+    [
+     "-7/10",
+     "3/5"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n + 8000"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "4003/8000",
+     "-8003/16000"
+    ],
+    [
+     "-4001/8000",
+     "8001/16000"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n - 2"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "-1",
+     "1/4"
+    ],
+    [
+     "0",
+     "1/4"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n - 20000"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "9997/20000",
+     "-19997/40000"
+    ],
+    [
+     "-9999/20000",
+     "19999/40000"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n - 7"
+    ]
+   },
+   "period": 1,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "1/14",
+     "-2/7"
+    ],
+    [
+     "-5/14",
+     "3/7"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n - n // 3"
+    ]
+   },
+   "period": 3,
+   "start": 1,
+   "degree": 1,
+   "limit": 3,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 3,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    4
+   ],
+   "inverse": [
+    [
+     "4",
+     "-3/2"
+    ],
+    [
+     "-1",
+     "1/2"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n // 2 + n % 2 * (n + 1)"
+    ]
+   },
+   "period": 2,
+   "start": 1,
+   "degree": 1,
+   "limit": 2,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 2,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    1,
+    3
+   ],
+   "inverse": [
+    [
+     "3",
+     "-5"
+    ],
+    [
+     "-1",
+     "2"
+    ]
+   ],
+   "ranks": {
+    "2": 2,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n // 256"
+    ]
+   },
+   "period": 256,
+   "start": 1,
+   "degree": 1,
+   "limit": 256,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 256,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    257,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-257",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 9,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n // 256 * 3 ** 8"
+    ]
+   },
+   "period": 256,
+   "start": 1,
+   "degree": 1,
+   "limit": 256,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 256,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    257,
+    1
+   ],
+   "inverse": [
+    [
+     "1/6561",
+     "0"
+    ],
+    [
+     "-257/6561",
+     "1/6561"
+    ]
+   ],
+   "ranks": {
+    "2": 9,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n // 3"
+    ]
+   },
+   "period": 3,
+   "start": 1,
+   "degree": 1,
+   "limit": 3,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 3,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    4,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-4",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 3,
+    "6400": 2,
+    "19201": 2
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n // 5 % 4"
+    ]
+   },
+   "period": 20,
+   "start": 1,
+   "degree": 0,
+   "limit": 20,
+   "nondivisor_lower_bound": 1,
+   "smallest_base": 20,
+   "minimum": 1,
+   "exponents": [
+    0
+   ],
+   "cofactors": [
+    5
+   ],
+   "inverse": [
+    [
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 5,
+    "6400": 1,
+    "19201": 1
+   }
+  },
+  {
+   "names": {
+    "python": [
+     "n // 6"
+    ]
+   },
+   "period": 6,
+   "start": 1,
+   "degree": 1,
+   "limit": 6,
+   "nondivisor_lower_bound": 2,
+   "smallest_base": 6,
+   "minimum": 2,
+   "exponents": [
+    0,
+    1
+   ],
+   "cofactors": [
+    7,
+    1
+   ],
+   "inverse": [
+    [
+     "1",
+     "0"
+    ],
+    [
+     "-7",
+     "1"
+    ]
+   ],
+   "ranks": {
+    "2": 4,
+    "6400": 3,
+    "19201": 2
+   }
+  }
+ ]
+}
