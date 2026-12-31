@@ -1,0 +1,228 @@
+round	id	verdict	reason	year	indexed_title	link
+0	oa:w62585087	core	FRACTRAN の原定義と引用の起点	1987	FRACTRAN: A Simple Universal Programming Language for Arithmetic	https://doi.org/10.1007/978-1-4612-4808-8_2
+0	oa:w1915568697	core	r-even の約数展開とディリクレ級数	2010	The discrete Fourier transform of $r$-even functions	https://arxiv.org/abs/1009.5281
+0	oa:w2310402196	core	Collatz のディリクレ級数作用素	2001	Some Analytic Aspects Concerning the Collatz Problem	https://openalex.org/w2310402196
+0	arxiv:0903.4366	related	計算モデル間の変換・決定不能性の周辺	2009	Complexity of Fractran and Productivity	https://arxiv.org/abs/0903.4366
+0	arxiv:1207.2336	related	計算モデル間の変換・決定不能性の周辺	2012	On Periodically Iterated Morphisms	https://arxiv.org/abs/1207.2336
+0	arxiv:2508.17285	related	計算モデル間の変換・決定不能性の周辺	2025	Additive systems for $\mathbb{Z}$ are undecidable	https://arxiv.org/abs/2508.17285
+0	zbl:7700623	related	計算モデル間の変換・決定不能性の周辺	2021	Synthetic undecidability of MSELL via FRACTRAN mechanised in Coq	https://doi.org/10.4230/lipics.fscd.2021.18
+0	arxiv:2003.04604	related	計算モデル間の変換・決定不能性の周辺	2020	Hilbert's Tenth Problem in Coq (Extended Version)	https://arxiv.org/abs/2003.04604
+0	oa:w2953924437	related	計算モデル間の変換・決定不能性の周辺	2019	Hilbert’s Tenth Problem in Coq	https://doi.org/10.4230/lipics.fscd.2019.27
+0	oa:w1621944155	related	計算モデル間の変換・決定不能性の周辺	2009	Programmability of Chemical Reaction Networks	https://doi.org/10.1007/978-3-540-88869-7_27
+0	oa:w2136289400	related	計算モデル間の変換・決定不能性の周辺	2005	Networks of relations	https://doi.org/10.7907/cvkm-d684
+0	oa:w7223708820	related	計算モデル間の変換・決定不能性の周辺	2026	A Simpler Polynomial-Time Compilation to Cyclic Tag for Bounded Computation	https://doi.org/10.5281/zenodo.23656546
+0	oa:w1479996813	related	FRACTRAN の実行例・処理系または計算量	2003	AVA: An Applet for Visualizing FRACTRAN and Other Automata	https://doi.org/10.1007/3-540-45089-0_28
+0	oa:w4237376679	related	FRACTRAN の実行例・処理系または計算量	2010	Chapter 14. Fractran	https://doi.org/10.1515/9781400837380.162
+0	arxiv:2412.16185	related	FRACTRAN の実行例・処理系または計算量	2024	Computing $\sqrt{2}$ with FRACTRAN	https://arxiv.org/abs/2412.16185
+0	oa:w7106289864	related	FRACTRAN の実行例・処理系または計算量	2025	Conservative Motion Theory – Cw III: FRACTRAN Conservation and Universal Computation	https://doi.org/10.5281/zenodo.17657556
+0	oa:w4232160005	related	FRACTRAN の実行例・処理系または計算量	2009	Fractran	https://doi.org/10.1007/978-3-540-78236-0_15
+0	oa:w7253037859	related	FRACTRAN の実行例・処理系または計算量	2026	Counting runs in FRACTRAN: polynomial time with kept primes, and a gap between bounded and linear in lowest terms	https://doi.org/10.5281/zenodo.25405564
+0	oa:w4399572733	related	FRACTRAN の実行例・処理系または計算量	2020	Rfractran: A 'FRACTRAN' Interpreter and Some Helper Functions	https://doi.org/10.32614/cran.package.rfractran
+0	oa:w2907142541	related	多次元 FRACTRAN と一般化 Collatz の接続	2018	n-dim FRACTRANプログラミング言語と一般化3x+1問題への応用	https://openalex.org/w2907142541
+0	oa:w7133348530	related	Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認	2026	A q q-Deformed Dirichlet Series for Collatz Orbits and an Analytic Reformulation of the Conjecture	https://doi.org/10.5281/zenodo.18849315
+0	oa:w7212313907	related	Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認	2026	A Ternary (5k±1)/4 Collatz-Type Map: Algebraic Structure, Arithmetic Dynamics, Certified Basin Growth, and Analytical Results	https://doi.org/10.5281/zenodo.22709064
+0	oa:w7240924787	related	Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認	2026	PARITY-FILTERED DIRICHLET SERIES, MÖBIUS MOLLIFIERS, AND OPERATIONAL TASK SPACE GEOMETRY IN COLLATZ DYNAMICS	https://doi.org/10.5281/zenodo.24662154
+0	oa:w3214730719	related	Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認	2021	The Collatz Conjecture & Non-Archimedean Spectral Theory -- Part I.5 -- How To Write The (Weak) Collatz Conjecture As A Contour Integral	https://arxiv.org/abs/2111.07883
+0	oa:w7163759790	related	Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認	2026	The Collatz Conjecture as a Computational Primitive	https://doi.org/10.5281/zenodo.20574902
+0	oa:w7252715451	related	Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認	2026	The Collatz Tree as a Dirichlet Series: Stopping-Time Layers and the Meinardus Equation	https://doi.org/10.13140/rg.2.2.32775.43681
+0	oa:w7212398538	related	Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認	2026	The Reduced (5k+1(3))/4 Collatz-Type Map: Exact Arithmetic, Dynamics, and Transfer Operators	https://doi.org/10.5281/zenodo.22726452
+0	oa:w1928557662	related	偶関数の変換と一般化	2012	Discrete Ramanujan-Fourier Transform of Even Functions (mod $r$)	https://arxiv.org/abs/1210.0295
+0	oa:w2918422846	related	偶関数の変換と一般化	2019	The Discrete Fourier Transform of (r, s)-Even Functions	https://doi.org/10.1007/s13226-019-0322-y
+0	oa:w2044534300	no	地質・輸送モデルの同名語	2013	Combined MODFLOW‐FRACTRAN Application to Assess Chlorinated Solvent Transport and Remediation in Fractured Sedimentary Rock	https://doi.org/10.1002/rem.21355
+0	oa:w2590640178	no	地質・輸送モデルの同名語	2000	Effects of old landfills on groundwater quality. Phase 2,investigation of the Thriplow landfill 1996–1997	https://openalex.org/w2590640178
+0	oa:w1536261471	no	地質・輸送モデルの同名語	2010	ESTUDOS HIDROGEOLÓGICOS NA BACIA DO ENGENHO NOGUEIRA	https://openalex.org/w1536261471
+0	oa:w2048770954	no	地質・輸送モデルの同名語	2004	Modeling of non-reactive solute transport in fractured clayey till during variable flow rate and time	https://doi.org/10.1016/s0169-7722(03)00146-3
+0	oa:w157430386	no	地質・輸送モデルの同名語	2007	Organic contaminant transport through a thin clay aquitard influenced by palaeo-heterogeneities	https://openalex.org/w157430386
+0	oa:w2169380249	no	地質・輸送モデルの同名語	1997	Radon Transport in Fractured Soil: Laboratory Experiments and Modelling	https://openalex.org/w2169380249
+0	oa:w1967604455	no	地質・輸送モデルの同名語	1995	Sensitivity analysis of solute transport in fractured porous media	https://doi.org/10.1029/95gl01096
+0	oa:w2624204000	no	地質・輸送モデルの同名語	2011	Simulação de estudo hidrogeológico associado à deposição de rejeitos radioativos de baixo e médio nível de atividade	https://openalex.org/w2624204000
+0	oa:w7211892431	no	画像処理・フラクタルまたは一般問題集	2026	A Dynamic Fractional Fourier Transformer With Local–Global Spectral Attention for Medical Hyperspectral Image Classification	https://doi.org/10.1109/tip.2026.3729466
+0	oa:w2237013781	no	画像処理・フラクタルまたは一般問題集	2009	PERANGKAT LUNAK PEMBANGKIT GEOMETRI FRAKTAL BERBASIS FUNGSI TRANSENDEN	https://openalex.org/w2237013781
+0	oa:w4387704230	no	画像処理・フラクタルまたは一般問題集	2023	Miscellaneous Problems	https://doi.org/10.1007/978-3-031-39999-2_8
+0	oa:w7254848164	no	標題・要旨の対象が別の理論・予想で当該係数の情報なし	2026	ADEVĂRUL DESPRE FUNCȚIA ZETA A LUI RIEMANN	https://doi.org/10.5281/zenodo.25673163
+0	oa:w7106290385	no	標題・要旨の対象が別の理論・予想で当該係数の情報なし	2025	Conservative Motion Theory – Cw IV: Conway's Game of Life as a Conservative Cellular Flow	https://doi.org/10.5281/zenodo.17657566
+0	oa:w7105686511	no	標題・要旨の対象が別の理論・予想で当該係数の情報なし	2025	Conservative Motion Theory – D II: Fredholm–Analytic Resolution of the Goldbach Conjecture	https://doi.org/10.5281/zenodo.17595079
+0	oa:w7164898628	no	標題・要旨の対象が別の理論・予想で当該係数の情報なし	2026	Huahe Theory: A Unified Framework of Natural Number Structure, Core Recursion, and Discrete Integrability	https://doi.org/10.5281/zenodo.20711415
+0	oa:w7242388271	no	標題・要旨の対象が別の理論・予想で当該係数の情報なし	2026	Hyper-Generalized Relativity — Her Time	https://doi.org/10.5281/zenodo.24768368
+0	oa:w7203703227	no	標題・要旨の対象が別の理論・予想で当該係数の情報なし	2026	S09 The Great Problems and the Theory of Operations	https://doi.org/10.5281/zenodo.21993758
+0	oa:w7235054471	no	標題・要旨の対象が別の理論・予想で当該係数の情報なし	2026	"【Spontaneous】The Spontaneously Self−Organization Universe 【 Emergent Holographic Cosmic Logic : ""Mathematical and Physical Necessity"" 】"	https://doi.org/10.5281/zenodo.24301643
+0	oa:w7225039568	no	標題・要旨の対象が別の理論・予想で当該係数の情報なし	2026	【Universal Collatz Drive】Deterministic Two-Dimensional Collatz Flow and Dynamic Convergence to the Central Singularity【The topology of the lattice itself functions as the computational engine】	https://doi.org/10.5281/zenodo.23834162
+1	oa:w1561973378	core	FRACTRAN の優先規則を剰余類上の乗算として扱う	2002	3x+1 Minus the +	https://doi.org/10.46298/dmtcs.297
+1	oa:w4416390495	core	Collatz 移送作用素とディリクレ変換の近接例。プレプリントとして追跡	2025	The Collatz Conjecture and the Spectral Calculus for Arithmetic Dynamics	https://doi.org/10.20944/preprints202511.1440.v6
+1	oa:w2017613956	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1955	A CLASS OF ARITHMETICAL FUNCTIONS	https://doi.org/10.1073/pnas.41.11.939
+1	oa:w2147028881	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2010	A Survey of Gcd-Sum Functions	https://openalex.org/w2147028881
+1	oa:w2021890431	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1954	A VON STERNECK ARITHMETICAL FUNCTION AND RESTRICTED PARTITIONS WITH RESPECT TO A MODULUS	https://doi.org/10.1073/pnas.40.9.825
+1	oa:w1964823596	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1972	Arithmetical properties of generalized Ramanujan sums	https://doi.org/10.2140/pjm.1972.41.281
+1	oa:w4206668654	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2012	Arithmetical summability	https://doi.org/10.1016/j.jmaa.2012.06.048
+1	oa:w1974280376	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2010	FINITE TRIGONOMETRIC CHARACTER SUMS VIA DISCRETE FOURIER ANALYSIS	https://doi.org/10.1142/s1793042110002806
+1	oa:w2060682274	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2015	Intrinsic Integer-Periodic Functions for Discrete Periodicity Detection	https://doi.org/10.1109/lsp.2014.2387430
+1	oa:w1509866513	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1986	Introduction to Arithmetical Functions	https://doi.org/10.1007/978-1-4613-8620-9
+1	oa:w2805736225	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2018	Menon-type identities with additive characters	https://doi.org/10.1016/j.jnt.2018.04.023
+1	oa:w4245500462	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2006	Multiplicative Number Theory I	https://doi.org/10.1017/cbo9780511618314
+1	oa:w2002330609	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2005	Ramanujan sums and discrete Fourier transforms	https://doi.org/10.1109/lsp.2005.843775
+1	oa:w2886694739	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2018	Ramanujan Sums and Signal Processing: An Overview	https://doi.org/10.1007/978-981-10-8234-4_34
+1	oa:w2041943113	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2013	Ramanujan sums-wavelet transform for signal analysis	https://doi.org/10.1109/icwapr.2013.6599326
+1	oa:w3043836828	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2006	Remarks on generalized Ramanujan sums and even functions	https://arxiv.org/abs/math/0610358
+1	oa:w2046837359	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1958	Representations of even functions (mod r), Arithmetical identities	https://doi.org/10.1215/s0012-7094-58-02536-5
+1	oa:w2002475325	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1959	Representations of even functions (mod r), II. Cauchy products	https://doi.org/10.1215/s0012-7094-59-02616-x
+1	oa:w1987768338	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1959	Representations of even functions (mod r). III. Special topics	https://doi.org/10.1215/s0012-7094-59-02646-8
+1	oa:w2222139442	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2016	Restricted linear congruences	https://arxiv.org/abs/1503.01806
+1	oa:w2079794557	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1966	Semi-multiplicative functions	https://doi.org/10.1215/s0012-7094-66-03308-4
+1	oa:w109594475	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2010	The Composition of the gcd and Certain Arithmetic Functions	https://openalex.org/w109594475
+1	oa:w2029897465	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	1953	The evaluation of Ramanujan’s sum and generalizations	https://doi.org/10.1215/s0012-7094-53-02021-3
+1	oa:w3129126680	related	偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換	2008	The Fourier Transform of Functions of the Greatest Common Divisor	https://doi.org/10.5281/zenodo.10100599
+1	oa:w4405035954	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2024	$\left(p,q\right)$-adic Analysis and the Collatz Conjecture	https://arxiv.org/abs/2412.02902
+1	s2:9df13cd54b473b50e90bc9b371e2f165e4b12104	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2025	A note on two Collatz evolution flows	https://arxiv.org/abs/2511.17650
+1	oa:w7154968722	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2026	A Small Collatz Rule without the Plus One	https://doi.org/10.25088/complexsystems.35.1.1
+1	s2:23fc93711a7dbf9b3441a5c957a8737538489405	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2009	A ug 2 00 9 The 3 x + 1 Problem : An Annotated Bibliography ( 1963 – 1999 )	https://www.semanticscholar.org/paper/23fc93711a7dbf9b3441a5c957a8737538489405
+1	s2:503549ca3ad8bfcdb794c95ff35e9f4986e6c7ed	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認		An Update on the 3 x + 1 Problem	https://www.semanticscholar.org/paper/503549ca3ad8bfcdb794c95ff35e9f4986e6c7ed
+1	oa:w7253988687	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2026	Canonical filtrations of dyadic sieve probability roots	https://doi.org/10.5281/zenodo.25516843
+1	oa:w2974054207	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2019	Conservation of Singularities in Functional Equations Associated to Collatz-Type Dynamical Systems; or, Dreamcatchers for Hydra Maps	https://arxiv.org/abs/1909.09733
+1	oa:w3166547735	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2021	Conway’s Work on Iteration In memory of John Horton Conway (1937–2020)	https://doi.org/10.1007/s00283-021-10095-5
+1	oa:w1977281335	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	1994	Functional Equations Connected With The Collatz Problem	https://doi.org/10.1007/bf03323136
+1	s2:bfbfcbfdd2df7bfb61103c128d9d539fa62d7fa3	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2017	La suite de Syracuse, un monde de conjectures	https://openalex.org/w2886275906
+1	oa:w7221673453	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2026	On the Collatz Conjecture: Martingales, Momentum and Continued Fractions	https://doi.org/10.5281/zenodo.23331099
+1	oa:w7254910268	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2026	Pole interaction, Taylor remainders and boundary defects — Direct and inverse formulas for special functions and arithmetic branch counts	https://doi.org/10.5281/zenodo.25711013
+1	oa:w2063470502	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2007	Tag systems and Collatz-like functions	https://doi.org/10.1016/j.tcs.2007.10.020
+1	oa:w7253987718	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2026	Testing the Markov-chain criteria on 11,266 generalized Collatz maps	https://doi.org/10.5281/zenodo.25541091
+1	s2:9e22a7f3e3a6a439c0157e69174322c6105fa529	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2006	The 3 x + 1 Problem : An Annotated Bibliography ( 1963 – 2000 )	https://www.semanticscholar.org/paper/9e22a7f3e3a6a439c0157e69174322c6105fa529
+1	oa:w2076882011	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	1985	The 3 x + 1 Problem and its Generalizations	https://doi.org/10.1080/00029890.1985.11971528
+1	oa:w3208231123	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2021	The 3x+1 Problem: An Overview	https://arxiv.org/abs/2111.02635
+1	oa:w43767022	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	1998	The Dynamical System Generated by the 3n+1 Function	https://doi.org/10.1007/bfb0095985
+1	oa:w1489267569	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2007	The Undecidability of the Generalized Collatz Problem	https://doi.org/10.1007/978-3-540-72504-6_49
+1	oa:w1527044425	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	2003	Una actualització del problema 3x + 1	https://openalex.org/w1527044425
+1	oa:w2563702370	related	Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認	1987	Über das Syracuse Problem	https://openalex.org/w2563702370
+1	s2:07b6cdbcc5de252a1ae11cf6012857b48fa4b53a	related	計算モデルの変換・計算可能性・停止性の背景	2019	: Automata Transforming Streams	https://www.semanticscholar.org/paper/07b6cdbcc5de252a1ae11cf6012857b48fa4b53a
+1	oa:w2040381387	related	計算モデルの変換・計算可能性・停止性の背景	2012	Automatic Sequences and Zip-Specifications	https://arxiv.org/abs/1201.3251
+1	oa:w4290065855	related	計算モデルの変換・計算可能性・停止性の背景	2023	Budge: a programming language and a theorem prover	https://arxiv.org/abs/2205.07979
+1	oa:w2081030516	related	計算モデルの変換・計算可能性・停止性の背景	2010	Can't decide?	https://doi.org/10.1016/s0262-4079(10)60609-4
+1	oa:w4389520186	related	計算モデルの変換・計算可能性・停止性の背景	2023	Constructive Many-one Reduction from the Halting Problem to Semi-unification (Extended Version)	https://arxiv.org/abs/2208.13428
+1	oa:w4362647777	related	計算モデルの変換・計算可能性・停止性の背景	2022	Hardly describable almost polynomial classes of requrrent sequences	https://doi.org/10.20948/dms-2022-36
+1	oa:w4415009061	related	計算モデルの変換・計算可能性・停止性の背景	2025	Let’s Take Esoteric Programming Languages Seriously	https://arxiv.org/abs/2505.15327
+1	oa:w7254853278	related	計算モデルの変換・計算可能性・停止性の背景	2026	Lyapunov stability is undecidable for homogeneous polynomial vector fields in dimension four	https://doi.org/10.5281/zenodo.25672574
+1	oa:w2244561658	related	計算モデルの変換・計算可能性・停止性の背景	2013	Mortality of Iterated Piecewise Affine Functions over the Integers: Decidability and Complexity (Extended Abstract)	https://doi.org/10.4230/lipics.stacs.2013.514
+1	oa:w4398165929	related	計算モデルの変換・計算可能性・停止性の背景	2024	On simulating Turing machines with matrix semigroups with integrality tests	https://doi.org/10.1016/j.tcs.2024.114637
+1	oa:w1911813542	related	計算モデルの変換・計算可能性・停止性の背景	2015	On the complexities of polymorphic stream equation systems, isomorphism of finitary inductive types, and higher homotopies in univalent universes	https://openalex.org/w1911813542
+1	oa:w2400660978	related	計算モデルの変換・計算可能性・停止性の背景	2013	On Unsettleable Arithmetical Problems	https://doi.org/10.4169/amer.math.monthly.120.03.192
+1	oa:w7254889740	related	計算モデルの変換・計算可能性・停止性の背景	2026	Ordinal Universality in a Fixed One-Parameter Family of Algebraic Triple Supports	https://doi.org/10.5281/zenodo.25721647
+1	oa:w1771901369	related	計算モデルの変換・計算可能性・停止性の背景	2015	Plane-Walking Automata	https://arxiv.org/abs/1408.6701
+1	oa:w4382866886	related	計算モデルの変換・計算可能性・停止性の背景	2023	Planning over Integers: Compilations and Undecidability	https://doi.org/10.1609/icaps.v33i1.27189
+1	oa:w1909443444	related	計算モデルの変換・計算可能性・停止性の背景	2015	Problems in number theory from busy beaver competition	https://arxiv.org/abs/1311.1029
+1	oa:w3015019304	related	計算モデルの変換・計算可能性・停止性の背景	2020	The modelling and synthesis of chemical reaction networks	https://doi.org/10.5287/ora-rj6moqpjb
+1	oa:w567708786	related	計算モデルの変換・計算可能性・停止性の背景	2011	The Nature of Computation	https://doi.org/10.1093/acprof:oso/9780199233212.001.0001
+1	oa:w2397637064	related	計算モデルの変換・計算可能性・停止性の背景	2015	The productivity of polymorphic stream equations and the composition of circular traversals	https://openalex.org/w2397637064
+1	oa:w3006268120	related	計算モデルの変換・計算可能性・停止性の背景	2019	The Theory of Concatenation over Finite Models	https://doi.org/10.4230/lipics.icalp.2021.130
+1	oa:w2293641398	related	計算モデルの変換・計算可能性・停止性の背景	2012	Turing-Completeness of Polymorphic Stream Equation Systems	https://doi.org/10.4230/lipics.rta.2012.256
+1	oa:w2515246818	related	計算モデルの変換・計算可能性・停止性の背景	2016	Two-wayness: Automata and Transducers	https://doi.org/10.13130/guillon-bruno_phd2016-05-30
+1	oa:w3198893057	related	計算モデルの変換・計算可能性・停止性の背景	2021	Undecidable arithmetic properties of solutions of Fredholm integral equations	https://doi.org/10.1016/j.jnt.2021.07.018
+1	s2:2ee5542b32b4a4467f89997ee723c60e89ff9c5d	related	計算モデルの変換・計算可能性・停止性の背景	2012	UNDECIDABLE PROBLEMS: A SAMPLER	https://arxiv.org/abs/1204.0299
+1	oa:w2997047538	no	別分野のコンパイルや実装	2020	A Calculus of Chaos in Stochastic Compilation: Engineering in the Cause of Mathematics	https://doi.org/10.1007/978-3-030-54997-8_11
+1	oa:w2169190184	no	別分野のコンパイルや実装	2016	A Fully Encrypted Microprocessor The Secret Computer is Nearly Here	https://arxiv.org/abs/1510.05278
+1	oa:w2965060383	no	別分野のコンパイルや実装	2019	A privacy-preserving decentralized storage with payments based on a blockchain	https://doi.org/10.18725/oparu-15013
+1	s2:751890f83267cebd5de3835fd44ead7ca1f7c0aa	no	別分野のコンパイルや実装	2017	An Obfuscating Compiler	https://www.semanticscholar.org/paper/751890f83267cebd5de3835fd44ead7ca1f7c0aa
+1	oa:w2940301490	no	別分野のコンパイルや実装	2019	Chaotic Compilation for Encrypted Computing: Obfuscation but Not in Name	https://arxiv.org/abs/1904.09429
+1	oa:w3006448276	no	別分野のコンパイルや実装	2019	Chaotic Compilation: A (Statistical) Cloak for a Secret Computer	https://doi.org/10.1109/issrew.2019.00106
+1	s2:32f07b97394695dcf976281b9f6b1aa2239606ab	no	別分野のコンパイルや実装	2019	Compiling for Encrypted Computing: Obfuscation but Not in Name	https://www.semanticscholar.org/paper/32f07b97394695dcf976281b9f6b1aa2239606ab
+1	oa:w2775632066	no	別分野のコンパイルや実装	2017	Encrypted computing: Speed, security and provable obfuscation against insiders	https://doi.org/10.1109/ccst.2017.8167847
+1	oa:w2924342708	no	別分野のコンパイルや実装	2019	Fully encrypted high-speed microprocessor architecture: the secret computer in simulation	https://doi.org/10.1504/ijccbs.2019.098797
+1	oa:w4297099522	no	別分野のコンパイルや実装	2022	High Speed Encrypted Computing: Stochastic Confusion and Lies in a Secret Computer	https://doi.org/10.1109/dsc54232.2022.9888892
+1	oa:w2741331693	no	別分野のコンパイルや実装	2017	On Obfuscating Compilation for Encrypted Computing	https://doi.org/10.5220/0006394002470254
+1	oa:w2898095399	no	別分野のコンパイルや実装	2018	On Security in Encrypted Computing	https://doi.org/10.1007/978-3-030-01950-1_12
+1	oa:w2584598687	no	別分野のコンパイルや実装	2016	On the Security of Practical and Complete Homomorphic Encrypted Computation.	https://openalex.org/w2584598687
+1	oa:w2946516106	no	別分野のコンパイルや実装	2019	Safe and Chaotic Compilation for Hidden Deterministic Hardware Aliasing	https://arxiv.org/abs/1905.08240
+1	s2:d52deb906c43c02aef9549f792cacce431638392	no	別分野のコンパイルや実装	2017	Speed, Security and Provable Obfuscation against Insiders	https://www.semanticscholar.org/paper/d52deb906c43c02aef9549f792cacce431638392
+1	oa:w3189016888	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2022	A “supernormal” partition statistic	https://doi.org/10.1016/j.jnt.2022.03.003
+1	s2:f4315015342adc03352d535fd148108bf49fccd7	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	An Explicit Near-Conjugacy Between the Collatz Map and a Circle Rotation	https://arxiv.org/abs/2601.04289
+1	oa:w2294987701	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2015	Béhaviorisme vs connectivisme : L'apport des environnements informatiques pour l'apprentissage humain dans l'hexagone	https://openalex.org/w2294987701
+1	oa:w7127756162	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2024	Collatz conjeture	https://openalex.org/w7127756162
+1	oa:w7236510052	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし		Collatz Unicorns: Criticality at the Edge of Provability	https://openalex.org/w7236510052
+1	oa:w7202152814	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	D5 Prior-Art & Priority Audit Report: Literature Position and Priority Assessment of the Primorial Spectral-Entropy Asymptotic	https://doi.org/10.5281/zenodo.21869269
+1	oa:w2968546255	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2019	Dragging the roots of a polynomial to the unit circle	https://arxiv.org/abs/1908.03208
+1	oa:w7106210530	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2025	FreqFlow: Long-term forecasting using lightweight flow matching	https://arxiv.org/abs/2511.16426
+1	oa:w7253900931	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	HyperMorphic Infinity Compression Theory — When Does Finite Evidence Cover an Infinite Family?	https://doi.org/10.5281/zenodo.25469017
+1	oa:w7162246782	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	Near-conjugacy of Collatz map to circle rotation	https://doi.org/10.56947/amcs.v34.812
+1	s2:f1883a40f576ff4cd3b6ce270999d0525859a382	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2022	Prime Holdout Problems	https://arxiv.org/abs/2205.12932
+1	oa:w7202137435	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	Prime-Sieve State-Space Renormalization and Irreducibility: Projective Lifting, Information Increment, and Falsifiable Physical Mappings	https://doi.org/10.5281/zenodo.21869613
+1	oa:w4401588588	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2024	Simplified Proof of the Collatz Conjecture Using Regularity General solution‐Calculation Method by Multiples of 6 and Remainder	https://doi.org/10.20944/preprints202408.0021.v1
+1	oa:w2166483737	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2011	Some Remarks on a Paper of V. A. Liskovets	https://arxiv.org/abs/1101.4823
+1	oa:w7134095332	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2025	SpectFlow: Long-term forecasting using flow matching with 89k parameters	https://openalex.org/w7134095332
+1	oa:w7253963079	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	Spectral Limits and Comparability of Rectangular Coprimality Masks	https://doi.org/10.5281/zenodo.25533444
+1	oa:w7172528157	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	Terminal Cycles of Name-Sum Maps, a Minimal Language for the Collatz Map, and the Weave of a Binomial Expansion	https://doi.org/10.4236/apm.2026.169032
+1	oa:w7140166797	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	The Exp-Log Functions from a Single Binary Operator	https://arxiv.org/abs/2603.21852
+1	oa:w7168020341	no	標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし	2026	The Other Child of the Doubling	https://doi.org/10.5281/zenodo.21315600
+1	oa:w4316076071	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Copyright Page	https://doi.org/10.1093/acprof:oso/9780199233212.002.0003
+1	oa:w2486243814	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Counting, Sampling, and Statistical Physics	https://doi.org/10.1093/acprof:oso/9780199233212.003.0013
+1	oa:w4316076058	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Dedication	https://doi.org/10.1093/acprof:oso/9780199233212.002.0004
+1	oa:w1981709023	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2001	Der ist's	https://doi.org/10.1515/dmvm-2001-0099
+1	oa:w4250636131	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2002	F	https://doi.org/10.1201/9781420035223-8
+1	oa:w4316082680	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Figure Credits	https://doi.org/10.1093/acprof:oso/9780199233212.002.0006
+1	s2:26fca0ae3cba2241503dc2efaa54dd5fd84b444c	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2020	Formal Methods. FM 2019 International Workshops: Porto, Portugal, October 7–11, 2019, Revised Selected Papers, Part II	https://doi.org/10.1007/978-3-030-54997-8
+1	oa:w2487222758	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Insights and Algorithms	https://doi.org/10.1093/acprof:oso/9780199233212.003.0003
+1	oa:w2493695952	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Interaction and Pseudorandomness	https://doi.org/10.1093/acprof:oso/9780199233212.003.0011
+1	oa:w4235148231	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2001	IuK 2002 - Call for Papers	https://doi.org/10.1515/dmvm-2001-0100
+1	s2:9551d0109eb5d10e0f0bb18484838a818c19283d	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2021	John Conway: The Man Who Played Mathematics	https://doi.org/10.1007/s00283-021-10073-x
+1	oa:w4316082618	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Mathematical Tools	https://doi.org/10.1093/acprof:oso/9780199233212.005.0001
+1	oa:w2500445127	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Memory, Paths, and Games	https://doi.org/10.1093/acprof:oso/9780199233212.003.0008
+1	oa:w2481434279	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Needles in a Haystack: the Class NP	https://doi.org/10.1093/acprof:oso/9780199233212.003.0004
+1	oa:w1991163439	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	1953	On the Approximation of π	https://doi.org/10.1016/s1385-7258(53)50005-8
+1	oa:w2493386833	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Optimization and Approximation	https://doi.org/10.1093/acprof:oso/9780199233212.003.0009
+1	oa:w4316075925	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Preface	https://doi.org/10.1093/acprof:oso/9780199233212.002.0007
+1	oa:w4230682803	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Prologue	https://doi.org/10.1093/acprof:oso/9780199233212.003.0001
+1	oa:w4230811547	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Quantum Computation	https://doi.org/10.1093/acprof:oso/9780199233212.003.0015
+1	oa:w2483619650	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Random Walks and Rapid Mixing	https://doi.org/10.1093/acprof:oso/9780199233212.003.0012
+1	oa:w4245505599	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Randomized Algorithms	https://doi.org/10.1093/acprof:oso/9780199233212.003.0010
+1	oa:w4235653381	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2021	The Artist	https://doi.org/10.1007/s00283-020-10039-5
+1	oa:w4249126325	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	The Basics	https://doi.org/10.1093/acprof:oso/9780199233212.003.0002
+1	oa:w2481513976	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	The Deep Question: P vs. NP	https://doi.org/10.1093/acprof:oso/9780199233212.003.0006
+1	oa:w4213277510	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	1995	The DFT: An Owner's Manual for the Discrete Fourier Transform	https://doi.org/10.1137/1.9781611971514
+1	oa:w4245825547	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2001	The Discrete Fourier Transform: Theory, Algorithms and Applications	https://doi.org/10.1142/4610
+1	oa:w2490197068	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	The Grand Unified Theory of Computation	https://doi.org/10.1093/acprof:oso/9780199233212.003.0007
+1	s2:e9a13fe2d911a100df4735c5ed52a383545c3d86	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2013	The Logic in Computer Science Column	https://www.semanticscholar.org/paper/e9a13fe2d911a100df4735c5ed52a383545c3d86
+1	oa:w2495373196	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	When Formulas Freeze: Phase Transitions in Computation	https://doi.org/10.1093/acprof:oso/9780199233212.003.0014
+1	oa:w2494278596	no	一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず	2011	Who is the Hardest One of All? NP-Completeness	https://doi.org/10.1093/acprof:oso/9780199233212.003.0005
+2	s2:5130080a4c0f97e02082fc6eff0916d45b067b24	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2009	2 2 A pr 2 00 8 The 3 x + 1 Problem : An Annotated Bibliography , II ( 2001 – )	https://www.semanticscholar.org/paper/5130080a4c0f97e02082fc6eff0916d45b067b24
+2	oa:w2580812699	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	1994	A density estimate for the $3x+1$ problem	https://openalex.org/w2580812699
+2	t:apr2007the3x1problemanannotatedbibliographyii2001	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2009	A pr 2 00 7 The 3 x + 1 Problem : An Annotated Bibliography , II ( 2001 – )	
+2	s2:aaaae0e9b02e5e683c00a22254fa95b74e17a54b	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2018	A pr 2 01 5 The 3 x + 1 Problem and Integer Representations	https://www.semanticscholar.org/paper/aaaae0e9b02e5e683c00a22254fa95b74e17a54b
+2	oa:w2151214850	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	1976	A stopping time problem on the positive integers	https://doi.org/10.4064/aa-30-3-241-252
+2	oa:w2972077893	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2022	Almost all orbits of the Collatz map attain almost bounded values	https://doi.org/10.1017/fmp.2022.8
+2	oa:w3192975222	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2021	An operator theoretic approach to the 3x + 1 dynamical system	https://doi.org/10.1016/j.ifacol.2021.06.079
+2	oa:w7163126290	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2026	Closed-Form Plancherel Mass of the Syracuse Stationary Measure: The Constant 7/45	https://doi.org/10.5281/zenodo.20514168
+2	s2:9279e0ea37000a686a6062dfb90e799b25cc0fef	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2006	Collatz’s Problem and Encoding Vectors	https://openalex.org/w780562214
+2	oa:w3177262575	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2024	Functional Analysis Approach to the Collatz Conjecture	https://doi.org/10.1007/s00025-024-02167-7
+2	oa:w1572082656	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	1988	How many numbers satisfy the 3x + 1 conjecture?	https://doi.org/10.1155/s0161171289000979
+2	oa:w2013547425	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	1977	Iteration of the number-theoretic function f(2n) = n, f(2n + 1) = 3n + 2	https://doi.org/10.1016/0001-8708(77)90087-1
+2	oa:w2132253312	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	1979	On the existence of a density	https://doi.org/10.4064/aa-35-1-101-102
+2	oa:w7134809592	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2026	Spectral Triviality of the 2-adic Ruelle Transfer Operator for the Collatz Map	https://doi.org/10.5281/zenodo.18945908
+2	oa:w2064345721	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2003	Statistical (3x + 1) problem	https://doi.org/10.1002/cpa.10084
+2	s2:3c697aae2356697d2e049085ba198b2d2b784819	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	2015	The 3x+1 Problem and Integer Representations	https://arxiv.org/abs/1504.03040
+2	oa:w2012709580	related	Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる	1993	The 3x+1 problem: new lower bounds on nontrivial cycle lengths	https://doi.org/10.1016/0012-365x(93)90052-u
+2	s2:1a984438bfaf4e857fb928adb79494798e1d0716	related	合同式と算術関数・DFT の基礎や周辺	2019	A generalization of Menon's identity to higher exponent	https://doi.org/10.5486/pmd.2019.8433
+2	s2:d46118949d09662edb6ed7648b268823182fa9dd	related	合同式と算術関数・DFT の基礎や周辺	2018	Arithmetical properties at the level of idempotence	https://arxiv.org/abs/1804.08103
+2	s2:c9afff03be51038f06aac972ef839946f99ec6ac	related	合同式と算術関数・DFT の基礎や周辺	2013	Averages of Ramanujan sums: note on two papers by E. Alkan	https://arxiv.org/abs/1305.6018
+2	s2:19968b873926be09425ffa60a179d0d4474272a4	related	合同式と算術関数・DFT の基礎や周辺	2014	Counting Solutions of Quadratic Congruences in Several Variables Revisited	https://arxiv.org/abs/1404.4214
+2	s2:62bd17d5c079091f0a36153d99d2a4ac0ba83a83	related	合同式と算術関数・DFT の基礎や周辺	2020	Extended arithmetic functions	https://doi.org/10.1007/s11139-018-0122-8
+2	s2:f24eca5b9889f2deac208710cb97737103d63c3d	related	合同式と算術関数・DFT の基礎や周辺	2013	Extensions of the class of multiplicative functions	https://arxiv.org/abs/1308.6670
+2	s2:19895e40ad77ed78a22d0cbd768b018fb2daa232	related	合同式と算術関数・DFT の基礎や周辺	2019	Menon-type identities concerning additive characters	https://arxiv.org/abs/1808.09303
+2	s2:676c54ec31aa93767692cc3b204b6931dac8a884	related	合同式と算術関数・DFT の基礎や周辺	2017	Menon-type identities concerning Dirichlet characters	https://arxiv.org/abs/1706.03478
+2	s2:279a1859e320e9b8f59b66bdc5946850ee9c1a7d	related	合同式と算術関数・DFT の基礎や周辺	2018	N T ] 8 M ar 2 01 6 Restricted linear congruences	https://www.semanticscholar.org/paper/279a1859e320e9b8f59b66bdc5946850ee9c1a7d
+2	s2:4928afb0a25d73e6b0923bb80770181f56c7acae	related	合同式と算術関数・DFT の基礎や周辺	2012	On the Fourier Transform of the Greatest Common Divisor	https://arxiv.org/abs/1201.3139
+2	s2:0a7c974fc3f43bf508fc674d4e4df58ac9305155	related	合同式と算術関数・DFT の基礎や周辺	2021	Proofs, generalizations and analogs of Menon’s identity: a survey	https://arxiv.org/abs/2110.07271
+2	s2:cf3d7a353553e9d12783f4b50b7281bd5b004b1b	related	合同式と算術関数・DFT の基礎や周辺	2016	Saito duality and the classical theory of arithmetic functions	https://arxiv.org/abs/1612.03543
+2	s2:297ccd4d3db964a81ea4ebc57b528cc5ac9f11ec	related	合同式と算術関数・DFT の基礎や周辺	2011	Sums of products of Ramanujan sums	https://arxiv.org/abs/1104.1906
+2	s2:461cc37a43f7514aad0ceb8f7bab9fc0eae31da6	related	合同式と算術関数・DFT の基礎や周辺	2017	The Discrete Fourier Transform of $\mathbf{(r,s)-}$even functions	https://arxiv.org/abs/1708.04507
+2	s2:73279056868016466521b0e7d9ffc97b973d05b5	related	合同式と算術関数・DFT の基礎や周辺	2011	Weighted Gcd-Sum Functions	https://www.semanticscholar.org/paper/73279056868016466521b0e7d9ffc97b973d05b5
+2	oa:w4255454912	related	不変測度・スペクトルの一般的背景	1976	A Measure Associated with Axiom-A Attractors	https://doi.org/10.2307/2373810
+2	oa:w4212958445	related	不変測度・スペクトルの一般的背景	1995	Introduction to the Modern Theory of Dynamical Systems	https://doi.org/10.1017/cbo9780511809187
+2	oa:w4240351219	related	不変測度・スペクトルの一般的背景	1973	On the existence of invariant measures for piecewise monotonic transformations	https://doi.org/10.1090/s0002-9947-1973-0335758-1
+2	oa:w1549382427	related	不変測度・スペクトルの一般的背景	1981	Recurrence in Ergodic Theory and Combinatorial Number Theory	https://doi.org/10.1515/9781400855162
+2	oa:w2083780027	related	不変測度・スペクトルの一般的背景	1993	Sur un Theoreme Spectral et son Application aux Noyaux Lipchitziens	https://doi.org/10.1090/s0002-9939-1993-1129880-8
+2	oa:w2327635842	related	不変測度・スペクトルの一般的背景	1950	Theorie Ergodique Pour Des Classes D'Operations Non Completement Continues	https://doi.org/10.2307/1969514
+2	oa:w7214682743	no	Collatz 予想の解決主張・再定式化が主題で当該係数への接続未確認	2026	A Complete Proof of the Collatz Conjecture via the Deviation-Function Reduction	https://doi.org/10.5281/zenodo.23008371
+2	oa:w7201830594	no	Collatz 予想の解決主張・再定式化が主題で当該係数への接続未確認	2026	Collatz Constraint Network A: Constraint Network Reformulation of the Collatz Map	https://doi.org/10.5281/zenodo.21831380
+2	oa:w7203684880	no	Collatz 予想の解決主張・再定式化が主題で当該係数への接続未確認	2026	The Global Descent Principle:A Comprehensive Structural Framework for the Collatz Conjecture With Complete Proofs, Extensive Numerical Verification, and Honest Analysis of Open Problems	https://doi.org/10.5281/zenodo.21992483
+2	oa:w4206909983	no	Collatz 予想の解決主張・再定式化が主題で当該係数への接続未確認	2022	The Proof of the 3X + 1 Conjecture	https://doi.org/10.4236/apm.2022.121002
+2	s2:d417735e96939bcf24c78cf71c7083da8d10d471	no	教育・他の応用・一般資料でスコープ外	2002	Contextual Web Services for Teaching	https://www.semanticscholar.org/paper/d417735e96939bcf24c78cf71c7083da8d10d471
+2	s2:03fae46486a75bb56f7da016409f1036286af66f	no	教育・他の応用・一般資料でスコープ外	2015	Restricted linear congruences and an authenticated encryption scheme	https://doi.org/10.48550/arxiv.1503.01806
+2	oa:w1551680922	no	教育・他の応用・一般資料でスコープ外	2004	Sequences of Integers	https://doi.org/10.1007/978-0-387-26677-0_6
+2	oa:w1991434188	no	教育・他の応用・一般資料でスコープ外	1968	Statistical mechanics of a one-dimensional lattice gas	https://doi.org/10.1007/bf01654281

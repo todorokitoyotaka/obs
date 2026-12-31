@@ -1,0 +1,436 @@
+{
+ "versions": {
+  "python": "3.14.7",
+  "node": "v26.12.1",
+  "sqlite": "3.54.1"
+ },
+ "cases": [
+  {
+   "label": "税込 四捨五入 Python→JS",
+   "left": [
+    "(110*x+50)//100",
+    "python"
+   ],
+   "right": [
+    "Math.round(x*110/100)",
+    "js"
+   ],
+   "box": [
+    [
+     0,
+     1000000000
+    ]
+   ],
+   "verdict": "same",
+   "tests": 21,
+   "witness": null,
+   "reason": "",
+   "regions": 1,
+   "far_mismatches": 0
+  },
+  {
+   "label": "税込 四捨五入 Python→C",
+   "left": [
+    "(110*x+50)//100",
+    "python"
+   ],
+   "right": [
+    "(x*110+50)/100",
+    "c"
+   ],
+   "box": [
+    [
+     0,
+     1000000000
+    ]
+   ],
+   "verdict": "same",
+   "tests": 21,
+   "witness": null,
+   "reason": "",
+   "regions": 1,
+   "far_mismatches": 0
+  },
+  {
+   "label": "税込 四捨五入 Python→SQLite",
+   "left": [
+    "(110*x+50)//100",
+    "python"
+   ],
+   "right": [
+    "round(x*110/100.0)",
+    "sqlite"
+   ],
+   "box": [
+    [
+     0,
+     1000000000
+    ]
+   ],
+   "verdict": "same",
+   "tests": 21,
+   "witness": null,
+   "reason": "",
+   "regions": 1,
+   "far_mismatches": 0
+  },
+  {
+   "label": "税込 Python の round",
+   "left": [
+    "(110*x+50)//100",
+    "python"
+   ],
+   "right": [
+    "round(x*110/100)",
+    "python"
+   ],
+   "box": [
+    [
+     0,
+     1000000000
+    ]
+   ],
+   "verdict": "different",
+   "tests": 21,
+   "witness": [
+    [
+     15
+    ],
+    17,
+    16
+   ],
+   "reason": "",
+   "regions": 1
+  },
+  {
+   "label": "返金あり Python→JS",
+   "left": [
+    "(110*x+50)//100",
+    "python"
+   ],
+   "right": [
+    "Math.round(x*110/100)",
+    "js"
+   ],
+   "box": [
+    [
+     -1000000000,
+     1000000000
+    ]
+   ],
+   "verdict": "same",
+   "tests": 21,
+   "witness": null,
+   "reason": "",
+   "regions": 1,
+   "far_mismatches": 0
+  },
+  {
+   "label": "返金あり Python→C",
+   "left": [
+    "(110*x+50)//100",
+    "python"
+   ],
+   "right": [
+    "(x*110+50)/100",
+    "c"
+   ],
+   "box": [
+    [
+     -1000000000,
+     1000000000
+    ]
+   ],
+   "verdict": "different",
+   "tests": 42,
+   "witness": [
+    [
+     -1000000000
+    ],
+    -1100000000,
+    -1099999999
+   ],
+   "reason": "",
+   "regions": 2
+  },
+  {
+   "label": "返金あり Python→SQLite",
+   "left": [
+    "(110*x+50)//100",
+    "python"
+   ],
+   "right": [
+    "round(x*110/100.0)",
+    "sqlite"
+   ],
+   "box": [
+    [
+     -1000000000,
+     1000000000
+    ]
+   ],
+   "verdict": "different",
+   "tests": 43,
+   "witness": [
+    [
+     -999999995
+    ],
+    -1099999994,
+    -1099999995
+   ],
+   "reason": "",
+   "regions": 3
+  },
+  {
+   "label": "JS の 1.1 倍",
+   "left": [
+    "(110*x+50)//100",
+    "python"
+   ],
+   "right": [
+    "Math.round(x*1.1)",
+    "js"
+   ],
+   "box": [
+    [
+     0,
+     1000000000
+    ]
+   ],
+   "verdict": "outside",
+   "tests": 0,
+   "witness": null,
+   "reason": "1.1 is not exact in binary",
+   "regions": 0
+  },
+  {
+   "label": "明細ごと→請求書ごと 2行",
+   "left": [
+    "(a*10)//100+(b*10)//100",
+    "python"
+   ],
+   "right": [
+    "Math.floor((a+b)*10/100)",
+    "js"
+   ],
+   "box": [
+    [
+     0,
+     1000000000
+    ],
+    [
+     0,
+     1000000000
+    ]
+   ],
+   "verdict": "different",
+   "tests": 441,
+   "witness": [
+    [
+     1,
+     9
+    ],
+    0,
+    1
+   ],
+   "reason": "",
+   "regions": 1
+  },
+  {
+   "label": "単価×数量 総額に課税",
+   "left": [
+    "(p*q*110)//100",
+    "python"
+   ],
+   "right": [
+    "p*q+Math.floor(p*q*10/100)",
+    "js"
+   ],
+   "box": [
+    [
+     0,
+     1000000
+    ],
+    [
+     0,
+     10000
+    ]
+   ],
+   "verdict": "same",
+   "tests": 1600,
+   "witness": null,
+   "reason": "",
+   "regions": 1,
+   "far_mismatches": 0
+  },
+  {
+   "label": "単価×数量 単価に課税",
+   "left": [
+    "(p*q*110)//100",
+    "python"
+   ],
+   "right": [
+    "q*Math.floor(p*110/100)",
+    "js"
+   ],
+   "box": [
+    [
+     0,
+     1000000
+    ],
+    [
+     0,
+     10000
+    ]
+   ],
+   "verdict": "different",
+   "tests": 1600,
+   "witness": [
+    [
+     1,
+     10
+    ],
+    11,
+    10
+   ],
+   "reason": "",
+   "regions": 1
+  },
+  {
+   "label": "段階式 if→min/max",
+   "left": [
+    "550000 if x<=1625000 else x*40//100-100000 if x<=1800000 else x*30//100+80000 if x<=3600000 else x*20//100+440000 if x<=6600000 else x*10//100+1100000 if x<=8500000 else 1950000",
+    "python"
+   ],
+   "right": [
+    "Math.max(550000,Math.min(Math.floor(x*40/100)-100000,Math.floor(x*30/100)+80000,Math.floor(x*20/100)+440000,Math.floor(x*10/100)+1100000,1950000))",
+    "js"
+   ],
+   "box": [
+    [
+     0,
+     1000000000
+    ]
+   ],
+   "verdict": "same",
+   "tests": 198,
+   "witness": null,
+   "reason": "",
+   "regions": 19,
+   "far_mismatches": 0
+  },
+  {
+   "label": "段階式 定数を1円変更",
+   "left": [
+    "550000 if x<=1625000 else x*40//100-100000 if x<=1800000 else x*30//100+80000 if x<=3600000 else x*20//100+440000 if x<=6600000 else x*10//100+1100000 if x<=8500000 else 1950000",
+    "python"
+   ],
+   "right": [
+    "Math.max(550000,Math.min(Math.floor(x*40/100)-100000,Math.floor(x*30/100)+80001,Math.floor(x*20/100)+440000,Math.floor(x*10/100)+1100000,1950000))",
+    "js"
+   ],
+   "box": [
+    [
+     0,
+     1000000000
+    ]
+   ],
+   "verdict": "different",
+   "tests": 188,
+   "witness": [
+    [
+     1800003
+    ],
+    620000,
+    620001
+   ],
+   "reason": "",
+   "regions": 18
+  }
+ ],
+ "half_even": {
+  "density": "1/20",
+  "mean_gap": "-1/20"
+ },
+ "invoice": {
+  "1": {
+   "density": 0.0,
+   "mean_gap": 0.0
+  },
+  "2": {
+   "density": 0.45,
+   "mean_gap": 0.45
+  },
+  "3": {
+   "density": 0.78,
+   "mean_gap": 0.9
+  },
+  "4": {
+   "density": 0.9285,
+   "mean_gap": 1.35
+  },
+  "5": {
+   "density": 0.97998,
+   "mean_gap": 1.8
+  },
+  "6": {
+   "density": 0.994995,
+   "mean_gap": 2.25
+  },
+  "7": {
+   "density": 0.998856,
+   "mean_gap": 2.7
+  },
+  "8": {
+   "density": 0.9997569,
+   "mean_gap": 3.15
+  },
+  "9": {
+   "density": 0.99995138,
+   "mean_gap": 3.6
+  },
+  "10": {
+   "density": 0.9999907622,
+   "mean_gap": 4.05
+  }
+ },
+ "float_edge": {
+  "js: Math.round(x*110/100)": 0,
+  "sqlite: round(x*110/100.0)": 0,
+  "c: llround(x*110/100.0)": 0
+ },
+ "float_literals": {
+  "Math.round(x*1.1)": {
+   "range": "0..1000000",
+   "mismatches": 0,
+   "first": []
+  },
+  "Math.ceil(x*1.1)": {
+   "range": "0..1000000",
+   "mismatches": 59569,
+   "first": [
+    [
+     50,
+     55,
+     56
+    ]
+   ]
+  },
+  "Math.floor(x*1.1)": {
+   "range": "0..1000000",
+   "mismatches": 0,
+   "first": []
+  },
+  "Math.round(x*1.15)": {
+   "range": "0..1000000",
+   "mismatches": 25644,
+   "first": [
+    [
+     50,
+     58,
+     57
+    ]
+   ]
+  }
+ }
+}

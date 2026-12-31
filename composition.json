@@ -1,0 +1,153 @@
+{
+  "profiles": [
+    {
+      "n": 2,
+      "counts": 3,
+      "masks": 4,
+      "histograms": 3,
+      "tables": 4,
+      "digits": 4,
+      "samples": 2,
+      "bits": 2,
+      "pairs": 16,
+      "table_mismatches": 0,
+      "dot_mismatches": 0,
+      "count_pairs": 9,
+      "ambiguous_pairs": 2
+    },
+    {
+      "n": 3,
+      "counts": 4,
+      "masks": 8,
+      "histograms": 10,
+      "tables": 27,
+      "digits": 27,
+      "samples": 3,
+      "bits": 5,
+      "pairs": 729,
+      "table_mismatches": 0,
+      "dot_mismatches": 0,
+      "count_pairs": 16,
+      "ambiguous_pairs": 8
+    },
+    {
+      "n": 4,
+      "counts": 5,
+      "masks": 16,
+      "histograms": 19,
+      "tables": 64,
+      "digits": 64,
+      "samples": 4,
+      "bits": 6,
+      "pairs": 4096,
+      "table_mismatches": 0,
+      "dot_mismatches": 0,
+      "count_pairs": 25,
+      "ambiguous_pairs": 15
+    },
+    {
+      "n": 6,
+      "counts": 6,
+      "masks": 22,
+      "histograms": 30,
+      "tables": 108,
+      "digits": 108,
+      "samples": 3,
+      "bits": 7,
+      "pairs": 11664,
+      "table_mismatches": 0,
+      "dot_mismatches": 0,
+      "count_pairs": 36,
+      "ambiguous_pairs": 22
+    },
+    {
+      "n": 8,
+      "counts": 8,
+      "masks": 64,
+      "histograms": 99,
+      "tables": 1024,
+      "digits": 1024,
+      "samples": 4,
+      "bits": 10
+    },
+    {
+      "n": 12,
+      "counts": 9,
+      "masks": 106,
+      "histograms": 190,
+      "tables": 1728,
+      "digits": 1728,
+      "samples": 4,
+      "bits": 11
+    }
+  ],
+  "pipeline": {
+    "observations": 74844,
+    "differences": 0,
+    "coefficients": 768,
+    "crt_differences": 0,
+    "obs_128_s2": {
+      "identity": 1.637152004954462,
+      "successor": 1.637152004954462,
+      "double": 2.044509630306684,
+      "square": 1.8066934221716942,
+      "gaussian": 1.3882810534289607,
+      "idempotent": 2.4612702596768017
+    }
+  },
+  "repeated_update": {
+    "modulus": 65536,
+    "steps": 1000000,
+    "seed": 42,
+    "direct": 62442,
+    "packed_result": 62442,
+    "packed_hex": "0x27010004c802400400000000000000000000000000",
+    "different_outputs": 65536,
+    "table_mismatches": 0
+  },
+  "storage": [
+    {
+      "n": 16,
+      "samples": 6,
+      "bits": 16
+    },
+    {
+      "n": 64,
+      "samples": 8,
+      "bits": 32
+    },
+    {
+      "n": 256,
+      "samples": 10,
+      "bits": 50
+    },
+    {
+      "n": 65536,
+      "samples": 18,
+      "bits": 170
+    }
+  ],
+  "division_by_two": {
+    "0": [
+      0,
+      0
+    ],
+    "1": [
+      0,
+      1
+    ],
+    "8": [
+      4,
+      0
+    ],
+    "9": [
+      4,
+      1
+    ],
+    "17": [
+      8,
+      1
+    ],
+    "100": null
+  }
+}

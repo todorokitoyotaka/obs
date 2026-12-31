@@ -1,0 +1,201 @@
+{
+  "direct": [
+    {
+      "rules": [
+        [
+          3,
+          2
+        ]
+      ],
+      "max_steps": 6,
+      "coefficients": 168,
+      "positive_inputs": 38100,
+      "mismatches": 0
+    },
+    {
+      "rules": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "max_steps": 4,
+      "coefficients": 120,
+      "positive_inputs": 466500,
+      "mismatches": 0
+    },
+    {
+      "rules": [
+        [
+          5,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "max_steps": 4,
+      "coefficients": 120,
+      "positive_inputs": 466500,
+      "mismatches": 0
+    },
+    {
+      "rules": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "max_steps": 3,
+      "coefficients": 96,
+      "positive_inputs": 77700,
+      "mismatches": 0
+    },
+    {
+      "rules": [
+        [
+          2,
+          1
+        ]
+      ],
+      "max_steps": 5,
+      "coefficients": 144,
+      "positive_inputs": 1800,
+      "mismatches": 0
+    }
+  ],
+  "composition": {
+    "pairs": 25,
+    "interval_mismatches": 0,
+    "coefficients": 600,
+    "direct_mismatches": 0
+  },
+  "mixed": {
+    "rounded_square": {
+      "coefficients": 120,
+      "mismatches": 0
+    },
+    "truncated_square": {
+      "coefficients": 120,
+      "mismatches": 0
+    },
+    "collatz": {
+      "coefficients": 120,
+      "mismatches": 0
+    }
+  },
+  "ski": {
+    "coefficients": 168,
+    "mismatches": 0
+  },
+  "transfer": {
+    "0": {
+      "boxes": 1,
+      "terms": 1,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true,
+      "correction": {
+        "1": "1"
+      }
+    },
+    "1": {
+      "boxes": 2,
+      "terms": 3,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true,
+      "correction": {
+        "1": "1",
+        "2": "-1/2",
+        "3": "1"
+      }
+    },
+    "2": {
+      "boxes": 3,
+      "terms": 5,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true,
+      "correction": {
+        "1": "1",
+        "2": "-3/4",
+        "3": "1",
+        "6": "-1/2",
+        "9": "3/2"
+      }
+    },
+    "4": {
+      "boxes": 5,
+      "terms": 9,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true,
+      "correction": {
+        "1": "1",
+        "2": "-15/16",
+        "3": "1",
+        "6": "-7/8",
+        "9": "3/2",
+        "18": "-9/8",
+        "27": "9/4",
+        "54": "-9/8",
+        "81": "27/8"
+      }
+    },
+    "8": {
+      "boxes": 9,
+      "terms": 17,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true
+    },
+    "16": {
+      "boxes": 17,
+      "terms": 33,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true
+    },
+    "32": {
+      "boxes": 33,
+      "terms": 65,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true
+    },
+    "64": {
+      "boxes": 65,
+      "terms": 129,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true
+    },
+    "128": {
+      "boxes": 129,
+      "terms": 257,
+      "formula_equal": true,
+      "operator_equal": true,
+      "inversion_equal": true
+    }
+  },
+  "addition": {
+    "a": 17,
+    "b": 25,
+    "state_after_17": 109418989131512359209,
+    "expected": 109418989131512359209
+  }
+}

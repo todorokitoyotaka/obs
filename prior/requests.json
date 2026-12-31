@@ -1,0 +1,176 @@
+{
+"OpenAlex | \"r-even functions\" AND Dirichlet": {
+"date": "2026-12-31",
+"error": null,
+"got": 1,
+"total": 1
+},
+"OpenAlex | Collatz AND \"Dirichlet series\"": {
+"date": "2026-12-31",
+"error": null,
+"got": 12,
+"total": 12
+},
+"OpenAlex | FRACTRAN": {
+"date": "2026-12-31",
+"error": null,
+"got": 35,
+"total": 35
+},
+"arXiv | all:collatz AND all:\"Dirichlet series\"": {
+"date": "2026-12-31",
+"error": null,
+"got": 1,
+"total": 1
+},
+"arXiv | all:fractran": {
+"date": "2026-12-31",
+"error": null,
+"got": 5,
+"total": 5
+},
+"cited-by OpenAlex | 3x+1 Minus the + | w1561973378": {
+"date": "2026-12-31",
+"error": null,
+"got": 10,
+"total": 10
+},
+"cited-by OpenAlex | FRACTRAN: A Simple Universal Programming Language for Arithm | w62585087": {
+"date": "2026-12-31",
+"error": null,
+"got": 86,
+"total": 86
+},
+"cited-by OpenAlex | FRACTRAN: A Simple Universal Programming Language for Arithm | w7249282765": {
+"date": "2026-12-31",
+"error": null,
+"got": 0,
+"total": 0
+},
+"cited-by OpenAlex | Some Analytic Aspects Concerning the Collatz Problem | w2310402196": {
+"date": "2026-12-31",
+"error": null,
+"got": 4,
+"total": 4
+},
+"cited-by OpenAlex | The Collatz Conjecture and the Spectral Calculus for Arithme | w4416390495": {
+"date": "2026-12-31",
+"error": null,
+"got": 2,
+"total": 2
+},
+"cited-by OpenAlex | The discrete Fourier transform of $r$-even functions | w1915568697": {
+"date": "2026-12-31",
+"error": null,
+"got": 16,
+"total": 16
+},
+"cited-by OpenCitations | 3x+1 Minus the + | 10.46298/dmtcs.297": {
+"date": "2026-12-31",
+"error": null,
+"got": 2,
+"total": 2
+},
+"cited-by OpenCitations | FRACTRAN: A Simple Universal Programming Language for Arithm | 10.1007/978-1-4612-4808-8_2": {
+"date": "2026-12-31",
+"error": null,
+"got": 38,
+"total": 38
+},
+"cited-by OpenCitations | FRACTRAN: A Simple Universal Programming Language for Arithm | 10.1007/978-1-4612-4808-8_2 lookup openalex 0": {
+"date": "2026-12-31",
+"error": null,
+"got": 35,
+"total": 35
+},
+"cited-by OpenCitations | The Collatz Conjecture and the Spectral Calculus for Arithme | 10.20944/preprints202511.1440.v6": {
+"date": "2026-12-31",
+"error": null,
+"got": 0,
+"total": 0
+},
+"cited-by S2 | 3x+1 Minus the + | 10.46298/dmtcs.297": {
+"date": "2026-12-31",
+"error": null,
+"got": 7,
+"total": 7
+},
+"cited-by S2 | FRACTRAN: A Simple Universal Programming Language for Arithm | 10.1007/978-1-4612-4808-8_2": {
+"date": "2026-12-31",
+"error": null,
+"got": 57,
+"total": 57
+},
+"cited-by S2 | The Collatz Conjecture and the Spectral Calculus for Arithme | 10.20944/preprints202511.1440.v6": {
+"date": "2026-12-31",
+"error": "HTTPError: HTTP Error 404: Not Found",
+"got": 0,
+"total": null
+},
+"cited-by S2 | The discrete Fourier transform of $r$-even functions | 10.48550/arxiv.1009.5281": {
+"date": "2026-12-31",
+"error": "HTTPError: HTTP Error 404: Not Found",
+"got": 0,
+"total": null
+},
+"cited-by S2 | The discrete Fourier transform of $r$-even functions | arXiv 1009.5281": {
+"date": "2026-12-31",
+"error": null,
+"got": 30,
+"total": 30
+},
+"references | 3x+1 Minus the + | 0": {
+"date": "2026-12-31",
+"error": null,
+"got": 3,
+"total": 3
+},
+"references | FRACTRAN: A Simple Universal Programming Language for Arithm | 0": {
+"date": "2026-12-31",
+"error": null,
+"got": 2,
+"total": 2
+},
+"references | Some Analytic Aspects Concerning the Collatz Problem | 0": {
+"date": "2026-12-31",
+"error": null,
+"got": 3,
+"total": 3
+},
+"references | The Collatz Conjecture and the Spectral Calculus for Arithme | 0": {
+"date": "2026-12-31",
+"error": null,
+"got": 20,
+"total": 20
+},
+"references | The discrete Fourier transform of $r$-even functions | 0": {
+"date": "2026-12-31",
+"error": null,
+"got": 18,
+"total": 18
+},
+"seed | FRACTRAN a simple universal programming language for arithmetic": {
+"date": "2026-12-31",
+"error": null,
+"got": 2,
+"total": 2
+},
+"seed | The discrete Fourier transform of r-even functions": {
+"date": "2026-12-31",
+"error": null,
+"got": 3,
+"total": 3
+},
+"zbMATH | ti:collatz & ti:dirichlet": {
+"date": "2026-12-31",
+"error": null,
+"got": 0,
+"total": 0
+},
+"zbMATH | ti:fractran": {
+"date": "2026-12-31",
+"error": null,
+"got": 4,
+"total": 4
+}
+}

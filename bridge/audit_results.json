@@ -1,0 +1,15 @@
+{
+ "pairs": 10000,
+ "same": 5044,
+ "different": 4265,
+ "outside": 691,
+ "far_checks": 5044000,
+ "false_same": 0,
+ "missed_by_100_random": 526,
+ "max_tests": 1920800,
+ "false_same_of_sabotaged_checkers": {
+  "under half the tests": 195,
+  "no sign split": 26,
+  "period m instead of 2m": 6
+ }
+}

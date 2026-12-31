@@ -1,0 +1,910 @@
+{
+"arxiv:0903.4366": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+},
+"arxiv:1207.2336": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+},
+"arxiv:2003.04604": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+},
+"arxiv:2412.16185": {
+"reason": "FRACTRAN の実行例・処理系または計算量",
+"verdict": "related"
+},
+"arxiv:2508.17285": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+},
+"oa:w109594475": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w1479996813": {
+"reason": "FRACTRAN の実行例・処理系または計算量",
+"verdict": "related"
+},
+"oa:w1489267569": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w1509866513": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w1527044425": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w1536261471": {
+"reason": "地質・輸送モデルの同名語",
+"verdict": "no"
+},
+"oa:w1549382427": {
+"reason": "不変測度・スペクトルの一般的背景",
+"verdict": "related"
+},
+"oa:w1551680922": {
+"reason": "教育・他の応用・一般資料でスコープ外",
+"verdict": "no"
+},
+"oa:w1561973378": {
+"reason": "FRACTRAN の優先規則を剰余類上の乗算として扱う",
+"verdict": "core"
+},
+"oa:w1572082656": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w157430386": {
+"reason": "地質・輸送モデルの同名語",
+"verdict": "no"
+},
+"oa:w1621944155": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+},
+"oa:w1771901369": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w1909443444": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w1911813542": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w1915568697": {
+"reason": "r-even の約数展開とディリクレ級数",
+"verdict": "core"
+},
+"oa:w1928557662": {
+"reason": "偶関数の変換と一般化",
+"verdict": "related"
+},
+"oa:w1964823596": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w1967604455": {
+"reason": "地質・輸送モデルの同名語",
+"verdict": "no"
+},
+"oa:w1974280376": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w1977281335": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w1981709023": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w1987768338": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w1991163439": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w1991434188": {
+"reason": "教育・他の応用・一般資料でスコープ外",
+"verdict": "no"
+},
+"oa:w2002330609": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2002475325": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2012709580": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w2013547425": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w2017613956": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2021890431": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2029897465": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2040381387": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w2041943113": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2044534300": {
+"reason": "地質・輸送モデルの同名語",
+"verdict": "no"
+},
+"oa:w2046837359": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2048770954": {
+"reason": "地質・輸送モデルの同名語",
+"verdict": "no"
+},
+"oa:w2060682274": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2063470502": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w2064345721": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w2076882011": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w2079794557": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2081030516": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w2083780027": {
+"reason": "不変測度・スペクトルの一般的背景",
+"verdict": "related"
+},
+"oa:w2132253312": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w2136289400": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+},
+"oa:w2147028881": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2151214850": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w2166483737": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w2169190184": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2169380249": {
+"reason": "地質・輸送モデルの同名語",
+"verdict": "no"
+},
+"oa:w2222139442": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2237013781": {
+"reason": "画像処理・フラクタルまたは一般問題集",
+"verdict": "no"
+},
+"oa:w2244561658": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w2293641398": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w2294987701": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w2310402196": {
+"reason": "Collatz のディリクレ級数作用素",
+"verdict": "core"
+},
+"oa:w2327635842": {
+"reason": "不変測度・スペクトルの一般的背景",
+"verdict": "related"
+},
+"oa:w2397637064": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w2400660978": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w2481434279": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2481513976": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2483619650": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2486243814": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2487222758": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2490197068": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2493386833": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2493695952": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2494278596": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2495373196": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2500445127": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w2515246818": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w2563702370": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w2580812699": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w2584598687": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2590640178": {
+"reason": "地質・輸送モデルの同名語",
+"verdict": "no"
+},
+"oa:w2624204000": {
+"reason": "地質・輸送モデルの同名語",
+"verdict": "no"
+},
+"oa:w2741331693": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2775632066": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2805736225": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2886694739": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w2898095399": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2907142541": {
+"reason": "多次元 FRACTRAN と一般化 Collatz の接続",
+"verdict": "related"
+},
+"oa:w2918422846": {
+"reason": "偶関数の変換と一般化",
+"verdict": "related"
+},
+"oa:w2924342708": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2940301490": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2946516106": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2953924437": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+},
+"oa:w2965060383": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w2968546255": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w2972077893": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w2974054207": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w2997047538": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w3006268120": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w3006448276": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w3015019304": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w3043836828": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w3129126680": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w3166547735": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w3177262575": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w3189016888": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w3192975222": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w3198893057": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w3208231123": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w3214730719": {
+"reason": "Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認",
+"verdict": "related"
+},
+"oa:w4206668654": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w4206909983": {
+"reason": "Collatz 予想の解決主張・再定式化が主題で当該係数への接続未確認",
+"verdict": "no"
+},
+"oa:w4212958445": {
+"reason": "不変測度・スペクトルの一般的背景",
+"verdict": "related"
+},
+"oa:w4213277510": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4230682803": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4230811547": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4232160005": {
+"reason": "FRACTRAN の実行例・処理系または計算量",
+"verdict": "related"
+},
+"oa:w4235148231": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4235653381": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4237376679": {
+"reason": "FRACTRAN の実行例・処理系または計算量",
+"verdict": "related"
+},
+"oa:w4240351219": {
+"reason": "不変測度・スペクトルの一般的背景",
+"verdict": "related"
+},
+"oa:w4245500462": {
+"reason": "偶関数、算術関数、gcd 和、Ramanujan 展開または関連する変換",
+"verdict": "related"
+},
+"oa:w4245505599": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4245825547": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4249126325": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4250636131": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4255454912": {
+"reason": "不変測度・スペクトルの一般的背景",
+"verdict": "related"
+},
+"oa:w4290065855": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w4297099522": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"oa:w4316075925": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4316076058": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4316076071": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4316082618": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4316082680": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"oa:w4362647777": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w43767022": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w4382866886": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w4387704230": {
+"reason": "画像処理・フラクタルまたは一般問題集",
+"verdict": "no"
+},
+"oa:w4389520186": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w4398165929": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w4399572733": {
+"reason": "FRACTRAN の実行例・処理系または計算量",
+"verdict": "related"
+},
+"oa:w4401588588": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w4405035954": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w4415009061": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w4416390495": {
+"reason": "Collatz 移送作用素とディリクレ変換の近接例。プレプリントとして追跡",
+"verdict": "core"
+},
+"oa:w567708786": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w62585087": {
+"reason": "FRACTRAN の原定義と引用の起点",
+"verdict": "core"
+},
+"oa:w7105686511": {
+"reason": "標題・要旨の対象が別の理論・予想で当該係数の情報なし",
+"verdict": "no"
+},
+"oa:w7106210530": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7106289864": {
+"reason": "FRACTRAN の実行例・処理系または計算量",
+"verdict": "related"
+},
+"oa:w7106290385": {
+"reason": "標題・要旨の対象が別の理論・予想で当該係数の情報なし",
+"verdict": "no"
+},
+"oa:w7127756162": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7133348530": {
+"reason": "Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認",
+"verdict": "related"
+},
+"oa:w7134095332": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7134809592": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w7140166797": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7154968722": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w7162246782": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7163126290": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"oa:w7163759790": {
+"reason": "Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認",
+"verdict": "related"
+},
+"oa:w7164898628": {
+"reason": "標題・要旨の対象が別の理論・予想で当該係数の情報なし",
+"verdict": "no"
+},
+"oa:w7168020341": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7172528157": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7201830594": {
+"reason": "Collatz 予想の解決主張・再定式化が主題で当該係数への接続未確認",
+"verdict": "no"
+},
+"oa:w7202137435": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7202152814": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7203684880": {
+"reason": "Collatz 予想の解決主張・再定式化が主題で当該係数への接続未確認",
+"verdict": "no"
+},
+"oa:w7203703227": {
+"reason": "標題・要旨の対象が別の理論・予想で当該係数の情報なし",
+"verdict": "no"
+},
+"oa:w7211892431": {
+"reason": "画像処理・フラクタルまたは一般問題集",
+"verdict": "no"
+},
+"oa:w7212313907": {
+"reason": "Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認",
+"verdict": "related"
+},
+"oa:w7212398538": {
+"reason": "Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認",
+"verdict": "related"
+},
+"oa:w7214682743": {
+"reason": "Collatz 予想の解決主張・再定式化が主題で当該係数への接続未確認",
+"verdict": "no"
+},
+"oa:w7221673453": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w7223708820": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+},
+"oa:w7225039568": {
+"reason": "標題・要旨の対象が別の理論・予想で当該係数の情報なし",
+"verdict": "no"
+},
+"oa:w7235054471": {
+"reason": "標題・要旨の対象が別の理論・予想で当該係数の情報なし",
+"verdict": "no"
+},
+"oa:w7236510052": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7240924787": {
+"reason": "Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認",
+"verdict": "related"
+},
+"oa:w7242388271": {
+"reason": "標題・要旨の対象が別の理論・予想で当該係数の情報なし",
+"verdict": "no"
+},
+"oa:w7252715451": {
+"reason": "Collatz 型軌道・逆像・級数の周辺。出力の割り切り密度との直接一致は未確認",
+"verdict": "related"
+},
+"oa:w7253037859": {
+"reason": "FRACTRAN の実行例・処理系または計算量",
+"verdict": "related"
+},
+"oa:w7253900931": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7253963079": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"oa:w7253987718": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w7253988687": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"oa:w7254848164": {
+"reason": "標題・要旨の対象が別の理論・予想で当該係数の情報なし",
+"verdict": "no"
+},
+"oa:w7254853278": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w7254889740": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"oa:w7254910268": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"s2:03fae46486a75bb56f7da016409f1036286af66f": {
+"reason": "教育・他の応用・一般資料でスコープ外",
+"verdict": "no"
+},
+"s2:07b6cdbcc5de252a1ae11cf6012857b48fa4b53a": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"s2:0a7c974fc3f43bf508fc674d4e4df58ac9305155": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:19895e40ad77ed78a22d0cbd768b018fb2daa232": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:19968b873926be09425ffa60a179d0d4474272a4": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:1a984438bfaf4e857fb928adb79494798e1d0716": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:23fc93711a7dbf9b3441a5c957a8737538489405": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"s2:26fca0ae3cba2241503dc2efaa54dd5fd84b444c": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"s2:279a1859e320e9b8f59b66bdc5946850ee9c1a7d": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:297ccd4d3db964a81ea4ebc57b528cc5ac9f11ec": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:2ee5542b32b4a4467f89997ee723c60e89ff9c5d": {
+"reason": "計算モデルの変換・計算可能性・停止性の背景",
+"verdict": "related"
+},
+"s2:32f07b97394695dcf976281b9f6b1aa2239606ab": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"s2:3c697aae2356697d2e049085ba198b2d2b784819": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"s2:461cc37a43f7514aad0ceb8f7bab9fc0eae31da6": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:4928afb0a25d73e6b0923bb80770181f56c7acae": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:503549ca3ad8bfcdb794c95ff35e9f4986e6c7ed": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"s2:5130080a4c0f97e02082fc6eff0916d45b067b24": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"s2:62bd17d5c079091f0a36153d99d2a4ac0ba83a83": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:676c54ec31aa93767692cc3b204b6931dac8a884": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:73279056868016466521b0e7d9ffc97b973d05b5": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:751890f83267cebd5de3835fd44ead7ca1f7c0aa": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"s2:9279e0ea37000a686a6062dfb90e799b25cc0fef": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"s2:9551d0109eb5d10e0f0bb18484838a818c19283d": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"s2:9df13cd54b473b50e90bc9b371e2f165e4b12104": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"s2:9e22a7f3e3a6a439c0157e69174322c6105fa529": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"s2:aaaae0e9b02e5e683c00a22254fa95b74e17a54b": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"s2:bfbfcbfdd2df7bfb61103c128d9d539fa62d7fa3": {
+"reason": "Collatz 型の関数方程式・反復・分岐の周辺。有限手の割り切り密度とは直接一致未確認",
+"verdict": "related"
+},
+"s2:c9afff03be51038f06aac972ef839946f99ec6ac": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:cf3d7a353553e9d12783f4b50b7281bd5b004b1b": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:d417735e96939bcf24c78cf71c7083da8d10d471": {
+"reason": "教育・他の応用・一般資料でスコープ外",
+"verdict": "no"
+},
+"s2:d46118949d09662edb6ed7648b268823182fa9dd": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:d52deb906c43c02aef9549f792cacce431638392": {
+"reason": "別分野のコンパイルや実装",
+"verdict": "no"
+},
+"s2:e9a13fe2d911a100df4735c5ed52a383545c3d86": {
+"reason": "一般教材・書籍の章・雑報等。該当主張の記載を索引で確認できず",
+"verdict": "no"
+},
+"s2:f1883a40f576ff4cd3b6ce270999d0525859a382": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"s2:f24eca5b9889f2deac208710cb97737103d63c3d": {
+"reason": "合同式と算術関数・DFT の基礎や周辺",
+"verdict": "related"
+},
+"s2:f4315015342adc03352d535fd148108bf49fccd7": {
+"reason": "標題の対象は別の数論・力学系または異分野。該当の観測や演算の情報なし",
+"verdict": "no"
+},
+"t:apr2007the3x1problemanannotatedbibliographyii2001": {
+"reason": "Collatz の軌道・密度・作用素。対象は反復後の全倍数密度の更新とは異なる",
+"verdict": "related"
+},
+"zbl:7700623": {
+"reason": "計算モデル間の変換・決定不能性の周辺",
+"verdict": "related"
+}
+}

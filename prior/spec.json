@@ -1,0 +1,14 @@
+{
+  "question": "Do published results treat the finite-time Dirichlet series with coefficients n times the density of inputs giving outputs divisible by n for FRACTRAN or congruential maps, and the induced operators?",
+  "search_cap": 100,
+  "citation_cap": 100,
+  "seeds": [
+    "FRACTRAN a simple universal programming language for arithmetic",
+    "The discrete Fourier transform of r-even functions"
+  ],
+  "search": {
+    "openalex": ["FRACTRAN", "Collatz AND \"Dirichlet series\"", "\"r-even functions\" AND Dirichlet"],
+    "zbmath": ["ti:fractran", "ti:collatz & ti:dirichlet"],
+    "arxiv": ["all:fractran", "all:collatz AND all:\"Dirichlet series\""]
+  }
+}

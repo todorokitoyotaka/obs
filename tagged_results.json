@@ -1,0 +1,144 @@
+{
+  "collision": [
+    {
+      "C2": "11/12",
+      "C5": "3",
+      "C10": "23/12",
+      "square": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "C2": "11/12",
+      "C5": "3",
+      "C10": "133/36",
+      "square": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ]
+    }
+  ],
+  "two_sites": [
+    {
+      "t": 0,
+      "machines": 441,
+      "coefficients": 2,
+      "partial_maps": 1,
+      "inputs": 3969
+    },
+    {
+      "t": 1,
+      "machines": 441,
+      "coefficients": 15,
+      "partial_maps": 8,
+      "inputs": 7056
+    },
+    {
+      "t": 2,
+      "machines": 441,
+      "coefficients": 36,
+      "partial_maps": 54,
+      "inputs": 11025
+    },
+    {
+      "t": 3,
+      "machines": 441,
+      "coefficients": 65,
+      "partial_maps": 80,
+      "inputs": 15876
+    },
+    {
+      "t": 5,
+      "machines": 441,
+      "coefficients": 147,
+      "partial_maps": 84,
+      "inputs": 28224
+    }
+  ],
+  "composition": {
+    "pairs": 81,
+    "inputs": 13157,
+    "coefficients": 38264
+  },
+  "python": {
+    "deadlines": [
+      12,
+      9
+    ],
+    "inputs": 256,
+    "fixed_a": 4,
+    "b_0_to_9": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        7
+      ],
+      null,
+      null
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "composition": {
+    "counts": {
+      "maps": 1024,
+      "period_mismatches": 0,
+      "values": 550800,
+      "value_mismatches": 0,
+      "coefficient_mismatches": 0
+    },
+    "examples": {
+      "half(half(x))": {
+        "output_modulus": 8,
+        "intermediate_modulus": 16,
+        "input_modulus": 32,
+        "bound": 32
+      },
+      "half(double(x))": {
+        "output_modulus": 8,
+        "intermediate_modulus": 16,
+        "input_modulus": 8,
+        "bound": 16
+      },
+      "double(half(x))": {
+        "output_modulus": 8,
+        "intermediate_modulus": 4,
+        "input_modulus": 8,
+        "bound": 16
+      }
+    }
+  },
+  "series": {
+    "half": {
+      "width": 2,
+      "coefficients": 128,
+      "direct_mismatches": 0,
+      "nonmultiplicative_pairs": 0,
+      "first_counterexample": null
+    },
+    "double": {
+      "width": 1,
+      "coefficients": 128,
+      "direct_mismatches": 0,
+      "nonmultiplicative_pairs": 0,
+      "first_counterexample": null
+    },
+    "triangular": {
+      "width": 2,
+      "coefficients": 128,
+      "direct_mismatches": 0,
+      "nonmultiplicative_pairs": 0,
+      "first_counterexample": null,
+      "formula_mismatches": 0
+    },
+    "rounded_square": {
+      "width": 2,
+      "coefficients": 128,
+      "direct_mismatches": 0,
+      "nonmultiplicative_pairs": 111,
+      "first_counterexample": [
+        2,
+        3,
+        "1",
+        "1/2"
+      ],
+      "formula_mismatches": 0
+    },
+    "truncated_square": {
+      "width": 2,
+      "coefficients": 128,
+      "direct_mismatches": 0,
+      "nonmultiplicative_pairs": 70,
+      "first_counterexample": [
+        3,
+        4,
+        "5",
+        "9/2"
+      ],
+      "formula_mismatches": 0
+    },
+    "nested": {
+      "width": 24,
+      "coefficients": 128,
+      "direct_mismatches": 0,
+      "nonmultiplicative_pairs": 0,
+      "first_counterexample": null
+    },
+    "update": {
+      "width": 10,
+      "coefficients": 128,
+      "direct_mismatches": 0,
+      "nonmultiplicative_pairs": 0,
+      "first_counterexample": null
+    },
+    "collatz": {
+      "width": 2,
+      "coefficients": 128,
+      "direct_mismatches": 0,
+      "nonmultiplicative_pairs": 0,
+      "first_counterexample": null,
+      "formula_mismatches": 0
+    }
+  },
+  "collatz": [
+    {
+      "k": 1,
+      "values": 1054,
+      "value_mismatches": 0,
+      "period_mismatches": 0,
+      "formula_mismatches": 0
+    },
+    {
+      "k": 2,
+      "values": 2108,
+      "value_mismatches": 0,
+      "period_mismatches": 0,
+      "formula_mismatches": 0
+    },
+    {
+      "k": 3,
+      "values": 4216,
+      "value_mismatches": 0,
+      "period_mismatches": 0,
+      "formula_mismatches": 0
+    },
+    {
+      "k": 4,
+      "values": 8432,
+      "value_mismatches": 0,
+      "period_mismatches": 0,
+      "formula_mismatches": 0
+    },
+    {
+      "k": 5,
+      "values": 16864,
+      "value_mismatches": 0,
+      "period_mismatches": 0,
+      "formula_mismatches": 0
+    },
+    {
+      "k": 6,
+      "values": 33728,
+      "value_mismatches": 0,
+      "period_mismatches": 0,
+      "formula_mismatches": 0
+    },
+    {
+      "k": 7,
+      "values": 67456,
+      "value_mismatches": 0,
+      "period_mismatches": 0,
+      "formula_mismatches": 0
+    },
+    {
+      "k": 8,
+      "values": 134912,
+      "value_mismatches": 0,
+      "period_mismatches": 0,
+      "formula_mismatches": 0
+    }
+  ]
+}
