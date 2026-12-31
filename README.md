@@ -12,7 +12,7 @@
 
 **[丸め監査](LFUNCTION.md#平均差がゼロのときの丸め監査)** では、総額と税額のどちらを偶数丸めするかで、合計が同じでも 20 価格中 2 件が異なることを確認した。`python3 -B lfun/rounding_audit.py` で再現できる。
 
-**式の AST と L 関数（2027-01-01）**　以下の 5 本は、Python の式から始めて Lean の標準ライブラリ全体へ広げ、最後に級数の分解と底の選び方を調べた一続きの研究である。値を係数にする $L_f$ は式の値だけで決まり、AST の形には依存しない。AST から得られるのは、有限の判定に必要な周期・次数の上限と、式がどこに現れたかという出典である。Lean 4.37.1 が必要で、Mathlib は使わない。
+**式の AST と L 関数（2027-01-01）**　以下の 6 本は、Python の式から始めて Lean の標準ライブラリ全体へ広げ、級数の分解と底の選び方、その限界を調べた一続きの研究である。値を係数にする $L_f$ は式の値だけで決まり、AST の形には依存しない。AST から得られるのは、有限の判定に必要な周期・次数の上限と、式がどこに現れたかという出典である。Lean 4.37.1 が必要で、Mathlib は使わない。
 
 **[頻出する AST の同値性](AST.md)** では、Obs 内の 101 種類の整数式を 90 関数に分類した。$L_f$ は式の形ではなく関数で決まる。特殊値で一致を判定できる条件と、同じ関数を表す二つの異なる正規形（24 と 384）を調べた。
 
@@ -24,7 +24,9 @@
 
 **[底の自動選択](OPTIMAL.md)** では、積の項数を最小にする底の探索範囲を証明した。Lean の 49 関数には共通の最適な底 6400 がある。Python も含めた 119 関数では、底 19201 と 2 を使い分けると全関数で最小になる。個別の式は `python3 -B leanast/optimal.py --expr "(11*n+5)//10"` で調べられる。
 
-最初から作り直す順序は `aststudy/experiment.py`、`leanast/experiment.py`、`leanast/library.py`、`leanast/separation.py`、`leanast/optimal.py`。`separation.py` は保存済みの `leanast/library.json` を、`optimal.py` は `leanast/separation.json` と `aststudy/results.json` を読むので、Lean からの抽出をやり直さずに実行できる。
+**[残りの 52 表記と、底による分解の限界](REMAINING.md)** では、Lean から抽出した 137 表記すべてを 76 関数に分類した。`n` と `n%2**64` は $2^{64}$ 未満で値がすべて一致する。`2**n` など 8 関数はどの底でも有限個の積に分けられず、残る 68 関数にも共通の最適な底はないことを示した。実行は `python3 -B leanast/remaining.py`。
+
+最初から作り直す順序は `aststudy/experiment.py`、`leanast/experiment.py`、`leanast/library.py`、`leanast/separation.py`、`leanast/optimal.py`、`leanast/remaining.py`。`separation.py` は保存済みの `leanast/library.json` を、`optimal.py` は `leanast/separation.json` と `aststudy/results.json` を読むので、Lean からの抽出をやり直さずに実行できる。
 
 **ダッシュボード**　`python3 -B publish.py /private/tmp/obs-preview` で、保存済みの実験結果を使って静的ページを生成する。出力先の `index.html` で丸めの差、Sturm 境界、中心付近のグラフ、指標の表を確認できる。引数を省くと既存の LAN ダッシュボードの `/obs/` を更新する。
 

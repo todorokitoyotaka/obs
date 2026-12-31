@@ -1,0 +1,1652 @@
+{
+ "summary": {
+  "forms": 137,
+  "occurrences": 11476,
+  "classes": 76,
+  "known": 49,
+  "added_to_known": 16,
+  "new_occurrences": 5074,
+  "unequal_pairs": 2850,
+  "lean_unequal_pairs": 1674,
+  "cross_pairs": 37,
+  "new_cross_pairs": [
+   [
+    "(0*n)",
+    "((2**n)%2)"
+   ],
+   [
+    "(0*n)",
+    "(0%n)"
+   ],
+   [
+    "(0*n)",
+    "(0**n)"
+   ],
+   [
+    "(0*n)",
+    "(0//n)"
+   ],
+   [
+    "(0*n)",
+    "(0<<n)"
+   ],
+   [
+    "(0*n)",
+    "(0>>n)"
+   ],
+   [
+    "(0*n)",
+    "(n%n)"
+   ],
+   [
+    "((2**(n-1))*2)",
+    "(1<<n)"
+   ],
+   [
+    "((2**(n-1))*2)",
+    "(2**n)"
+   ],
+   [
+    "((2**(n-1))+(2**(n-1)))",
+    "(1<<n)"
+   ],
+   [
+    "((2**(n-1))+(2**(n-1)))",
+    "(2**n)"
+   ],
+   [
+    "(1<<n)",
+    "(2**n)"
+   ]
+  ],
+  "pairs_needing_input_above_256": 73,
+  "largest_witness": 18446744073709551616,
+  "greedy": [
+   {
+    "input": 189,
+    "remaining": 107
+   },
+   {
+    "input": 2147483562,
+    "remaining": 10
+   },
+   {
+    "input": 1,
+    "remaining": 4
+   },
+   {
+    "input": 18446744073709551616,
+    "remaining": 1
+   },
+   {
+    "input": 4294967296,
+    "remaining": 0
+   }
+  ],
+  "differ_at_zero": [
+   "(((2**n)-1)%2)",
+   "((2**(n-1))%(2**n))",
+   "((2**(n-1))*2)",
+   "((2**(n-1))+(2**(n-1)))",
+   "((2**n)%2)",
+   "((2**n)-(2**(n-1)))",
+   "(0**n)",
+   "(1%(2**n))",
+   "(n//n)"
+  ],
+  "infinite": [
+   "2**(n-1)",
+   "2**n",
+   "2**(n-1)-1",
+   "2**(n+1)",
+   "2**n-1",
+   "10**n",
+   "4**n",
+   "n**n"
+  ],
+  "small_cases": 474,
+  "common": 941184668814419101124930041046842851094167552000,
+  "common_misses": [
+   [
+    "n&(n-1)",
+    1
+   ]
+  ],
+  "finite_total": 107,
+  "series": {
+   "s": 3,
+   "limit": 200000,
+   "partial": 0.2425293466102967,
+   "exact": 0.24253434649536643
+  }
+ },
+ "large_witnesses": [
+  [
+   "(0+n)",
+   "n%65536",
+   65536
+  ],
+  [
+   "(0+n)",
+   "n%4294967296",
+   4294967296
+  ],
+  [
+   "(0+n)",
+   "n%18446744073709551616",
+   18446744073709551616
+  ],
+  [
+   "(0+n)",
+   "n%2147483398",
+   2147483398
+  ],
+  [
+   "(0+n)",
+   "n%2147483562",
+   2147483562
+  ],
+  [
+   "(0&n)",
+   "n//262144%8",
+   262144
+  ],
+  [
+   "(0&n)",
+   "n//4096%16",
+   4096
+  ],
+  [
+   "(0&n)",
+   "n//4096%64",
+   4096
+  ],
+  [
+   "(0&n)",
+   "n//18446744073709551616",
+   18446744073709551616
+  ],
+  [
+   "(0&n)",
+   "n//1000",
+   1000
+  ],
+  [
+   "(0&n)",
+   "n//2147483562",
+   2147483562
+  ],
+  [
+   "(0&n)",
+   "n//262144",
+   262144
+  ],
+  [
+   "(0&n)",
+   "n//4096",
+   4096
+  ],
+  [
+   "(0&n)",
+   "n//52774",
+   52774
+  ],
+  [
+   "(0&n)",
+   "n//53668",
+   53668
+  ],
+  [
+   "(n//64)",
+   "n//64%32",
+   2048
+  ],
+  [
+   "(n//64)",
+   "n//64%64",
+   4096
+  ],
+  [
+   "n//262144%8",
+   "n//4096%16",
+   4096
+  ],
+  [
+   "n//262144%8",
+   "n//4096%64",
+   4096
+  ],
+  [
+   "n//262144%8",
+   "n//18446744073709551616",
+   262144
+  ],
+  [
+   "n//262144%8",
+   "n//1000",
+   1000
+  ],
+  [
+   "n//262144%8",
+   "n//2147483562",
+   262144
+  ],
+  [
+   "n//262144%8",
+   "n//262144",
+   2097152
+  ],
+  [
+   "n//262144%8",
+   "n//4096",
+   4096
+  ],
+  [
+   "n//262144%8",
+   "n//52774",
+   52774
+  ],
+  [
+   "n//262144%8",
+   "n//53668",
+   53668
+  ],
+  [
+   "n//4096%16",
+   "n//4096%64",
+   65536
+  ],
+  [
+   "n//4096%16",
+   "n//18446744073709551616",
+   4096
+  ],
+  [
+   "n//4096%16",
+   "n//1000",
+   1000
+  ],
+  [
+   "n//4096%16",
+   "n//2147483562",
+   4096
+  ],
+  [
+   "n//4096%16",
+   "n//262144",
+   4096
+  ],
+  [
+   "n//4096%16",
+   "n//4096",
+   65536
+  ],
+  [
+   "n//4096%16",
+   "n//52774",
+   4096
+  ],
+  [
+   "n//4096%16",
+   "n//53668",
+   4096
+  ],
+  [
+   "n//4096%64",
+   "n//18446744073709551616",
+   4096
+  ],
+  [
+   "n//4096%64",
+   "n//1000",
+   1000
+  ],
+  [
+   "n//4096%64",
+   "n//2147483562",
+   4096
+  ],
+  [
+   "n//4096%64",
+   "n//262144",
+   4096
+  ],
+  [
+   "n//4096%64",
+   "n//4096",
+   262144
+  ],
+  [
+   "n//4096%64",
+   "n//52774",
+   4096
+  ],
+  [
+   "n//4096%64",
+   "n//53668",
+   4096
+  ],
+  [
+   "n//64%32",
+   "n//64%64",
+   2048
+  ],
+  [
+   "n%65536",
+   "n%4294967296",
+   65536
+  ],
+  [
+   "n%65536",
+   "n%18446744073709551616",
+   65536
+  ],
+  [
+   "n%65536",
+   "n%2147483398",
+   65536
+  ],
+  [
+   "n%65536",
+   "n%2147483562",
+   65536
+  ],
+  [
+   "n%4294967296",
+   "n%18446744073709551616",
+   4294967296
+  ],
+  [
+   "n%4294967296",
+   "n%2147483398",
+   2147483398
+  ],
+  [
+   "n%4294967296",
+   "n%2147483562",
+   2147483562
+  ],
+  [
+   "n%18446744073709551616",
+   "n%2147483398",
+   2147483398
+  ],
+  [
+   "n%18446744073709551616",
+   "n%2147483562",
+   2147483562
+  ],
+  [
+   "n%2147483398",
+   "n%2147483562",
+   2147483398
+  ],
+  [
+   "n//18446744073709551616",
+   "n//1000",
+   1000
+  ],
+  [
+   "n//18446744073709551616",
+   "n//2147483562",
+   2147483562
+  ],
+  [
+   "n//18446744073709551616",
+   "n//262144",
+   262144
+  ],
+  [
+   "n//18446744073709551616",
+   "n//4096",
+   4096
+  ],
+  [
+   "n//18446744073709551616",
+   "n//52774",
+   52774
+  ],
+  [
+   "n//18446744073709551616",
+   "n//53668",
+   53668
+  ],
+  [
+   "n//1000",
+   "n//2147483562",
+   1000
+  ],
+  [
+   "n//1000",
+   "n//262144",
+   1000
+  ],
+  [
+   "n//1000",
+   "n//4096",
+   1000
+  ],
+  [
+   "n//1000",
+   "n//52774",
+   1000
+  ],
+  [
+   "n//1000",
+   "n//53668",
+   1000
+  ],
+  [
+   "n//2147483562",
+   "n//262144",
+   262144
+  ],
+  [
+   "n//2147483562",
+   "n//4096",
+   4096
+  ],
+  [
+   "n//2147483562",
+   "n//52774",
+   52774
+  ],
+  [
+   "n//2147483562",
+   "n//53668",
+   53668
+  ],
+  [
+   "n//262144",
+   "n//4096",
+   4096
+  ],
+  [
+   "n//262144",
+   "n//52774",
+   52774
+  ],
+  [
+   "n//262144",
+   "n//53668",
+   53668
+  ],
+  [
+   "n//4096",
+   "n//52774",
+   4096
+  ],
+  [
+   "n//4096",
+   "n//53668",
+   4096
+  ],
+  [
+   "n//52774",
+   "n//53668",
+   52774
+  ]
+ ],
+ "classes": [
+  {
+   "rep": "(1+n)",
+   "forms": [
+    "(((n+1)-1)+1)",
+    "((0+1)+n)",
+    "(1+n)",
+    "(n+1)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 4793,
+   "added": []
+  },
+  {
+   "rep": "(0+n)",
+   "forms": [
+    "((1+n)-1)",
+    "((n+1)-1)",
+    "((n-1)+1)",
+    "(0+n)",
+    "(1*n)",
+    "(1+(n-1))",
+    "(n%0)",
+    "(n**1)",
+    "(n*1)",
+    "(n+0)",
+    "(n-0)",
+    "(n//1)",
+    "(n<<0)",
+    "(n>>0)",
+    "(n%(2**n))",
+    "(n%(n+1))",
+    "(n&n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 103,
+   "added": [
+    "(n%(2**n))",
+    "(n%(n+1))",
+    "(n&n)"
+   ]
+  },
+  {
+   "rep": "((2*n)+1)",
+   "forms": [
+    "((2*n)+1)",
+    "((n*2)+1)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 36,
+   "added": []
+  },
+  {
+   "rep": "((2*n)-1)",
+   "forms": [
+    "((2*n)-1)",
+    "((n-1)+n)",
+    "(n+(n-1))"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 5,
+   "added": []
+  },
+  {
+   "rep": "((4*n)+1)",
+   "forms": [
+    "((4*n)+1)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "((5*n)+1)",
+   "forms": [
+    "((5*n)+1)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 2,
+   "added": []
+  },
+  {
+   "rep": "((n*11)//10)",
+   "forms": [
+    "((n*11)//10)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "((n*2)-2)",
+   "forms": [
+    "((n*2)-2)",
+    "(2*(n-1))"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 19,
+   "added": []
+  },
+  {
+   "rep": "(n+2)",
+   "forms": [
+    "((n+1)+1)",
+    "(n+2)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 229,
+   "added": []
+  },
+  {
+   "rep": "((n+1)//2)",
+   "forms": [
+    "((n+1)//2)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 80,
+   "added": []
+  },
+  {
+   "rep": "(n+3)",
+   "forms": [
+    "((n+2)+1)",
+    "(n+3)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 47,
+   "added": []
+  },
+  {
+   "rep": "((n+3)//4)",
+   "forms": [
+    "((n+3)//4)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n-1)",
+   "forms": [
+    "((n-1)-0)",
+    "(n-1)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 602,
+   "added": []
+  },
+  {
+   "rep": "(0&n)",
+   "forms": [
+    "(0&n)",
+    "(0*n)",
+    "(0-n)",
+    "(1-n)",
+    "(n%1)",
+    "(n&0)",
+    "(n*0)",
+    "(n-n)",
+    "(n//0)",
+    "((2**n)%2)",
+    "(0%n)",
+    "(0**n)",
+    "(0//n)",
+    "(0<<n)",
+    "(0>>n)",
+    "(n%n)"
+   ],
+   "known": true,
+   "minimum": 0,
+   "occurrences": 34,
+   "added": [
+    "((2**n)%2)",
+    "(0%n)",
+    "(0**n)",
+    "(0//n)",
+    "(0<<n)",
+    "(0>>n)",
+    "(n%n)"
+   ]
+  },
+  {
+   "rep": "(1&n)",
+   "forms": [
+    "(1&n)",
+    "(n%2)",
+    "(n&1)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 72,
+   "added": []
+  },
+  {
+   "rep": "(100-n)",
+   "forms": [
+    "(100-n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(16*n)",
+   "forms": [
+    "(16*n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 2,
+   "added": []
+  },
+  {
+   "rep": "(2*n)",
+   "forms": [
+    "(2*n)",
+    "(n*2)",
+    "(n+n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 173,
+   "added": []
+  },
+  {
+   "rep": "(2097152*n)",
+   "forms": [
+    "(2097152*n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(4*n)",
+   "forms": [
+    "(4*n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 3,
+   "added": []
+  },
+  {
+   "rep": "(48+n)",
+   "forms": [
+    "(48+n)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(5*n)",
+   "forms": [
+    "(5*n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 2,
+   "added": []
+  },
+  {
+   "rep": "(64-(4*n))",
+   "forms": [
+    "(64-(4*n))"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n%10)",
+   "forms": [
+    "(n%10)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 9,
+   "added": []
+  },
+  {
+   "rep": "(n%100)",
+   "forms": [
+    "(n%100)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 8,
+   "added": []
+  },
+  {
+   "rep": "(n%16)",
+   "forms": [
+    "(n%16)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 3,
+   "added": []
+  },
+  {
+   "rep": "(n%256)",
+   "forms": [
+    "(n%256)",
+    "(n%(2**8))"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 4,
+   "added": [
+    "(n%(2**8))"
+   ]
+  },
+  {
+   "rep": "(n%32)",
+   "forms": [
+    "(n%32)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 2,
+   "added": []
+  },
+  {
+   "rep": "(n%64)",
+   "forms": [
+    "(n%64)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 14,
+   "added": []
+  },
+  {
+   "rep": "(n%8)",
+   "forms": [
+    "(n%8)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 2,
+   "added": []
+  },
+  {
+   "rep": "(n*(n-1))",
+   "forms": [
+    "(n*(n-1))"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n**0)",
+   "forms": [
+    "(n**0)",
+    "(((2**n)-1)%2)",
+    "(1%(2**n))",
+    "(1%(n+2))",
+    "(1**n)",
+    "(n//n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 9,
+   "added": [
+    "(((2**n)-1)%2)",
+    "(1%(2**n))",
+    "(1%(n+2))",
+    "(1**n)",
+    "(n//n)"
+   ]
+  },
+  {
+   "rep": "(n*n)",
+   "forms": [
+    "(n**2)",
+    "(n*n)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 60,
+   "added": []
+  },
+  {
+   "rep": "(n*10)",
+   "forms": [
+    "(n*10)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 3,
+   "added": []
+  },
+  {
+   "rep": "(n*1000)",
+   "forms": [
+    "(n*1000)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n*11)",
+   "forms": [
+    "(n*11)"
+   ],
+   "known": true,
+   "minimum": 1,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n+(n%2))",
+   "forms": [
+    "(n+(n%2))"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n+4)",
+   "forms": [
+    "(n+4)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 2,
+   "added": []
+  },
+  {
+   "rep": "(n-10)",
+   "forms": [
+    "(n-10)"
+   ],
+   "known": true,
+   "minimum": 3,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n-2)",
+   "forms": [
+    "(n-2)"
+   ],
+   "known": true,
+   "minimum": 3,
+   "occurrences": 4,
+   "added": []
+  },
+  {
+   "rep": "(n-3)",
+   "forms": [
+    "(n-3)"
+   ],
+   "known": true,
+   "minimum": 3,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n-4)",
+   "forms": [
+    "(n-4)"
+   ],
+   "known": true,
+   "minimum": 3,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n-64)",
+   "forms": [
+    "(n-64)"
+   ],
+   "known": true,
+   "minimum": 3,
+   "occurrences": 2,
+   "added": []
+  },
+  {
+   "rep": "(n//10)",
+   "forms": [
+    "(n//10)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 4,
+   "added": []
+  },
+  {
+   "rep": "(n//16)",
+   "forms": [
+    "(n//16)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n//2)",
+   "forms": [
+    "(n//2)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 67,
+   "added": []
+  },
+  {
+   "rep": "(n//4)",
+   "forms": [
+    "(n//4)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n//5)",
+   "forms": [
+    "(n//5)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": []
+  },
+  {
+   "rep": "(n//64)",
+   "forms": [
+    "(n//64)"
+   ],
+   "known": true,
+   "minimum": 2,
+   "occurrences": 12,
+   "added": []
+  },
+  {
+   "rep": "2**(n-1)",
+   "forms": [
+    "((2**(n-1))%(2**n))",
+    "((2**n)-(2**(n-1)))",
+    "(2**(n-1))"
+   ],
+   "known": false,
+   "occurrences": 31,
+   "added": [
+    "((2**(n-1))%(2**n))",
+    "((2**n)-(2**(n-1)))",
+    "(2**(n-1))"
+   ],
+   "minimum": null,
+   "smallest_base": null
+  },
+  {
+   "rep": "2**n",
+   "forms": [
+    "((2**(n-1))*2)",
+    "((2**(n-1))+(2**(n-1)))",
+    "(1<<n)",
+    "(2**n)"
+   ],
+   "known": false,
+   "occurrences": 4889,
+   "added": [
+    "((2**(n-1))*2)",
+    "((2**(n-1))+(2**(n-1)))",
+    "(1<<n)",
+    "(2**n)"
+   ],
+   "minimum": null,
+   "smallest_base": null
+  },
+  {
+   "rep": "2**(n-1)-1",
+   "forms": [
+    "((2**(n-1))-1)"
+   ],
+   "known": false,
+   "occurrences": 1,
+   "added": [
+    "((2**(n-1))-1)"
+   ],
+   "minimum": null,
+   "smallest_base": null
+  },
+  {
+   "rep": "2**(n+1)",
+   "forms": [
+    "((2**n)+(2**n))",
+    "(2**(n+1))"
+   ],
+   "known": false,
+   "occurrences": 11,
+   "added": [
+    "((2**n)+(2**n))",
+    "(2**(n+1))"
+   ],
+   "minimum": null,
+   "smallest_base": null
+  },
+  {
+   "rep": "2**n-1",
+   "forms": [
+    "((2**n)-1)"
+   ],
+   "known": false,
+   "occurrences": 38,
+   "added": [
+    "((2**n)-1)"
+   ],
+   "minimum": null,
+   "smallest_base": null
+  },
+  {
+   "rep": "n//262144%8",
+   "forms": [
+    "((n//262144)%8)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 4,
+   "added": [
+    "((n//262144)%8)"
+   ],
+   "smallest_base": 2097152
+  },
+  {
+   "rep": "n//4096%16",
+   "forms": [
+    "((n//4096)%16)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 4,
+   "added": [
+    "((n//4096)%16)"
+   ],
+   "smallest_base": 65536
+  },
+  {
+   "rep": "n//4096%64",
+   "forms": [
+    "((n//4096)%64)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 4,
+   "added": [
+    "((n//4096)%64)"
+   ],
+   "smallest_base": 262144
+  },
+  {
+   "rep": "n//64%32",
+   "forms": [
+    "((n//64)%32)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 4,
+   "added": [
+    "((n//64)%32)"
+   ],
+   "smallest_base": 2048
+  },
+  {
+   "rep": "n//64%64",
+   "forms": [
+    "((n//64)%64)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 8,
+   "added": [
+    "((n//64)%64)"
+   ],
+   "smallest_base": 4096
+  },
+  {
+   "rep": "1%n",
+   "forms": [
+    "(1%n)"
+   ],
+   "known": false,
+   "minimum": 2,
+   "occurrences": 6,
+   "added": [
+    "(1%n)"
+   ],
+   "smallest_base": 2
+  },
+  {
+   "rep": "10**n",
+   "forms": [
+    "(10**n)"
+   ],
+   "known": false,
+   "occurrences": 9,
+   "added": [
+    "(10**n)"
+   ],
+   "minimum": null,
+   "smallest_base": null
+  },
+  {
+   "rep": "4**n",
+   "forms": [
+    "(2**(n*2))"
+   ],
+   "known": false,
+   "occurrences": 1,
+   "added": [
+    "(2**(n*2))"
+   ],
+   "minimum": null,
+   "smallest_base": null
+  },
+  {
+   "rep": "n%65536",
+   "forms": [
+    "(n%(2**16))",
+    "(n%65536)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 4,
+   "added": [
+    "(n%(2**16))",
+    "(n%65536)"
+   ],
+   "smallest_base": 65536
+  },
+  {
+   "rep": "n%4294967296",
+   "forms": [
+    "(n%(2**32))",
+    "(n%4294967296)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 4,
+   "added": [
+    "(n%(2**32))",
+    "(n%4294967296)"
+   ],
+   "smallest_base": 4294967296
+  },
+  {
+   "rep": "n%18446744073709551616",
+   "forms": [
+    "(n%(2**64))",
+    "(n%18446744073709551616)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 4,
+   "added": [
+    "(n%(2**64))",
+    "(n%18446744073709551616)"
+   ],
+   "smallest_base": 18446744073709551616
+  },
+  {
+   "rep": "n%2147483398",
+   "forms": [
+    "(n%2147483398)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 1,
+   "added": [
+    "(n%2147483398)"
+   ],
+   "smallest_base": 2147483398
+  },
+  {
+   "rep": "n%2147483562",
+   "forms": [
+    "(n%2147483562)"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 1,
+   "added": [
+    "(n%2147483562)"
+   ],
+   "smallest_base": 2147483562
+  },
+  {
+   "rep": "n&(n-1)",
+   "forms": [
+    "(n&(n-1))"
+   ],
+   "known": false,
+   "minimum": 1,
+   "occurrences": 6,
+   "added": [
+    "(n&(n-1))"
+   ],
+   "smallest_base": 2
+  },
+  {
+   "rep": "n**n",
+   "forms": [
+    "(n**n)"
+   ],
+   "known": false,
+   "occurrences": 3,
+   "added": [
+    "(n**n)"
+   ],
+   "minimum": null,
+   "smallest_base": null
+  },
+  {
+   "rep": "n//18446744073709551616",
+   "forms": [
+    "(n//(2**64))"
+   ],
+   "known": false,
+   "minimum": 2,
+   "occurrences": 3,
+   "added": [
+    "(n//(2**64))"
+   ],
+   "smallest_base": 18446744073709551616
+  },
+  {
+   "rep": "n//1000",
+   "forms": [
+    "(n//1000)"
+   ],
+   "known": false,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": [
+    "(n//1000)"
+   ],
+   "smallest_base": 1000
+  },
+  {
+   "rep": "n//2147483562",
+   "forms": [
+    "(n//2147483562)"
+   ],
+   "known": false,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": [
+    "(n//2147483562)"
+   ],
+   "smallest_base": 2147483562
+  },
+  {
+   "rep": "n//262144",
+   "forms": [
+    "(n//262144)"
+   ],
+   "known": false,
+   "minimum": 2,
+   "occurrences": 4,
+   "added": [
+    "(n//262144)"
+   ],
+   "smallest_base": 262144
+  },
+  {
+   "rep": "n//4096",
+   "forms": [
+    "(n//4096)"
+   ],
+   "known": false,
+   "minimum": 2,
+   "occurrences": 8,
+   "added": [
+    "(n//4096)"
+   ],
+   "smallest_base": 4096
+  },
+  {
+   "rep": "n//52774",
+   "forms": [
+    "(n//52774)"
+   ],
+   "known": false,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": [
+    "(n//52774)"
+   ],
+   "smallest_base": 52774
+  },
+  {
+   "rep": "n//53668",
+   "forms": [
+    "(n//53668)"
+   ],
+   "known": false,
+   "minimum": 2,
+   "occurrences": 1,
+   "added": [
+    "(n//53668)"
+   ],
+   "smallest_base": 53668
+  }
+ ],
+ "sources": {
+  "(((2**n)-1)%2)": {
+   "Init.theorem": 1
+  },
+  "((2**(n-1))%(2**n))": {
+   "Init.theorem": 3
+  },
+  "((2**(n-1))*2)": {
+   "Init.theorem": 1
+  },
+  "((2**(n-1))+(2**(n-1)))": {
+   "Init.theorem": 1
+  },
+  "((2**(n-1))-1)": {
+   "Init.theorem": 1
+  },
+  "((2**n)%2)": {
+   "Init.theorem": 2
+  },
+  "((2**n)+(2**n))": {
+   "Init.theorem": 1
+  },
+  "((2**n)-(2**(n-1)))": {
+   "Init.theorem": 1
+  },
+  "((2**n)-1)": {
+   "Init.def": 2,
+   "Init.theorem": 36
+  },
+  "((n//262144)%8)": {
+   "Init.def": 1,
+   "Init.theorem": 3
+  },
+  "((n//4096)%16)": {
+   "Init.def": 1,
+   "Init.theorem": 3
+  },
+  "((n//4096)%64)": {
+   "Init.def": 1,
+   "Init.theorem": 3
+  },
+  "((n//64)%32)": {
+   "Init.def": 1,
+   "Init.theorem": 3
+  },
+  "((n//64)%64)": {
+   "Init.def": 2,
+   "Init.theorem": 6
+  },
+  "(0%n)": {
+   "Init.theorem": 1
+  },
+  "(0**n)": {
+   "Init.theorem": 2
+  },
+  "(0//n)": {
+   "Init.theorem": 1
+  },
+  "(0<<n)": {
+   "Init.theorem": 1
+  },
+  "(0>>n)": {
+   "Init.theorem": 1
+  },
+  "(1%(2**n))": {
+   "Init.theorem": 3
+  },
+  "(1%(n+2))": {
+   "Init.theorem": 1
+  },
+  "(1%n)": {
+   "Init.theorem": 6
+  },
+  "(1**n)": {
+   "Init.theorem": 1
+  },
+  "(10**n)": {
+   "Init.def": 2,
+   "Init.theorem": 5,
+   "Lean.def": 2
+  },
+  "(1<<n)": {
+   "Init.theorem": 1,
+   "Lean.def": 2
+  },
+  "(2**(n*2))": {
+   "Init.theorem": 1
+  },
+  "(2**(n+1))": {
+   "Init.def": 1,
+   "Init.theorem": 9
+  },
+  "(2**(n-1))": {
+   "Init.theorem": 27
+  },
+  "(2**n)": {
+   "Init.def": 66,
+   "Init.theorem": 624,
+   "Lean.def": 3,
+   "Std.def": 22,
+   "Std.theorem": 4169
+  },
+  "(n%(2**16))": {
+   "Init.theorem": 3
+  },
+  "(n%(2**32))": {
+   "Init.theorem": 3
+  },
+  "(n%(2**64))": {
+   "Init.theorem": 3
+  },
+  "(n%(2**8))": {
+   "Init.theorem": 3
+  },
+  "(n%(2**n))": {
+   "Init.theorem": 1
+  },
+  "(n%(n+1))": {
+   "Init.theorem": 1
+  },
+  "(n%18446744073709551616)": {
+   "Init.theorem": 1
+  },
+  "(n%2147483398)": {
+   "Init.def": 1
+  },
+  "(n%2147483562)": {
+   "Init.def": 1
+  },
+  "(n%4294967296)": {
+   "Init.theorem": 1
+  },
+  "(n%65536)": {
+   "Init.theorem": 1
+  },
+  "(n%n)": {
+   "Init.theorem": 1
+  },
+  "(n&(n-1))": {
+   "Init.def": 3,
+   "Init.theorem": 3
+  },
+  "(n&n)": {
+   "Init.theorem": 1
+  },
+  "(n**n)": {
+   "Init.theorem": 3
+  },
+  "(n//(2**64))": {
+   "Init.theorem": 3
+  },
+  "(n//1000)": {
+   "Lean.def": 1
+  },
+  "(n//2147483562)": {
+   "Init.def": 1
+  },
+  "(n//262144)": {
+   "Init.def": 1,
+   "Init.theorem": 3
+  },
+  "(n//4096)": {
+   "Init.def": 2,
+   "Init.theorem": 6
+  },
+  "(n//52774)": {
+   "Init.def": 1
+  },
+  "(n//53668)": {
+   "Init.def": 1
+  },
+  "(n//n)": {
+   "Init.theorem": 1
+  }
+ },
+ "names": {
+  "(((2**n)-1)%2)": "Nat.two_pow_sub_one_mod_two",
+  "((2**(n-1))%(2**n))": "BitVec.toInt_intMin",
+  "((2**(n-1))*2)": "Nat.two_pow_pred_mul_two",
+  "((2**(n-1))+(2**(n-1)))": "Nat.two_pow_pred_add_two_pow_pred",
+  "((2**(n-1))-1)": "BitVec.toNat_intMax",
+  "((2**n)%2)": "Nat.two_pow_mod_two_eq_one",
+  "((2**n)+(2**n))": "Nat.two_pow_succ",
+  "((2**n)-(2**(n-1)))": "Nat.two_pow_sub_two_pow_pred",
+  "((2**n)-1)": "BitVec.allOnes",
+  "((n//262144)%8)": "String.utf8EncodeChar",
+  "((n//4096)%16)": "String.utf8EncodeChar",
+  "((n//4096)%64)": "String.utf8EncodeChar",
+  "((n//64)%32)": "String.utf8EncodeChar",
+  "((n//64)%64)": "String.utf8EncodeChar",
+  "(0%n)": "Nat.zero_mod",
+  "(0**n)": "Nat.zero_pow_of_pos",
+  "(0//n)": "Nat.zero_div",
+  "(0<<n)": "Nat.zero_shiftLeft",
+  "(0>>n)": "Nat.zero_shiftRight",
+  "(1%(2**n))": "Nat.two_pow_sub_one_mod_two",
+  "(1%(n+2))": "Nat.one_mod",
+  "(1%n)": "Nat.one_mod_eq_zero_iff",
+  "(1**n)": "Nat.one_pow",
+  "(10**n)": "Rat.ofScientific",
+  "(1<<n)": "Nat.one_shiftLeft",
+  "(2**(n*2))": "BitVec.toNat_mul_toNat_lt",
+  "(2**(n+1))": "Dyadic.toRat",
+  "(2**(n-1))": "BitVec.clz_eq_zero_iff",
+  "(2**n)": "BitVec.allOnes",
+  "(n%(2**16))": "UInt16.ofNat_eq_iff_mod_eq_toNat",
+  "(n%(2**32))": "UInt32.ofNat_eq_iff_mod_eq_toNat",
+  "(n%(2**64))": "UInt64.ofNat_eq_iff_mod_eq_toNat",
+  "(n%(2**8))": "UInt8.ofNat_eq_iff_mod_eq_toNat",
+  "(n%(2**n))": "Nat.mod_two_pow_self",
+  "(n%(n+1))": "Nat.mod_succ",
+  "(n%18446744073709551616)": "UInt64.ofNat_mod_size'",
+  "(n%2147483398)": "mkStdGen",
+  "(n%2147483562)": "mkStdGen",
+  "(n%4294967296)": "UInt32.ofNat_mod_size'",
+  "(n%65536)": "UInt16.ofNat_mod_size'",
+  "(n%n)": "Nat.mod_self",
+  "(n&(n-1))": "Nat.instDecidableIsPowerOfTwo",
+  "(n&n)": "Nat.and_self",
+  "(n**n)": "Nat.pow_self_mul_pow_self_le",
+  "(n//(2**64))": "UInt64.powModImpl.go.eq_1",
+  "(n//1000)": "Lean.Core.throwMaxHeartbeat",
+  "(n//2147483562)": "mkStdGen",
+  "(n//262144)": "String.utf8EncodeChar",
+  "(n//4096)": "String.utf8EncodeChar",
+  "(n//52774)": "stdNext",
+  "(n//53668)": "stdNext",
+  "(n//n)": "Nat.div_self"
+ }
+}
