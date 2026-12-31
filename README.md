@@ -6,6 +6,8 @@
 
 **[一つの演算でできた基底](UNIT.md)** は、0 と $f\star x=2^f(2x+1)$ から全自然数を一意に作り、二つの規則で万能計算を行う。検査は `lean unit/Unit.lean` と `python3 -B unit/experiment.py`。
 
+**[L 関数との関係](LFUNCTION.md)** では、以前の Obs の評価と、関数の値を係数にする $L_f$ への置き換え、簡約によるディリクレ L 関数の計算をまとめた。実行は `python3 -B lfun/experiment.py`。
+
 以下は、出力が各整数で割り切れる頻度をディリクレ級数にまとめた以前の研究である。計算結果は再現するが、二つの言語を結ぶという元の問いには届いていない。理由は [BRIDGE.md §1](BRIDGE.md) に書いた。算術版では法 $n$ に対して $A_n=n\Pr(n\mid\mathrm{output})$ を記録する。既存定理との関係は [先行研究の調査](PRIOR_ART.md)、合成の条件は [判定条件](OBS_CRITERION.md) にある。
 
 | 研究メモ | 主な結果 | 再現コマンド |

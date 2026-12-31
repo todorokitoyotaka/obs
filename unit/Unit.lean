@@ -497,5 +497,62 @@ theorem turing (P : List Instr) : ∃ G, ∀ k c,
       simp only [runs, e] at h ⊢
       exact .trans h1 (ih _ h)
 
+/-! ## 6. Periodic functions: one symbolic reduction proves the period -/
+
+theorem fn2 (t : Tm) : ∃ F, ∀ a b, Red (op (op F a) b) (t.eval (set (set e0 0 a) 1 b)) := by
+  refine ⟨(lam 0 (lam 1 t)).eval e0, fun a b => ?_⟩
+  exact .trans (.app (complete 0 e0 a _) (.refl _)) (complete 1 _ b t)
+
+/-- `v + k` for an arbitrary number `v`, which need not be a numeral. -/
+noncomputable def plus (v : Nat) : Nat → Nat
+  | 0 => v
+  | k+1 => op suc (plus v k)
+
+theorem chain (vals : List Nat) : ∃ C, ∀ g,
+    (∀ v, Red (op (op C g) (plus v vals.length)) (op g v)) ∧
+    (∀ n (h : n < vals.length), Red (op (op C g) (num n)) vals[n]) := by
+  induction vals with
+  | nil => exact ⟨24, fun g => ⟨fun v => .app (red_id g) (.refl _), fun n h => absurd h (by simp)⟩⟩
+  | cons c vals ih =>
+    obtain ⟨C, hC⟩ := ih
+    obtain ⟨F, h⟩ := fn2 (.app (.app (.v 1) (.c c)) (.app (.c C) (.v 0)))
+    have h' : ∀ g n, Red (op (op F g) n) (op (op n c) (op C g)) :=
+      fun g n => by simpa [Tm.eval, set] using h g n
+    refine ⟨F, fun g => ⟨fun v => ?_, fun n hn => ?_⟩⟩
+    · exact .trans (h' g _) (.trans (suc_red _ _ _) ((hC g).1 v))
+    · cases n with
+      | zero => exact .trans (h' g _) (.k _ _)
+      | succ n =>
+        exact .trans (h' g _) (.trans (suc_red _ _ _) ((hC g).2 n (by simpa using hn)))
+
+theorem num_plus (n k : Nat) : plus (num n) k = num (n + k) := by
+  induction k with
+  | zero => rfl
+  | succ k ih => simp only [plus, ih]; rfl
+
+/-- `period` is a statement about every argument `v`; with one value per residue
+it determines the program on all numerals. -/
+theorem periodic (vals : List Nat) (pos : 0 < vals.length) : ∃ F,
+    (∀ v, Red (op F (plus v vals.length)) (op F v)) ∧
+    (∀ n, Red (op F (num n)) (vals[n % vals.length]'(Nat.mod_lt _ pos))) := by
+  obtain ⟨C, hC⟩ := chain vals
+  obtain ⟨F, hF⟩ := fixed_point C
+  have period : ∀ v, Red (op F (plus v vals.length)) (op F v) :=
+    fun v => .trans (.app hF (.refl _)) ((hC F).1 v)
+  refine ⟨F, period, fun n => ?_⟩
+  induction n using Nat.strongRecOn with
+  | ind n ih =>
+    rcases Nat.lt_or_ge n vals.length with h | h
+    · have := (hC F).2 n h
+      simp only [Nat.mod_eq_of_lt h]
+      exact .trans (.app hF (.refl _)) this
+    · have h1 := period (num (n - vals.length))
+      rw [num_plus, Nat.sub_add_cancel h] at h1
+      have h2 := ih (n - vals.length) (by omega)
+      have e : (n - vals.length) % vals.length = n % vals.length := (Nat.mod_eq_sub_mod h).symm
+      simp only [e] at h2
+      exact .trans h1 h2
+
 #print axioms turing
+#print axioms periodic
 end Unit2

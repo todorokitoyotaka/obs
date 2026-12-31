@@ -65,17 +65,19 @@ class Run:
     def head(self, t):
         """Call-by-need reduction until the root can no longer be a redex."""
         t = follow(t)
-        while t is not ZERO:
+        while t.f is not None:             # atoms: ZERO and inert variables
             f = self.head(t.f)
             t.f = f
-            if f is ZERO:
+            if f.f is None:
                 break
             g = follow(f.f)
-            if g is ZERO or follow(g.f) is not ZERO:
+            if g.f is None or follow(g.f) is not ZERO:
                 break
             u = g.x = self.head(g.x)
             if u is ZERO:
                 new = f.x
+            elif u.f is None:
+                break
             elif follow(u.f) is ZERO:
                 new = Node(Node(f.x, t.x), Node(u.x, t.x))
             else:
