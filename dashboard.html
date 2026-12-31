@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obs ｜ 有限個の観測で何が分かるか</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4f1ea; --surface-1: #fffdf8; --text-primary: #161616; --text-secondary: #5a564e;
+  --grid: #e3ded3; --axis: #8a857b; --series-1: #257de0; --series-2: #f47230; --link: #1d4ed8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); }
+.viz-root { color: var(--text-primary); font-family: "IBM Plex Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  line-height: 1.6; padding: 24px 16px 64px; max-width: 980px; margin: 0 auto; }
+h1 { font-size: 26px; letter-spacing: -0.02em; margin: 0 0 6px; }
+h2 { font-size: 18px; margin: 32px 0 10px; }
+p.lead { color: var(--text-secondary); margin: 0 0 18px; }
+a { color: var(--link); }
+.card { background: var(--surface-1); border: 2px solid var(--text-primary); border-radius: 12px; padding: 16px 18px; box-shadow: 4px 4px 0 var(--text-primary); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.tile .num { font-size: 30px; font-weight: 700; letter-spacing: -0.03em; }
+.tile .lab { color: var(--text-secondary); font-size: 13px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--grid); }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.panel h3 { font-size: 14px; margin: 0 0 4px; }
+.panel .sub { color: var(--text-secondary); font-size: 12px; margin: 0 0 4px; }
+svg text { font-size: 11px; fill: var(--text-secondary); }
+.legend { display: flex; gap: 16px; font-size: 13px; color: var(--text-secondary); margin: 6px 0; }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }
+.tip { position: fixed; pointer-events: none; background: var(--surface-1); border: 1px solid var(--text-primary);
+  border-radius: 8px; padding: 6px 9px; font-size: 12px; display: none; box-shadow: 2px 2px 0 var(--text-primary); }
+.tip strong { font-size: 14px; }
+details { margin-top: 8px; font-size: 13px; }
+ul.links { padding-left: 18px; }
+.scroll, #curves, #programs, #ztable, #characters { overflow-x: auto; }
+th, td.n { white-space: nowrap; }
+.fields { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: end; }
+label { font-size: 13px; color: var(--text-secondary); }
+select, input { display: block; max-width: 100%; font: inherit; font-size: 16px; padding: 7px 10px;
+  border: 1px solid var(--axis); border-radius: 6px; background: white; color: var(--text-primary); }
+input { width: 10em; }
+#summary, #verdict { display: block; margin: 16px 0 8px; font-size: 18px; font-weight: bold; }
+#cycle { display: grid; grid-template-columns: repeat(20, 1fr); gap: 4px; }
+#cycle span { border-radius: 4px; background: #ebe8df; padding: 5px 0; text-align: center;
+  font-size: 13px; font-variant-numeric: tabular-nums; }
+#cycle .plus { background: #cae4ff; color: #114b85; font-weight: bold; }
+#cycle .minus { background: #ffddc9; color: #893308; font-weight: bold; }
+.note { font-size: 14px; color: var(--text-secondary); }
+@media (max-width: 720px) {
+  #cycle { grid-template-columns: repeat(10, 1fr); }
+  .tiles { grid-template-columns: 1fr 1fr; }
+  .card { padding: 12px; }
+  .tile .num { font-size: 22px; }
+  .fields label { max-width: 100%; }
+  h1 { font-size: 21px; }
+  .legend { flex-wrap: wrap; gap: 6px; }
+  #st { min-width: 570px; }
+}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<a href="/" class="note">← ダッシュボード</a>
+<h1>Obs ｜ 有限個の観測で何が分かるか</h1>
+<p class="lead">丸めの違いを測る。楕円曲線の L 関数を比べる。どちらも、比較に必要な範囲を先に決められる。</p>
+
+<div class="tiles">
+  <div class="card tile"><div class="num" id="t-bridge"></div><div class="lab">0〜10 億円の税込計算で Python と JS の一致を確かめるテスト点数</div></div>
+  <div class="card tile"><div class="num">2</div><div class="lab">簡約規則の数。演算 f⋆x = 2<sup>f</sup>(2x+1) だけでチューリング完全(Lean)</div></div>
+  <div class="card tile"><div class="num" id="t-rank"></div><div class="lab">中心での消失次数の推定値。8 本の主要項を LMFDB と照合</div></div>
+  <div class="card tile"><div class="num">a<sub>2</sub></div><div class="lab">導手 11 の曲線が同じ L 関数を持つかの判定に要る係数(Sturm 境界 2)</div></div>
+</div>
+
+<h2 id="rounding">平均差が 0 円でも、明細は一致するか</h2>
+<p class="lead">消費税率を 10% とした整数計算の例。偶数丸めでは、ちょうど 0.5 円の端数が出たときに偶数の方へ丸める。</p>
+<div class="card">
+<div class="fields">
+  <label>比較する計算（左 − 右）
+    <select id="policy">
+      <option value="total_tax">偶数丸め同士　総額 − 税額に本体を加算</option>
+      <option value="up_total">総額同士　四捨五入 − 偶数丸め</option>
+      <option value="up_tax">四捨五入同士　総額 − 税額に本体を加算</option>
+    </select>
+  </label>
+  <label>税抜 1 円から何円まで？<input type="number" id="limit" value="10000" min="1" max="1000000000" step="1"></label>
+</div>
+<output id="summary" aria-live="polite"></output>
+<p class="note">各価格を 1 件ずつ集計。下の 20 マスは税抜価格と差額（円）で、以後も同じ並びが続く。</p>
+<div id="cycle"></div>
+<p id="residues"></p>
+<p id="identity">偶数丸め同士の差は、5 の倍数 n = 5m で χ<sub>−4</sub>(m) に等しく、ほかは 0。差の級数は 5<sup>−s</sup>L(s, χ<sub>−4</sub>) になる。</p>
+<div class="note">差を二乗してから級数にすると、正負の差が打ち消し合わない。この例では差が 0 円か ±1 円なので、二乗の平均が不一致率になる。一周期の集計でも同じ答えが出る。実際の販売件数の割合は価格分布に依存する。</div>
+</div>
+
+<h2 id="sturm">何項まで比べれば L 関数が一致するか</h2>
+<p class="lead">楕円曲線の方程式が異なっても、L 関数が同じ場合がある。共通のレベルと重さ 2 から、比較に必要な係数の上限（Sturm 境界）が決まる。</p>
+<div class="card">
+  <label>比較する曲線<select id="pair"></select></label>
+  <output id="verdict" aria-live="polite"></output>
+  <div class="scroll" id="coeff" style="max-height: 320px"></div>
+  <p class="note">定数項はともに 0。既知の導手とモジュラー性定理を前提に、境界までの全係数を整数で比較した。任意のプログラムにこの境界を適用することはできない。</p>
+</div>
+
+<h2>中心 s = 1 の近くでの消失次数</h2>
+<p class="lead">横軸は t、縦軸は Λ(1+it) の実部（符号 −1 では虚部）を正規化した値で、絶対値は |L(1+it)|。中心の消失次数が解析的ランク r。縦軸の縮尺は曲線ごとに異なる。</p>
+<div class="grid4" id="zpanels"></div>
+<details><summary>表で見る</summary><div id="ztable"></div></details>
+
+<h2>佐藤–テイト分布(11a1)</h2>
+<p class="lead" id="st-lead"></p>
+<div class="card">
+<div class="legend"><span><span class="sw" style="background:var(--series-1)"></span>観測した素数の数</span><span><span class="sw" style="background:var(--series-2)"></span>半円分布の予想</span></div>
+<div class="scroll"><svg id="st" viewBox="0 0 900 260" width="100%" role="img" aria-label="a_p/2√p の分布と半円分布"></svg></div>
+<details><summary>表で見る</summary><div id="sttable"></div></details>
+</div>
+
+<h2>8 本の曲線</h2>
+<div class="card" id="curves"></div>
+<p class="note">曲線名は Cremona 表記。主要項は L⁽ʳ⁾(1)/r! で、8 本とも LMFDB の掲載値と小数点以下 12 桁まで一致。ランクは数値推定で、有理点の独立性は検証していない。零点は正の t で最初に検出した符号変化で、見落としは排除できない。</p>
+<h2>簡約から得たディリクレ L 関数</h2>
+<div class="card" id="characters"></div>
+<p class="note">簡約で得たのは指標の値と周期。L(1) と零点は数値計算。</p>
+
+<h2>プログラムの L 関数</h2>
+<div class="card" id="programs"></div>
+
+<h2>研究メモ</h2>
+<ul class="links">
+  <li><a href="README.md">README</a>　全体の目次</li>
+  <li><a href="BRIDGE.md">有限個のテストで二つの言語の一致を証明する</a>(<a href="bridge/Bridge.lean">Lean</a>)</li>
+  <li><a href="FOUNDATIONS.md">基底の点検　SKI、三つの分数、シュトーカ</a>(<a href="Basis.lean">Lean</a>)</li>
+  <li><a href="UNIT.md">一つの演算でできた基底</a>(<a href="unit/Unit.lean">Lean</a>)</li>
+  <li><a href="LFUNCTION.md">Obs は L 関数に相当するか</a></li>
+  <li><a href="ELLIPTIC.md">楕円曲線の L 関数</a></li>
+</ul>
+<div class="tip" id="tip"></div>
+</div>
+<script src="data.js"></script>
+<script>
+const NS = "http://www.w3.org/2000/svg", tip = document.getElementById("tip");
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; }
+function h(tag, text) { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; return e; }
+function showTip(ev, strong, rest) {
+  tip.replaceChildren(); const s = h("strong", strong); tip.appendChild(s); tip.appendChild(document.createElement("br")); tip.appendChild(document.createTextNode(rest));
+  tip.style.display = "block";
+  tip.style.left = Math.max(0, Math.min(ev.clientX + 14, innerWidth - tip.offsetWidth - 6)) + "px";
+  tip.style.top = Math.max(0, Math.min(ev.clientY + 10, innerHeight - tip.offsetHeight - 6)) + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+function table(head, rows, numeric) {
+  const t = h("table"), tr = h("tr"); head.forEach((x, i) => { const th = h("th", x); if (numeric[i]) th.className = "n"; tr.appendChild(th); });
+  const th = h("thead"); th.appendChild(tr); t.appendChild(th); const tb = h("tbody");
+  rows.forEach(r => { const tr = h("tr"); r.forEach((x, i) => { const td = h("td", x); if (numeric[i]) td.className = "n"; tr.appendChild(td); }); tb.appendChild(tr); });
+  t.appendChild(tb); return t;
+}
+const fmt = (x, d) => Number(x).toFixed(d);
+
+document.getElementById("t-bridge").textContent = DATA.bridge_tests + " 点";
+document.getElementById("t-rank").textContent = [...new Set(DATA.curves.map(c => c.rank))].sort().join(", ");
+
+const byId = id => document.getElementById(id);
+function renderRounding() {
+  const row = DATA.rounding[byId("policy").value], p = row.period;
+  const limit = Number(byId("limit").value);
+  byId("identity").hidden = byId("policy").value !== "total_tax";
+  const cells = Array.from({length: 20}, (_, i) => {
+    const v = p[i % p.length], cell = h("span", i+1);
+    cell.appendChild(h("br"));
+    cell.appendChild(document.createTextNode(v > 0 ? "+1" : String(v)));
+    cell.className = v > 0 ? "plus" : v < 0 ? "minus" : "";
+    return cell;
+  });
+  byId("cycle").replaceChildren(...cells);
+  byId("residues").textContent = `一周期の平均差は ${row.mean_delta} 円。差の二乗の級数の s = 1 での留数は ${row.mean_square}、不一致率は ${row.mismatch_rate}。`;
+  if (!Number.isInteger(limit) || limit < 1 || limit > 1e9) {
+    byId("summary").textContent = "1〜10 億の整数を入力してください。";
+    return;
+  }
+  let count = 0, sum = 0;
+  p.forEach((v, i) => {
+    const times = Math.floor(limit / p.length) + Number(i < limit % p.length);
+    count += (v !== 0) * times;
+    sum += v * times;
+  });
+  byId("summary").textContent = `${limit.toLocaleString("ja-JP")} 件中 ${count.toLocaleString("ja-JP")} 件が不一致　合計差 ${sum} 円`;
+}
+byId("policy").addEventListener("change", renderRounding);
+byId("limit").addEventListener("input", renderRounding);
+renderRounding();
+
+DATA.sturm_checks.forEach((c, i) => {
+  const option = h("option", c.left + " と " + c.right);
+  option.value = i;
+  byId("pair").appendChild(option);
+});
+function renderSturm() {
+  const c = DATA.sturm_checks[byId("pair").value], first = c.first_difference;
+  const result = first === null ? "全係数が一致" : `第 ${first} 項で不一致`;
+  byId("verdict").textContent = `共通レベル ${c.level}　境界 ${c.bound}　${result}`;
+  byId("coeff").replaceChildren(table(["n", c.left, c.right, "差"],
+    c.left_coefficients.map((v, i) => [i+1, v, c.right_coefficients[i], v-c.right_coefficients[i]]), [1,1,1,1]));
+}
+byId("pair").addEventListener("change", renderSturm);
+renderSturm();
+byId("characters").appendChild(table(["指標", "周期", "周期の証明に使った簡約", "L(0)", "L(1)", "検出した零点 t"],
+  Object.entries(DATA.characters).map(([name, c]) => [name.replace("chi_", "χ"), c.reduction.values.length,
+    c.reduction.period_steps, c.at_0, fmt(c.L_at_1, 8), fmt(c.first_zero, 5)]), [0,1,1,1,1,1]));
+
+// Small multiples of Z(t), one series each.
+const pick = ["11a1", "37a1", "389a1", "5077a1"], C = Object.fromEntries(DATA.curves.map(c => [c.label, c]));
+pick.forEach(label => {
+  const c = C[label], box = h("div"); box.className = "card panel";
+  box.appendChild(h("h3", `${label}  推定 r = ${c.rank}`)); const sub = h("p", `導手 ${c.N}、零点 t = ${fmt(c.zeros[0], 3)}`); sub.className = "sub"; box.appendChild(sub);
+  const W = 260, H = 150, m = { l: 34, r: 8, t: 8, b: 22 }, svg = el("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": `${label} の臨界線上の値` }, box);
+  const ymax = Math.max(...c.Z.map(Math.abs)) * 1.05, X = t => m.l + (W - m.l - m.r) * t / 12, Y = v => m.t + (H - m.t - m.b) * (1 - (v + ymax) / (2 * ymax));
+  el("line", { x1: m.l, x2: W - m.r, y1: Y(0), y2: Y(0), stroke: "var(--axis)", "stroke-width": 1 }, svg);
+  [0, 4, 8, 12].forEach(t => { const tx = el("text", { x: X(t), y: H - 6, "text-anchor": "middle" }, svg); tx.textContent = t; });
+  const yt = el("text", { x: m.l - 4, y: Y(ymax * 0.9) + 4, "text-anchor": "end" }, svg); yt.textContent = fmt(ymax * 0.9, 1);
+  el("path", { d: c.t.map((t, i) => (i ? "L" : "M") + X(t).toFixed(1) + " " + Y(c.Z[i]).toFixed(1)).join(" "), fill: "none", stroke: "var(--series-1)", "stroke-width": 2 }, svg);
+  const hair = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--text-secondary)", "stroke-width": 1, visibility: "hidden" }, svg);
+  const dot = el("circle", { r: 4, fill: "var(--series-1)", stroke: "var(--surface-1)", "stroke-width": 2, visibility: "hidden" }, svg);
+  const hit = el("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent" }, svg);
+  hit.addEventListener("pointermove", ev => {
+    const r = svg.getBoundingClientRect(), t = Math.max(0, Math.min(12, ((ev.clientX - r.left) * W / r.width - m.l) / (W - m.l - m.r) * 12));
+    const i = Math.round(t * 10), x = X(c.t[i]), y = Y(c.Z[i]);
+    hair.setAttribute("x1", x); hair.setAttribute("x2", x); dot.setAttribute("cx", x); dot.setAttribute("cy", y);
+    hair.setAttribute("visibility", "visible"); dot.setAttribute("visibility", "visible");
+    showTip(ev, fmt(c.Z[i], 4), `${label}、t = ${fmt(c.t[i], 1)}`);
+  });
+  hit.addEventListener("pointerleave", () => { hair.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); hideTip(); });
+  document.getElementById("zpanels").appendChild(box);
+});
+document.getElementById("ztable").appendChild(table(["t", ...pick],
+  C[pick[0]].t.filter((_, i) => i % 10 === 0).map((t, j) => [fmt(t, 1), ...pick.map(l => fmt(C[l].Z[j * 10], 4))]), [1, 1, 1, 1, 1]));
+
+// Sato-Tate bars and the expected curve.
+(function () {
+  const s = DATA.sato_tate, svg = document.getElementById("st"), W = 900, H = 260, m = { l: 44, r: 10, t: 10, b: 28 };
+  document.getElementById("st-lead").textContent = `p < 32,000 の ${s.primes.toLocaleString()} 個の良い素数で aₚ / (2√p) を 0.1 刻みに数えた。(2x)^k の平均は 2 次 ${fmt(s.moments[2], 3)}、4 次 ${fmt(s.moments[4], 3)}、6 次 ${fmt(s.moments[6], 3)} で、予想は 1、2、5。`;
+  const ymax = Math.max(...s.bins, ...s.semicircle) * 1.1, bw = (W - m.l - m.r) / 20, Y = v => m.t + (H - m.t - m.b) * (1 - v / ymax);
+  [0, 100, 200, 300].filter(v => v < ymax).forEach(v => {
+    el("line", { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: "var(--grid)", "stroke-width": 1 }, svg);
+    const t = el("text", { x: m.l - 6, y: Y(v) + 4, "text-anchor": "end" }, svg); t.textContent = v;
+  });
+  s.bins.forEach((v, i) => {
+    const x = m.l + i * bw + 1, y = Y(v), hgt = Y(0) - y, r = Math.min(4, hgt / 2);
+    const d = `M${x},${Y(0)} V${y + r} Q${x},${y} ${x + r},${y} H${x + bw - 2 - r} Q${x + bw - 2},${y} ${x + bw - 2},${y + r} V${Y(0)} Z`;
+    const p = el("path", { d, fill: "var(--series-1)" }, svg);
+    const hit = el("rect", { x: m.l + i * bw, y: m.t, width: bw, height: H - m.t - m.b, fill: "transparent" }, svg);
+    const lo = (i / 10 - 1).toFixed(1), hi = ((i + 1) / 10 - 1).toFixed(1);
+    hit.addEventListener("pointermove", ev => showTip(ev, `${v} 個`, `${lo}〜${hi}、予想 ${fmt(s.semicircle[i], 1)} 個`));
+    hit.addEventListener("pointerleave", hideTip);
+  });
+  el("path", { d: s.semicircle.map((v, i) => (i ? "L" : "M") + (m.l + (i + 0.5) * bw).toFixed(1) + " " + Y(v).toFixed(1)).join(" "), fill: "none", stroke: "var(--series-2)", "stroke-width": 2, "pointer-events": "none" }, svg);
+  el("line", { x1: m.l, x2: W - m.r, y1: Y(0), y2: Y(0), stroke: "var(--axis)", "stroke-width": 1 }, svg);
+  [-1, -0.5, 0, 0.5, 1].forEach(v => { const t = el("text", { x: m.l + (v + 1) * 10 * bw, y: H - 8, "text-anchor": "middle" }, svg); t.textContent = v; });
+  document.getElementById("sttable").appendChild(table(["区間", "観測", "予想"],
+    s.bins.map((v, i) => [`${(i / 10 - 1).toFixed(1)}〜${((i + 1) / 10 - 1).toFixed(1)}`, String(v), fmt(s.semicircle[i], 1)]), [0, 1, 1]));
+})();
+
+document.getElementById("curves").appendChild(table(["曲線", "導手", "符号", "推定 r", "中心の主要項", "L(1)/Ω", "Sturm 境界", "検出した零点"],
+  DATA.curves.map(c => [c.label, String(c.N), c.root_number > 0 ? "+1" : "−1", String(c.rank), fmt(c.leading, 12), c.L_over_omega || "", String(c.sturm), fmt(c.zeros[0], 5)]),
+  [0, 1, 1, 1, 1, 1, 1, 1]));
+document.getElementById("programs").appendChild(table(["プログラム", "使った値", "極と留数", "L(0)", "L(−1)"],
+  DATA.programs.map(p => [p.name === "half up - half even" ? "四捨五入 − 偶数丸め" : p.source, String(p.values_used), Object.entries(p.poles).map(([s, r]) => `${s}: ${r}`).join("、") || "なし", p.at_0, p.at_minus_1]),
+  [0, 1, 0, 1, 1]));
+</script>
+</body>
+</html>
