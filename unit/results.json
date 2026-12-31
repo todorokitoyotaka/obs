@@ -1,0 +1,58 @@
+{
+ "bijection_checked_below": 200000,
+ "k_redex": {
+  "count": 26666,
+  "below": 200000,
+  "density_limit": "2/15"
+ },
+ "traces": {
+  "4": [
+   4,
+   0
+  ],
+  "64": [
+   64,
+   1
+  ],
+  "16777216": [
+   16777216,
+   12,
+   0
+  ]
+ },
+ "numbers": {
+  "K": 1,
+  "I": 24
+ },
+ "leaves": {
+  "K": 2,
+  "I": 5,
+  "S": 250,
+  "successor": 100
+ },
+ "programs": {
+  "a+b": {
+   "leaves": 20754,
+   "inputs": 81,
+   "fraction_steps": 33,
+   "unit_steps": 31455
+  },
+  "b//2": {
+   "leaves": 31722,
+   "inputs": 81,
+   "fraction_steps": 13,
+   "unit_steps": 33846
+  },
+  "2a": {
+   "leaves": 30310,
+   "inputs": 81,
+   "fraction_steps": 49,
+   "unit_steps": 63070
+  }
+ },
+ "random": {
+  "halted": 802,
+  "still_running": 698,
+  "mismatches": 0
+ }
+}
